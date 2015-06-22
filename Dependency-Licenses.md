@@ -4,7 +4,6 @@ Enter license information below:
 * [font-awesome](http://fontawesome.io)
   * Font: SIL OFL 1.1
   * CSS: MIT License
-* datatables
 * [jQuery](jquery.org/license) - MIT License
 * json2
 * leaflet
