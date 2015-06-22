@@ -11,3 +11,4 @@ Enter license information below:
 * bootbox
 * HTML5 Shiv - MIT/GPL2 License
 * Respond.js - MIT License
+* [jsPDF](http://jspdf.com)    - MIT License
