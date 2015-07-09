@@ -3,7 +3,7 @@
 
 Functional Design 
 
- Version 1.2 <
+ Version 1.2
 
 
 **Submitted for Review and Approval To** 
