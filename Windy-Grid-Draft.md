@@ -1,84 +1,85 @@
+<p align="center">WindyGrid 2.0</p>
 
-<center>WindyGrid 2.0</center> 
+<p align="center">Functional Design</p>
 
-Functional Design 
+<p align="center">Version 1.2</p>
 
-Version 1.2
+<p align="center">**Submitted for Review and Approval To**</p>
 
-**Submitted for Review and Approval To** 
+![COC](https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png)
 
-![COC](https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png) 
+<p align="center">Department of Innovation & Technology</p>
 
-Department of Innovation & Technology 
+<p align="center">**Submitted By**</p> 
 
-**Submitted By** 
+![EKI](https://github.com/Chicago/opengrid/blob/master/docs/media/image2.png)
 
-![EKI](https://github.com/Chicago/opengrid/blob/master/docs/media/image2.png) 
+<p align="center">Electronic Knowledge Interchange</p>
 
-Electronic Knowledge Interchange 
-
-May, 2015 
+<p align="center">May, 2015</p>
 
 
-**Table of Contents**
-===========================
 
-[Revision History 4](#_Toc419465231)
+# Table of Contents
+----------
 
-[Acceptance 5](#_Toc419465232)
+### [Revision History](#revision-history)
 
-[1. Background and Overview 6](#_Toc419465233)
+##### [Acceptance](#acceptance)
 
-[1.1 Document Purpose 6](#_Toc419465234)
+### [Background and Overview](#background-and-overview)
 
-[2. System Access 7](#system-access)
+- [Document Purpose](#document-purpose)
 
-[2.1 User Roles 7](#_Toc419465236)
+### [System Access](#system-access)
 
-[2.2 Login/Logout 8](#_Toc419465237)
+- [User Roles](#user-roles)
 
-[2.3 Session Timeout 9](#session-timeout)
+- [Login/Logout](#login/logout)
 
-[3. Application Home/Landing Page 11](#application-homelanding-page)
+- [Session Timeout](#session-timeout)
 
-[3.1 Page Layout 11](#page-layout)
+### [Application Home/Landing Page](#application-homelanding-page)
 
-3.2 Map 14
+#### [Page Layout](#page-layout) 
 
-3.2.1 Base Map 14
+##### [Map](#map)
 
-3.2.2 Layers 15
+- [Base Map](#base-map)
 
-3.2.3 Map Navigation 15
+- [Layers](#layers)
 
-3.2.4 Measurement Tools 15
+- [Map Navigation](#map-navigation)
 
-3.3 Queries 16
+- [Measurement Tools](#measurement-tools)
 
-3.3.1 Quick Search 16
+### [Queries](#queries)
 
-3.3.2 Advanced Search 21
+- [Quick Search](#quick-search)
 
-3.3.3 Saved Queries 24
+- [Advanced Search](#advanced-search)
 
-3.3.4 Data Views 27
+- [Saved Queries](#saved-queries)
 
-3.4 VidSys Camera 32
+- [Data Views](#data-views)
 
-4. Administration 33
+- [Tile Maps](#tile-maps)
 
-4.1 User Administration 33
+- [VidSys Camera](#vidsys-camera)
 
-4.2 Group Administration 35
+### [Administration](#administration)
 
-4.3 Data Administration 42
+- [User Administration](#user-administration)
 
-5. System Help 43
+- [Group Administration](#group-administration)
 
-**This page intentionally left blank**
+- [Data Administration](#data-administration)
+
+### [System Help](#system-help)
+
 
 ## **Revision History**
- -----------------------------------------------------------------------------------------------
+
 |**Revision**|**Date**  |**Author** | **Notes**  
 |------------|----------|-----------|--------------------
 |1.0         |05/11/2015| EKI       |Initial Version 
@@ -91,7 +92,7 @@ May, 2015
 
 
 **Acceptance**
------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
 The signatures below indicate that the **City of Chicago** concurs with
 the functional design described in this document prepared by Electronic
 Knowledge Interchange.
@@ -100,8 +101,7 @@ Knowledge Interchange.
 
 Department of Innovation & Technology Date
 
-<span id="_Toc338278890" class="anchor"><span id="_Toc419465233" class="anchor"></span></span>1. Background and Overview
-==================================================================================================================
+## Background and Overview
 
 The City of Chicago’s Department of Innovation & Technology (DoIT)
 developed WindyGrid, an enterprise geographic information system, to
@@ -135,15 +135,14 @@ and will support use on mobile devices and terminals in public safety
 vehicles. The updated user interface should be clean, intuitive, and
 again, translate well to mobile devices.
 
-## 1.1 Document Purpose
+### Document Purpose
 
 This document provides the detailed Functional Design for the
 **WindyGrid 2.0 application**. This requirements document is one of the
 deliverables in the Design Phase of the project and is the basis for
 application low-level design.
 
-# 2. System Access
-
+## System Access
 
 The system, like the existing WindyGrid version, will allow access to
 authorized users from both the City Network and Public Safety Network.
@@ -152,9 +151,9 @@ they use to access their email while the Police staff will use their
 Oracle ID and password (the same username and password they use to
 access the CLEAR application).
 
-## 2.1 User Roles
+### User Roles
 
-***Functional Requirements Ref: 2.1***
+##### Functional Requirements Ref: 2.1
 
 The 5 roles below will be used to restrict user access to certain
 functions as shown in the table below.
@@ -171,16 +170,16 @@ This is the same way WindyGrid’s user roles are structured today.
 Existing Windy Grid groups on the City’s Active Directory and Oracle
 LDAP (used for authenticating police staff) will be leveraged.
 
-<span id="_Toc338278896" class="anchor"><span id="_Toc419465237" class="anchor"></span></span>2.2 Login/Logout
-----------------------------------------------------------------------------------------------------------
+### Login/Logout
 
-***Functional Requirements Ref: 2.2.1-2.2.4, 2.2.6***
+##### Functional Requirements Ref: 2.2.1-2.2.4, 2.2.6
 
 When the application is initially opened on the browser and no active
 WindyGrid 2.0 session exists, a login window will be displayed. See
 Figure 1 below.
 
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image3.png)
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image3.png)</center>
 
 <center>***Figure 1. WindyGrid 2.0 Login Page***</center>
 
@@ -196,37 +195,35 @@ login failed due to invalid username/password or you do not have
 permissions to access the system.” The system will allow the user to
 enter the user name or password again. (Figure 2)
 
-
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image4.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image4.png)</center>
 
 <center>***Figure 2. Login Error Message***</center>
 
 If the login is successful, the main application page is displayed. See
 Section 4.1 for more details.
 
-2.3 Session Timeout
----------------
+### Session Timeout
 
-***Functional Requirements Ref: 2.2.5***
+##### Functional Requirements Ref: 2.2.5
 
 When there has been no server activity on WindyGrid application after 15
 minutes, the user will be logged out automatically and a message similar
 to the one on Figure 3 below will be displayed.
 
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image5.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image5.png)</center>
 
 <center>***Figure 3. Message when Session Expires***</center>
 
-## 3. Application Home/Landing Page
+## Application Home/Landing Page
 
-### 3.1  Page Layout
-***Functional Requirements Ref: 2.3.1-2.3.2***
+### Page Layout
+##### Functional Requirements Ref: 2.3.1-2.3.2
 
 > The main application page is shown below.
 
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image6.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image33.png) </center>)
 
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)</center>
 
 <center>***Figure 4. WindyGrid 2.0 Landing Page***</center>
 
@@ -245,22 +242,23 @@ to the one on Figure 3 below will be displayed.
 
 *Figure X. Mobile: WindyGrid 2.0 Main Page (to be supplied later)*
 
-## 3.2 Map
-#### 3.2.1 Base Map
+### Map
+    
+#### Base Map
 
->***Functional Requirements Ref: 2.8.1.1-2.8.1.2***
+>##### Functional Requirements Ref: 2.8.1.1-2.8.1.2
 
 > The default map view will display the street base layer. Using the map
 > layer control, an aerial view can be instead selected. See figure
 > below.
 
-![](media/image8.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image8.png)</center>
 
 <center>***Figure 5. Selecting Aerial View from the Layer Control***</center>
 
-#### 3.2.2 Layers
+#### Layers
 
-***Functional Requirements Ref: 2.8.1.3-2.8.1.5***
+##### Functional Requirements Ref: 2.8.1.3-2.8.1.5
 
 In addition to the aerial view, the list of layers will be made
 available via the Layer Control. The list will be built dynamically
@@ -271,9 +269,9 @@ A dynamic legend will be displayed to indicate what the objects and
 icons on the map represent, whenever one or more layers are selected. A
 sample dynamic legend can also be seen in Figure 5 above.
 
-#### 3.2.3 Map Navigation
+#### Map Navigation
 
-***Functional Requirements Ref: 2.9***
+##### Functional Requirements Ref: 2.9
 
 The initial map zoom level should display the entire City of Chicago.
 Using the Map Navigation Controls, the user should be able to zoom
@@ -288,9 +286,9 @@ used to zoom where the user is currently located by using the Location
 Services on the mobile device or laptop/workstation, if available and
 with the user’s permission.
 
-#### 3.2.4 Measurement Tools
+#### Measurement Tools
 
->***Functional Requirements Ref: 2.15***
+>##### Functional Requirements Ref: 2.15
 
 > By Clicking on the Measure button on the command bar, measurement
 > tools can be turned on to enable measurement of the following:
@@ -299,15 +297,15 @@ with the user’s permission.
 
 -   Distance around a point
 
-<center>![](media/image9.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image9.png)</center>
 
 <center>***Figure 6. Measuring an Area Using Polygon Tool***</center>
 
-## **3.3 Queries**
+## **Queries**
   
-### 3.3.1 Quick Search
+### Quick Search
 
-***Functional Requirements Ref: 2.12.4, 2.4.1***
+##### Functional Requirements Ref: 2.12.4, 2.4.1
 
 > A Quick Search box can be used to perform common searches that will
 > support the following commands/inputs:
@@ -328,28 +326,7 @@ Weather|Displays a point in the middle of the map showing weather information fo
 crimes|Display crime incidents for the previous day| crimes|crimes|-   Address  - Incident Date  - Primary  - Description  - Current IUCR  - Current IUCR Date  - Status   - Beat|
 Fire Mobile Assets|Displays all fire mobile assets from CMAT by type; If asset type is omitted, all fire mobile assets from CMAT are displayed|fire &lt;asset type&gt;|fire &lt;asset type&gt;|- Direction  - ID  - Type  - Date  - Unit  - Workstation Name  - Speed|
 Business License| Displays business licenses; display last N most recent business licenses; if N is omitted, all business license for the last week is displayed  (Note: if new type of licenses are supported in the future, the type of license needs to be added as a qualifier e.g. “license business 10”|license &lt;N&gt;|license 10| -   Legal Name -   Doing Business As  -   Address  -   Description  -   Status  -   Issued Date -   Expiration Date| 
-Permits|Displays recently issued Rights of Way Permits or Building Permits (for the last week)|permit &lt;permit type&gt;| permit row *Building Permits*  permit building|           -   Permit Number
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Issued Date
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Address
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Permit Type
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            *RoW Permits*
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            In addition to above,
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Company
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Status Description
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Effective Date
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            -   Expiration Date
-                                                                                                                                                                                                                                                            
-                                                                                                                                                                                                                                                            
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Permits|Displays recently issued Rights of Way Permits or Building Permits (for the last week)|permit&lt; permit type&gt;| permit row  permit building| **Building Permits**  -   Permit Number -   Issued Date -   Address  -   Permit Type  **Row Permits** In addition to above,  -   Company -   Status Description -   Effective Date -   Expiration Date
 
 The search results for the above type of search will appear as either
 points on the map or as custom icons, when applicable (a bus icon for a
@@ -377,9 +354,13 @@ Quick Search results can be cleared/reset by clicking on the Clear Data
 button from the command bar. This action will also stop all data
 auto-refresh activities, if any, happening in the background.
 
-![](media/image17.png)
 
-***Figure 7. Quick Search on Tweets***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image10.png)</center>
+
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image11.png)</center>
+
+<center> ***Figure 7. Quick Search on Tweets***</center>
 
 Popups of tweets will have a link that, when clicked, will open in new
 browser window so users can see tweeted content, such as articles or
@@ -387,7 +368,7 @@ photos of a location.
 
 ### Advanced Search
 
-***Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4***
+##### Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 
 The user must be able to select one or more data sets to include in the
 search. He/she must also be able to enter a combination of common
@@ -442,9 +423,11 @@ Finally, a query can be saved along with the selected options on how the
 points are displayed and any customizations performed by the user to the
 tabular view e.g. column sizes, column arrangement, etc.
 
-![](media/image18.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image12.png) </center>
 
-***Figure 8. Advanced Search Screen***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image13.png) </center>
+
+<center> ***Figure 8. Advanced Search Screen***</center>
 
 When a query is submitted, the application will display a message when
 the query execution times out (after X number of minutes
@@ -453,7 +436,7 @@ search service returns no data.
 
 ### Saved Queries
 
-***Functional Requirements Ref: 2.13***
+##### Functional Requirements Ref: 2.13
 
 After search criteria has been entered, the user will have the option to
 save the query by clicking on the Save button. The user can type in a
@@ -463,9 +446,14 @@ also be given the option to save the query using an existing name
 (effectively updating the definition of the old query) on the same
 window. The Cancel button will cancel the save action.
 
-![](media/image21.png)
 
-***Figure 9. Saved Queries Screen***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image14.png)</center>
+
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image15.png)</center>
+
+
+<center> ***Figure 9. Saved Queries Screen***</center>
 
 All previously saved queries are accessible from the Manage Saved
 Queries tab on the main. When this option is selected, a list of the
@@ -487,7 +475,7 @@ query filter and save it as a query under a different name.
 
 ### Data Views
 
-***Functional Requirements Ref: 2.14***
+##### Functional Requirements Ref: 2.14
 
 Query results will be limited to X rows (application-wide configuration,
 to be determined based on performance testing) per data type. If there
@@ -516,14 +504,15 @@ be retrieved and displayed on the map during payback). When a Data
 Playback is requested, playback navigation controls become visible. See
 figure below.
 
-![](media/image22.png)
 
-***Figure 10. Map Showing Data Points and Playback Controls***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image16.png)</center>
 
-  Playback Controls
-  ----------------------------- ---------------------------------------------------------------------------------------------------------------------------
-  1 – Date Time Display
-  2 – Play Button/Time Slider
+<center> ***Figure 10. Map Showing Data Points and Playback Controls***</center>
+
+|Playback Controls|                | 
+|-----------------|----------------|
+|1 – Date Time Display|This will display the date and time as the playback slider is moved (or whenever data is played back)|
+|2 – Play Button/Time Slider|Play will "animate" the data over time within the day, while the Time Slider will let the user control the time manually.|
 
 -   Tabular/Grid View
 
@@ -540,8 +529,11 @@ The user will be able to export the tabular data into a CSV or a
 XLS/XLSX file by clicking on the Export button and selecting the
 respective format.
 
-![](media/image24.png)\
-***Figure 11. Sample Tabular View of Data***
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image17.png)</center>
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image18.png)</center>
+<center>***Figure 11. Sample Tabular View of Data***</center>
 
 -   Heat Map View
 
@@ -549,9 +541,12 @@ A heat map can be generated on-the-fly based on the data points
 currently displayed on the map by clicking on the View Heat Map button.
 The heat map will be based on the density of the data points.
 
-![](media/image26.png)
 
-***Figure 12. Heat map View of Data***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image19.png)</center>
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image20.png)</center>
+
+<center> ***Figure 12. Heat map View of Data***</center>
 
 -   Graph/Chart View
 
@@ -559,9 +554,10 @@ A user must be able to generate a pie, line or bar graph showing the
 data grouped using a column that the user has selected. The graph can be
 exported as a PDF file.
 
-![](media/image27.png)
 
-***Figure 13. 311 Graph Grouped by Status***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image21.png)</center>
+
+<center>***Figure 13. 311 Graph Grouped by Status***</center>
 
 -   Tile Map View
 
@@ -577,10 +573,9 @@ Advanced Search results can be cleared/reset by clicking on the Clear
 Data button from the command bar. This action will also stop all data
 auto-refresh activities, if any, happening in the background.
 
-Tile Maps
----------
+### Tile Maps
 
-***Functional Requirements Ref: 2.14.2.4***
+##### Functional Requirements Ref: 2.14.2.4
 
 Tile Maps will allow the user to visualize on the map high levels of
 variance for 911 and 311 call volume analytics. To access available tile
@@ -597,14 +592,14 @@ is available).
 In addition, the user will have the ability to pick the color scheme for
 the tile map. Clicking on the Submit button will generate the map.
 
-![](media/image28.png)
 
-***Figure 14. Tile Views Screen***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image22.png)</center>
 
-VidSys Camera
--------------
+<center> ***Figure 14. Tile Views Screen***</center>
 
-***Functional Requirements Ref: 2.12.5***
+### VidSys Camera
+
+#### Functional Requirements Ref: 2.12.5
 
 From the Layer control, the camera layer can be turned on. When turned
 on, a dialog box appears asking for user credentials to login to the
@@ -613,8 +608,8 @@ Clicking on a certain point will display basic information about the
 camera and a View Feed link that will allow them to access the video
 feed from OEMC’s VidSys application.
 
-Administration
-==============
+## Administration
+----------------------------------------------
 
 Administration screens can be accessed by clicking on the “Manage”
 button on the application command bar. The “Manage” button will be made
@@ -641,10 +636,11 @@ the following tasks:
 
 -   Modify user email
 
-    1.  User Administration
-        -------------------
+   
+### User Administration
+   
 
-***Functional Requirements Ref: 2.16***
+##### Functional Requirements Ref: 2.16
 
 On the application’s administration page, users with Administrator role
 should be able to add and remove users from WindyGrid Active Directory
@@ -653,9 +649,23 @@ from the menu, a user search screen is displayed where users can be
 searched by typing in the user name (user ID) or given name (will
 require both First and Last Name).
 
-![](media/image30.png)
 
-***Figure 15. Manager Users Screen***
+
+#### Functional Requirements Ref: 2.12.5
+
+From the Layer control, the camera layer can be turned on. When turned
+on, a dialog box appears asking for user credentials to login to the
+VidSys application. Camera locations will show on the map as points.
+Clicking on a certain point will display basic information about the
+camera and a View Feed link that will allow them to access the video
+feed from OEMC’s VidSys application.
+
+)</center>
+
+
+<center>![]((https://github.com/Chicago/opengrid/blob/master/docs/media/image24.png))</center>
+
+<center> ***Figure 15. Manager Users Screen***</center>
 
 The results will be displayed on a list. From the list, the
 administrator should be able to do one of the following operations:
@@ -670,10 +680,9 @@ b)  Update the user’ email address – if the user is from the Public
 
 c)  Add the user to one or more WindyGrid groups (not AD group).
 
-    1.  Group Administration
-        --------------------
+## Group Administration
 
-***Functional Requirements Ref: 2.18-2.19***
+##### Functional Requirements Ref: 2.18-2.19
 
 The administrator must be able to create a WindyGrid group and manage a
 group’s membership.
@@ -685,15 +694,23 @@ able to:
 
 -   Update an existing group
 
-![](media/image32.png)
 
-***Figure 16. Manage Groups Screen***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image25.png)</center>
+
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image26.pn)</center>
+
+<center>***Figure 16. Manage Groups Screen***</center>
 
 -   Add one or more owners to a group
 
-![](media/image34.png)
 
-***Figure 17. Manage Group Owners Screen***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image27.png)</center>
+
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image28.png)</center>
+
+<center> ***Figure 17. Manage Group Owners Screen***</center>
 
 -   View and approve/deny user requests to subscribe to a group
 
@@ -704,27 +721,29 @@ able to:
 
 -   Designate a personal query as a group query
 
-<!-- -->
-
 -   View all email alerts and enable/disable one or more alerts at a
     time (See Manage Alerts screen below)
 
-> ![](media/image35.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image29.png)</center>
 
-***Figure 18. Manage Alerts Screen***
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image30.png)</center>
 
-Data Administration
--------------------
 
-***Functional Requirements Ref: 2.17***
+<center>***Figure 18. Manage Alerts Screen***</center>
+
+
+
+## Data Administration
+
+##### Functional Requirements Ref: 2.17
 
 Note: this requirement, to be able to provide a user interface for
 managing datasets, is mitigated by the new application architecture
 where dataset configuration is all moved to the service side of the
 system, making the process more streamlined and less error-prone.
 
-System Help
-===========
+
+## System Help
 
 ***Functional Requirements Ref: 2.20***
 
