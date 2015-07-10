@@ -448,7 +448,6 @@ window. The Cancel button will cancel the save action.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image14.png)</center>
 
-
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image15.png)</center>
 
 <p align="center"> **Figure 9. Saved Queries Screen**</p>
@@ -607,7 +606,6 @@ camera and a View Feed link that will allow them to access the video
 feed from OEMC’s VidSys application.
 
 ## Administration
-----------------------------------------------
 
 Administration screens can be accessed by clicking on the “Manage”
 button on the application command bar. The “Manage” button will be made
@@ -637,7 +635,6 @@ the following tasks:
    
 ### User Administration
    
-
 ##### Functional Requirements Ref: 2.16
 
 On the application’s administration page, users with Administrator role
@@ -646,7 +643,6 @@ groups. From the Manage pane, when the Manage Users option is selected
 from the menu, a user search screen is displayed where users can be
 searched by typing in the user name (user ID) or given name (will
 require both First and Last Name).
-
 
 #### Functional Requirements Ref: 2.12.5
 
