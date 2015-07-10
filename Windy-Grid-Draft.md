@@ -6,7 +6,7 @@
 
 <p align="center">**Submitted for Review and Approval To**</p>
 
-![COC](https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png)</center>
 
 <p align="center">Department of Innovation & Technology</p>
 
@@ -181,7 +181,7 @@ Figure 1 below.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image3.png)</center>
 
-<center>***Figure 1. WindyGrid 2.0 Login Page***</center>
+<p align="center">***Figure 1. WindyGrid 2.0 Login Page***</p>
 
 *Figure X. Mobile: WindyGrid 2.0 Login Page (Mobile versions of the
 screens will be provided later)*
@@ -197,7 +197,7 @@ enter the user name or password again. (Figure 2)
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image4.png)</center>
 
-<center>***Figure 2. Login Error Message***</center>
+<p align="center">***Figure 2. Login Error Message***</p>
 
 If the login is successful, the main application page is displayed. See
 Section 4.1 for more details.
@@ -212,7 +212,7 @@ to the one on Figure 3 below will be displayed.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image5.png)</center>
 
-<center>***Figure 3. Message when Session Expires***</center>
+<p align="center">***Figure 3. Message when Session Expires***</p>
 
 ## Application Home/Landing Page
 
@@ -225,7 +225,7 @@ to the one on Figure 3 below will be displayed.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)</center>
 
-<center>***Figure 4. WindyGrid 2.0 Landing Page***</center>
+<p align="center">***Figure 4. WindyGrid 2.0 Landing Page***</p>
 
 |**Page Element #**|**Element Name/Description**|
 |---------------------|-----------------------------|
@@ -254,8 +254,7 @@ to the one on Figure 3 below will be displayed.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image8.png)</center>
 
-<center>***Figure 5. Selecting Aerial View from the Layer Control***</center>
-
+<p align="center">***Figure 5. Selecting Aerial View from the Layer Control***</p>
 #### Layers
 
 ##### Functional Requirements Ref: 2.8.1.3-2.8.1.5
@@ -299,7 +298,7 @@ with the user’s permission.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image9.png)</center>
 
-<center>***Figure 6. Measuring an Area Using Polygon Tool***</center>
+<p align="center">***Figure 6. Measuring an Area Using Polygon Tool***</p>
 
 ## **Queries**
   
@@ -360,7 +359,7 @@ auto-refresh activities, if any, happening in the background.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image11.png)</center>
 
-<center> ***Figure 7. Quick Search on Tweets***</center>
+<p align="center"> ***Figure 7. Quick Search on Tweets***</p>
 
 Popups of tweets will have a link that, when clicked, will open in new
 browser window so users can see tweeted content, such as articles or
@@ -427,7 +426,7 @@ tabular view e.g. column sizes, column arrangement, etc.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image13.png) </center>
 
-<center> ***Figure 8. Advanced Search Screen***</center>
+<p align="center"> ***Figure 8. Advanced Search Screen***</p>
 
 When a query is submitted, the application will display a message when
 the query execution times out (after X number of minutes
@@ -453,7 +452,7 @@ window. The Cancel button will cancel the save action.
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image15.png)</center>
 
 
-<center> ***Figure 9. Saved Queries Screen***</center>
+<p align="center"> ***Figure 9. Saved Queries Screen***</p>
 
 All previously saved queries are accessible from the Manage Saved
 Queries tab on the main. When this option is selected, a list of the
@@ -507,7 +506,7 @@ figure below.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image16.png)</center>
 
-<center> ***Figure 10. Map Showing Data Points and Playback Controls***</center>
+<p align="center"> ***Figure 10. Map Showing Data Points and Playback Controls***</p>
 
 |Playback Controls|                | 
 |-----------------|----------------|
@@ -533,7 +532,7 @@ respective format.
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image17.png)</center>
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image18.png)</center>
-<center>***Figure 11. Sample Tabular View of Data***</center>
+<p align="center">***Figure 11. Sample Tabular View of Data***</p>
 
 -   Heat Map View
 
@@ -546,7 +545,7 @@ The heat map will be based on the density of the data points.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image20.png)</center>
 
-<center> ***Figure 12. Heat map View of Data***</center>
+<p align="center">***Figure 12. Heat map View of Data***</p>
 
 -   Graph/Chart View
 
@@ -557,7 +556,7 @@ exported as a PDF file.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image21.png)</center>
 
-<center>***Figure 13. 311 Graph Grouped by Status***</center>
+<p align="center">***Figure 13. 311 Graph Grouped by Status***</p>
 
 -   Tile Map View
 
@@ -595,7 +594,7 @@ the tile map. Clicking on the Submit button will generate the map.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image22.png)</center>
 
-<center> ***Figure 14. Tile Views Screen***</center>
+<p align="center">***Figure 14. Tile Views Screen***</p>
 
 ### VidSys Camera
 
@@ -660,12 +659,10 @@ Clicking on a certain point will display basic information about the
 camera and a View Feed link that will allow them to access the video
 feed from OEMC’s VidSys application.
 
-)</center>
-
 
 <center>![]((https://github.com/Chicago/opengrid/blob/master/docs/media/image24.png))</center>
 
-<center> ***Figure 15. Manager Users Screen***</center>
+<p align="center">***Figure 15. Manager Users Screen***</p>
 
 The results will be displayed on a list. From the list, the
 administrator should be able to do one of the following operations:
@@ -700,17 +697,16 @@ able to:
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image26.pn)</center>
 
-<center>***Figure 16. Manage Groups Screen***</center>
+<p align="center">***Figure 16. Manage Groups Screen***</p>
 
 -   Add one or more owners to a group
-
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image27.png)</center>
 
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image28.png)</center>
 
-<center> ***Figure 17. Manage Group Owners Screen***</center>
+<p align="center">***Figure 17. Manage Group Owners Screen***</p>
 
 -   View and approve/deny user requests to subscribe to a group
 
@@ -728,9 +724,7 @@ able to:
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image30.png)</center>
 
-
-<center>***Figure 18. Manage Alerts Screen***</center>
-
+<p align="center">***Figure 18. Manage Alerts Screen***</p>
 
 
 ## Data Administration
