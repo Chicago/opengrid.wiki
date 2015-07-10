@@ -1,20 +1,19 @@
 
- WindyGrid 2.0 
+<center>WindyGrid 2.0</center> 
 
 Functional Design 
 
- Version 1.2
-
+Version 1.2
 
 **Submitted for Review and Approval To** 
 
-![COC](http://www.chicagocop.com/images/history/symbols/the_corporate_seal_of_chicago_new.gif) 
+![COC](https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png) 
 
- Department of Innovation & Technology 
+Department of Innovation & Technology 
 
- **Submitted By** 
+**Submitted By** 
 
-![EKI](http://www.technologyexecutivesclub.com/sponsorpages/images/eki.gif) 
+![EKI](https://github.com/Chicago/opengrid/blob/master/docs/media/image2.png) 
 
 Electronic Knowledge Interchange 
 
@@ -181,7 +180,7 @@ When the application is initially opened on the browser and no active
 WindyGrid 2.0 session exists, a login window will be displayed. See
 Figure 1 below.
 
-![](media/image3.png)
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image3.png)
 
 <center>***Figure 1. WindyGrid 2.0 Login Page***</center>
 
@@ -198,7 +197,7 @@ permissions to access the system.” The system will allow the user to
 enter the user name or password again. (Figure 2)
 
 
-![](media/image4.png)
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image4.png)
 
 <center>***Figure 2. Login Error Message***</center>
 
@@ -214,7 +213,7 @@ When there has been no server activity on WindyGrid application after 15
 minutes, the user will be logged out automatically and a message similar
 to the one on Figure 3 below will be displayed.
 
-![](media/image5.png)
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image5.png)
 
 <center>***Figure 3. Message when Session Expires***</center>
 
@@ -225,9 +224,9 @@ to the one on Figure 3 below will be displayed.
 
 > The main application page is shown below.
 
-![](media/image33.png)
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image6.png)
 
-![](media/image7.png)
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)
 
 <center>***Figure 4. WindyGrid 2.0 Landing Page***</center>
 
@@ -236,10 +235,10 @@ to the one on Figure 3 below will be displayed.
 | 1 | Quick Search box; clicking on the quick hint icon will display a “cheat sheet” with all the available commands and syntax
 | 2 | Command bar; “Clear Data” will clear the map (enabled only if there is data on the map/table) and table view; “Advanced Search” will bring up the search panel; “Tile Maps” will display list of available tile maps and options and “Manage”, the administration screens. The Manage button is only visible to administrators and group managers.
 | 3 | User panel, displaying the name of the currently logged in user, system data/time (not based on workstation date/time, source TBD) and Help link.
-| 4 | Zoom-in/out controls ![](media/image34.png); Reset zoom ![](media/image35.png); Geo-location control ![](media/image36.png)
+| 4 | Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png); Reset zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image35.png); Geo-location control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)
 | 5 |Measurement tools
-| 6 | Zoom box control ![](media/image37.png); Full-screen control ![](media/image38.png)
-| 7 | Layer control ![](media/image39.png); this will let the user switch between Street View and Aerial View and display list of available layers
+| 6 | Zoom box control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png); Full-screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png)
+| 7 | Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png); this will let the user switch between Street View and Aerial View and display list of available layers
 | 8 | Main map display
 | 9 | Expandable table view panel
 | 10 | Map attribution; this will display a link for any copyright information, terms of use, etc.
