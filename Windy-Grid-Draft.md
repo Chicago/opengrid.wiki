@@ -1,81 +1,42 @@
 <p align="center">WindyGrid 2.0</p>
-
 <p align="center">Functional Design</p>
-
 <p align="center">Version 1.2</p>
-
-<p align="center">**Submitted for Review and Approval To**</p>
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png)</center>
-
+<p align="center"><i>Submitted for Review and Approval To</i></p>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png"> </div>
 <p align="center">Department of Innovation & Technology</p>
-
-<p align="center">**Submitted By**</p> 
-
-![EKI](https://github.com/Chicago/opengrid/blob/master/docs/media/image2.png)
-
+<p align="center"><i>Submitted By</i></p> 
 <p align="center">Electronic Knowledge Interchange</p>
-
 <p align="center">May, 2015</p>
 
-
-
 # Table of Contents
-----------
 
-### [Revision History](#revision-history)
-
-##### [Acceptance](#acceptance)
-
-### [Background and Overview](#background-and-overview)
-
-- [Document Purpose](#document-purpose)
-
-### [System Access](#system-access)
-
-- [User Roles](#user-roles)
-
-- [Login/Logout](#login/logout)
-
-- [Session Timeout](#session-timeout)
-
-### [Application Home/Landing Page](#application-homelanding-page)
-
-#### [Page Layout](#page-layout) 
-
-##### [Map](#map)
-
-- [Base Map](#base-map)
-
-- [Layers](#layers)
-
-- [Map Navigation](#map-navigation)
-
-- [Measurement Tools](#measurement-tools)
-
-### [Queries](#queries)
-
-- [Quick Search](#quick-search)
-
-- [Advanced Search](#advanced-search)
-
-- [Saved Queries](#saved-queries)
-
-- [Data Views](#data-views)
-
-- [Tile Maps](#tile-maps)
-
-- [VidSys Camera](#vidsys-camera)
-
-### [Administration](#administration)
-
-- [User Administration](#user-administration)
-
-- [Group Administration](#group-administration)
-
-- [Data Administration](#data-administration)
-
-### [System Help](#system-help)
+* [Revision History](#revision-history)
+    * [Acceptance](#acceptance)
+* [Background and Overview](#background-and-overview)
+    * [Document Purpose](#document-purpose)
+* [System Access](#system-access)
+    * [User Roles](#user-roles)
+    * [Login/Logout](#login/logout)
+    * [Session Timeout](#session-timeout)
+* [Application Home/Landing Page](#application-homelanding-page)
+    * [Page Layout](#page-layout) 
+        * [Map](#map)
+        * [Base Map](#base-map)
+        * [Layers](#layers)
+        * [Map Navigation](#map-navigation)
+        * [Measurement Tools](#measurement-tools)
+* [Queries](#queries)
+    * [Quick Search](#quick-search)
+    * [Advanced Search](#advanced-search)
+    * [Saved Queries](#saved-queries)
+    * [Data Views](#data-views)
+    * [Tile Maps](#tile-maps)
+    * [VidSys Camera](#vidsys-camera)
+* [Administration](#administration)
+    * [User Administration](#user-administration)
+    * [Group Administration](#group-administration)
+    * [Data Administration](#data-administration)
+* [System Help](#system-help)
 
 
 ## **Revision History**
