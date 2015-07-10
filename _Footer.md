@@ -1,0 +1,1 @@
+<div align="center"><a href="http://creativecommons.org/licenses/by/4.0/"><img src="http://mirrors.creativecommons.org/presskit/cc.primary.srr.gif"></a></div>
