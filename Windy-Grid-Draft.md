@@ -5,6 +5,7 @@
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png"> </div>
 <p align="center">Department of Innovation & Technology</p>
 <p align="center"><i>Submitted By</i></p> 
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/eki.gif"> </div>
 <p align="center">Electronic Knowledge Interchange</p>
 <p align="center">May, 2015</p>
 
@@ -173,7 +174,7 @@ to the one on Figure 3 below will be displayed.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image5.png)</center>
 
-<p align="center">***Figure 3. Message when Session Expires***</p>
+<p align="center">**Figure 3. Message when Session Expires**</p>
 
 ## Application Home/Landing Page
 
@@ -646,11 +647,10 @@ able to:
 
 -   Update an existing group
 
-
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image25.png)</center>
 
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image26.pn)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image26.png)</center>
 
 <p align="center">**Figure 16. Manage Groups Screen**</p>
 
