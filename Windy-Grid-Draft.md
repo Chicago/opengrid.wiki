@@ -623,7 +623,7 @@ b)  Update the user’ email address – if the user is from the Public
 
 c)  Add the user to one or more WindyGrid groups (not AD group).
 
-## Group Administration
+### Group Administration
 
 ##### Functional Requirements Ref: 2.18-2.19
 
