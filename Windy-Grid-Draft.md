@@ -606,17 +606,7 @@ from the menu, a user search screen is displayed where users can be
 searched by typing in the user name (user ID) or given name (will
 require both First and Last Name).
 
-#### Functional Requirements Ref: 2.12.5
-
-From the Layer control, the camera layer can be turned on. When turned
-on, a dialog box appears asking for user credentials to login to the
-VidSys application. Camera locations will show on the map as points.
-Clicking on a certain point will display basic information about the
-camera and a View Feed link that will allow them to access the video
-feed from OEMC’s VidSys application.
-
-
-<center>![]((https://github.com/Chicago/opengrid/blob/master/docs/media/image24.png))</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image24.png)</center>
 
 <p align="center">**Figure 15. Manager Users Screen**</p>
 
