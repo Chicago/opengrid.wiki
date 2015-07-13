@@ -440,7 +440,7 @@ to be determined based on performance testing) per data type. If there
 are results more than X rows, a message is displayed asking the user to
 refine the search criteria.
 
--   Map View
+###### Map View
 
 For any spatially relevant dataset, the resulting data points will be
 displayed as dot/circles on the map, with the user-specified size, color
@@ -472,7 +472,7 @@ figure below.
 |1 – Date Time Display|This will display the date and time as the playback slider is moved (or whenever data is played back)|
 |2 – Play Button/Time Slider|Play will "animate" the data over time within the day, while the Time Slider will let the user control the time manually.|
 
--   Tabular/Grid View
+###### Tabular/Grid View
 
 A tabular view will be displayed for each result set. The columns
 displayed will vary by the type of dataset selected. The table columns
@@ -494,7 +494,7 @@ respective format.
 
 <p align="center">**Figure 11. Sample Tabular View of Data**</p>
 
--   Heat Map View
+###### Heat Map View
 
 A heat map can be generated on-the-fly based on the data points
 currently displayed on the map by clicking on the View Heat Map button.
@@ -507,7 +507,7 @@ The heat map will be based on the density of the data points.
 
 <p align="center">**Figure 12. Heat map View of Data**</p>
 
--   Graph/Chart View
+###### Graph/Chart View
 
 A user must be able to generate a pie, line or bar graph showing the
 data grouped using a column that the user has selected. The graph can be
@@ -518,7 +518,7 @@ exported as a PDF file.
 
 <p align="center">**Figure 13. 311 Graph Grouped by Status**</p>
 
--   Tile Map View
+###### Tile Map View
 
 A choropleth map can be generated on-the-fly based on the data currently
 displayed on the table by clicking on the View Tile Map button. The data
@@ -526,7 +526,7 @@ will be grouped by the selected predefined boundary from dropdown (as
 listed on Section 3.3.2) and will be based on the density of the data
 points. See Figure 11 above.
 
--   Clearing Advanced Search Results
+###### Clearing Advanced Search Results
 
 Advanced Search results can be cleared/reset by clicking on the Clear
 Data button from the command bar. This action will also stop all data
