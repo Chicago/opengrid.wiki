@@ -15,7 +15,7 @@ Natural Language Processing (e.g., OpenNLP) can identify these principal compone
 
 * 911 calls in Rogers Park
 
-Resulting query: Dataset == 911p AND Community Area == Rogers Park
+Resulting query: `Dataset == 911p AND Community Area == Rogers Park`
 
 * Burglaries in Rogers Park
 
@@ -23,11 +23,11 @@ Though similar to previous example, this can be more complex. Burglaries could c
 
 In the absence of specific dates, the application could rely upon our current protocol to displaying a fixed number (e.g., 6,000) of the most recent data points.
 
-Resulting query: Dataset == Crimes AND Dataset == 911p WHERE Primary Description == Burglaries AND Community Area == Rogers Park
+Resulting query: `Dataset == Crimes AND Dataset == 911p WHERE Primary Description == Burglaries AND Community Area == Rogers Park`
 
 * Tweets about Chicago Bulls on May 20, 2015
 
-Resulting query: Dataset == Twitter WHERE Twitter.text == "Chicago Bulls" AND Date == "2015-05-20"
+Resulting query: `Dataset == Twitter WHERE Twitter.text == "Chicago Bulls" AND Date == "2015-05-20"`
 
 Crimes between May 20, 2015 and June 26, 2015
 
@@ -35,7 +35,7 @@ Buses around City Hall
 
 Some default will have to be chosen if the distance isn't specified
 
-Resulting query: Dataset == CTA AND geoWithin: {center, (41,8657, -87.7611)}
+Resulting query: `Dataset == CTA AND geoWithin: {center, (41,8657, -87.7611)}`
 
 ### Burglaries in Rogers Park
 
