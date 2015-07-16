@@ -21,7 +21,11 @@ Examples of building data includes:
 
 Right now, searching on OpenGrid essentially consists of polygons on a map. Some are pre-defined while some are user-defined. For instance, searching for events along a street will often require the user to carefully align a 'line' polygon with a street. 
 
-Alternative, interactive buildings and streets could introduce new search functionality. Conceivably, a user could click on the street segment(s) and conduct a query for events on that street(s). Likewise, users could click on building(s) and conduct queries for events at that location(s).
+Alternative, interactive buildings and streets could introduce new search functionality. Conceivably, a user could click on the street segment(s) and conduct a query for events on that street(s). Likewise, users could click on building(s) and conduct queries for events at that location(s). 
+
+### Google Street View
+
+Clicking on a building or street could also provide users the option to present a street view of that area. For buildings, Google's [interior views](http://www.thewire.com/technology/2011/10/google-street-view-now-takes-you-inside-buildings/44176/) could also provide an interior shot of buildings as well.
 
 Interactive buildings and street segments should also consider new search functionality and interaction.
 
