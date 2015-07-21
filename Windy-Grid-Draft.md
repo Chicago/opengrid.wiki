@@ -272,7 +272,7 @@ with the user’s permission.
 > support the following commands/inputs:
 
 |**Query Type**|**Description**|**Command Syntax**|**Sample**|**Display Columns on Search Result**|
-|-----|-----|---|----|-------|                                                                                                                                                                         
+|:---|:----|:----|:----|:-------|                                                                                                                                                                         
 |Address |Finds the specified address using the Map/GIS Service|&lt;number&gt;&lt;direction&gt;&lt;streetname&gt;| 50 W. Washington|N/A; simply displayed as marker on the map|                                                                                                       
 |Latitude and Longitude|Displays a marker to show location of latitude and longitude entered |                                  &lt;latitude&gt;, &lt;longitude&gt;|41.8270, -87.6423|N/A; simply displayed as marker on the map|
 Place Name|Shows location of the place specified|&lt;name of place&gt;|Daley Center|N/A; simply displayed as marker on the map|
@@ -281,7 +281,7 @@ CMAT Asset Type| Displays locations of CMAT assets with type specified|cmat &lt;
 Buses|Shows current location of bus with ID entered; If bus id is omitted, current locations of all CTA buses are displayed|bus &lt;bus number&gt;| bus 6642| <u1><li>Direction</li> <u1><li>Bus ID</li>  <u1><li>Route</li> <u1><li>Speed</li>  <u1><li>Date</li>|
 Bus Route|Shows all buses for the specified bus route|route &lt;bus route number&gt;|route 85|See Buses above|                                                                             
 Tweets|Displays recent tweets matching keyword, if provided. keyword can be a bareword or a double-quoted set of words.|tweet &lt;keyword&gt;|tweet|<u1><li>Date</li> <u1><li>Screen Name</li>  <u1><li>Text</li> <u1><li>City</li>|
-Weather|Displays a point in the middle of the map showing weather information for the zip code|weather &lt;zip code&gt;|weather 60601|<u1><li>Temperature in (Fahrenheit)</li>  <u1><li>Wind</li> <u1><li>Conditions</li><u1><li>Humidity</li> <u1><li>Forecast</li>|
+Weather|Displays a point in the middle of the map showing weather information for the zip code|weather&lt;zip code&gt;|weather 60601|<u1><li>Temperature in (Fahrenheit)</li>  <u1><li>Wind</li> <u1><li>Conditions</li><u1><li>Humidity</li> <u1><li>Forecast</li>|
 311|Displays 311 calls for the last hour|311|311|<u1><li>Creation Date/time</li> <u1><li>Status</li>  <u1><li>Call Type (code)</li> <u1><li>Call Description</li> <u1><li>Address</li> <u1><li> Ward</li>|
 911|Displays 911 calls (both Fire and Police) for the last hour|                                                                   911|911|<u1><li>Creation Date/time</li>  <u1><li>Call Type</li>  <u1><li>Address</li>  <u1><li>Beat #</li> <u1><li>District #</li>|
 crimes|Display crime incidents for the previous day| crimes|crimes|<u1><li>Address</li>  <u1><li>Incident Date</li>  <u1><li>Primary</li>  <u1><li>Description</li>  <u1><li>Current IUCR</li>  <u1><li>Current IUCR Date</li>  <u1><li>Status</li>   <u1><li>Beat</li>|
