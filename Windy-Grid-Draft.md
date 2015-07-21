@@ -272,7 +272,7 @@ with the user’s permission.
 > support the following commands/inputs:
 
 |**Query Type**|**Description**|**Command Syntax**|**Sample**| **Display Columns on Search Result**|
-|--------------|---------------|------------------|----------|-------------------------------------|                                                                                                                                                                         
+|----------|--------------|------------|----------|------------------------------------------------------|                                                                                                                                                                         
 |Address |Finds the specified address using the Map/GIS Service|&lt;number&gt; &lt;direction&gt;&lt;streetname&gt;| 50 W. Washington|N/A; simply displayed as marker on the map|                                                                                                       
 |Latitude and Longitude|Displays a marker to show location of latitude and longitude entered |                                    &lt;latitude&gt;, &lt;longitude&gt;|41.8270, -87.6423|N/A; simply displayed as marker on the map|
 Place Name|Shows location of the place specified|                                                                                  &lt;name of place&gt;|Daley Center|N/A; simply displayed as marker on the map|
