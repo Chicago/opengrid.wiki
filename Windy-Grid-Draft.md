@@ -271,23 +271,83 @@ with the user’s permission.
 > A Quick Search box can be used to perform common searches that will
 > support the following commands/inputs:
 
-|**Query Type**|**Description**|**Command Syntax**|**Sample**|**Display Columns on Search Result**|
-|:---|:----|:----|:----|:-------|                                                                                                                                                                         
-|Address |Finds the specified address using the Map/GIS Service|&lt;number&gt;&lt;direction&gt;&lt;streetname&gt;| 50 W. Washington|N/A; simply displayed as marker on the map|                                                                                                       
-|Latitude and Longitude|Displays a marker to show location of latitude and longitude entered |                                  &lt;latitude&gt;, &lt;longitude&gt;|41.8270, -87.6423|N/A; simply displayed as marker on the map|
-Place Name|Shows location of the place specified|&lt;name of place&gt;|Daley Center|N/A; simply displayed as marker on the map|
-CMAT|Shows location of the CMAT asset; If asset id is omitted, current locations of all CMAT assets are displayed|                    cmat &lt;asset ID&gt;|cmat s10121|<u1><li>Direction</li> <u1><li>ID</li>  <u1><li>Type</li>  <u1><li>Date</li>  <u1><li>Speed</li> <u1><li>GPS Status</li> <u1><li>GPS Fix</li>|
-CMAT Asset Type| Displays locations of CMAT assets with type specified|cmat &lt;asset type name&gt;|cmat suv|See CMAT above|                                                          
-Buses|Shows current location of bus with ID entered; If bus id is omitted, current locations of all CTA buses are displayed|bus &lt;bus number&gt;| bus 6642| <u1><li>Direction</li> <u1><li>Bus ID</li>  <u1><li>Route</li> <u1><li>Speed</li>  <u1><li>Date</li>|
-Bus Route|Shows all buses for the specified bus route|route &lt;bus route number&gt;|route 85|See Buses above|                                                                             
-Tweets|Displays recent tweets matching keyword, if provided. keyword can be a bareword or a double-quoted set of words.|tweet &lt;keyword&gt;|tweet|<u1><li>Date</li> <u1><li>Screen Name</li>  <u1><li>Text</li> <u1><li>City</li>|
-Weather|Displays a point in the middle of the map showing weather information for the zip code|weather&lt;zip code&gt;|weather 60601|<u1><li>Temperature in (Fahrenheit)</li>  <u1><li>Wind</li> <u1><li>Conditions</li><u1><li>Humidity</li> <u1><li>Forecast</li>|
-311|Displays 311 calls for the last hour|311|311|<u1><li>Creation Date/time</li> <u1><li>Status</li>  <u1><li>Call Type (code)</li> <u1><li>Call Description</li> <u1><li>Address</li> <u1><li> Ward</li>|
-911|Displays 911 calls (both Fire and Police) for the last hour|                                                                   911|911|<u1><li>Creation Date/time</li>  <u1><li>Call Type</li>  <u1><li>Address</li>  <u1><li>Beat #</li> <u1><li>District #</li>|
-crimes|Display crime incidents for the previous day| crimes|crimes|<u1><li>Address</li>  <u1><li>Incident Date</li>  <u1><li>Primary</li>  <u1><li>Description</li>  <u1><li>Current IUCR</li>  <u1><li>Current IUCR Date</li>  <u1><li>Status</li>   <u1><li>Beat</li>|
-Fire Mobile Assets|Displays all fire mobile assets from CMAT by type; If asset type is omitted, all fire mobile assets from CMAT are displayed|fire &lt;asset type&gt;|fire &lt;asset type&gt;|<u1><li>Direction</li>  <u1><li>ID  </li> <u1><li>Type</li> <u1><li>Date</li>  <u1><li>Unit</li>  <u1><li>Workstation Name</li>  <u1><li>Speed</li>|
-Business License| Displays business licenses; display last N most recent business licenses; if N is omitted, all business license for the last week is displayed  (Note: if new type of licenses are supported in the future, the type of license needs to be added as a qualifier e.g. “license business 10”|license &lt;N&gt;|license 10|<u1><li>Legal Name</li> <u1><li>Doing Business As</li> <u1><li>Address</li> <u1><li>Description</li><u1><li>Status</li>  <u1><li>Issued Date</li> <u1><li>Expiration Date</li>| 
-Permits|Displays recently issued Rights of Way Permits or Building Permits (for the last week)|permit&lt; permit type&gt;|permit row  permit building|**Building Permits** <u1><li>Permit Number</li> <u1><li>Issued Date</li>   <u1><li>Address</li>  <u1><li>Permit Type</li> **Row Permits** In addition to above,  <u1><li>Company</li> <u1><li>Status Description</li> <u1><li>Effective Date</li> <u1><li>Expiration Date</li>
+<table>
+    <col style="width:15%">
+    <col style="width:30%">
+    <col style="width:5%">
+    <col style="width:5%">
+    <col style="width:45%">
+    <thead>   
+   <tr>
+	
+        <th>Query Type</th>
+        <th>Description</th>
+        <th>Command Syntax</th>
+	<th>Sample</th>
+	<th>Display Columns on Search Result</th>
+
+    </tr>
+    <tr>
+        <td width="10%">Address</td> <TD width="30%">Finds the specified address using the Map/GIS Service</TD>	<TD>&lt;number&gt;&lt;direction&gt;&lt;streetname&gt;</TD> <TD>50 W. Washington</TD> <TD>N/A; simply displayed as marker on the map</TD>     
+    </tr>
+
+	<tr>
+        <td>Latitude and Longitude</td>	<TD>Displays a marker to show location of latitude and longitude entered</TD> <TD>&lt;latitude&gt;, &lt;longitude&gt;</TD> <TD>41.8270, -87.6423</TD> <TD>N/A; simply displayed as marker on the map</TD>       
+    </tr>
+	
+	<tr>
+        <td>Place Name</td> <TD>Shows location of the place specified</TD> <TD>&lt;name of place&gt;</TD> <TD>Daley Center</TD> <TD>N/A; simply displayed as marker on the map</TD>
+    </tr>
+	
+	<tr>
+        <td>CMAT</td> <TD>Shows location of the CMAT asset; If asset id is omitted, current locations of all CMAT assets are displayed</TD> <TD>cmat &lt;asset ID&gt;</TD> <TD>cmat s10121</TD> <TD><ul><li>Direction</li> <li>ID</li> <li>Type</li> <li>Date</li> <li>Speed</li> <li>GPS Status</li> <li>GPS Fix</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>CMAT Asset Type</td> <TD>Displays locations of CMAT assets with type specified</TD> <TD>cmat &lt;asset type name&gt;</TD> <TD>cmat suv</TD> <TD>See CMAT above</TD>
+    </tr>
+	
+	<tr>
+        <td>Buses</td> <TD>Shows current location of bus with ID entered; If bus id is omitted, current locations of all CTA buses are displayed</TD> <TD>bus &lt;bus number&gt;</TD> <TD>bus 6642</TD> <TD><ul><li>Direction</li> <li>Bus ID</li> <li>Route</li> <li>Speed</li> <li>Date</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>Bus Route</td> <TD>Shows all buses for the specified bus route</TD> <TD>route &lt;bus route number&gt;</TD> <TD>route 85</TD>	<TD>See Buses above</TD>
+    </tr>
+	
+	<tr>
+        <td>Tweets</td> <TD>Displays recent tweets matching keyword, if provided. Keyword can be a bareword or a double-quoted set of words.</TD> <TD>tweet &lt;keyword&gt;</TD> <TD>tweet</TD> <TD><ul><li>Date</li> <li>Screen Name</li> <li>Text</li> <li>City</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>Weather</td> <TD>Displays a point in the middle of the map showing weather information for the zip code</TD> <TD>weather&lt;zip code&gt;</TD> <TD>weather 60601</TD> <TD><ul><li>Temperature in (Fahrenheit)</li>  <li>Wind</li> <li>Conditions</li> <li>Humidity</li> <li>Forecast</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>311</td> <TD>Displays 311 calls for the last hour</TD> <TD>311</TD> <TD>311</TD> <TD><ul><li>Creation Date/time</li> <li>Status</li> <li>Call Type (code)</li> <li>Call Description</li> <li>Address</li> <li> Ward</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>911</td> <TD>Displays 911 calls (both Fire and Police) for the last hour</TD> <TD>911</TD> <TD>911</TD> <TD><ul><li>Creation Date/time</li> <li>Call Type</li> <li>Address</li> <li>Beat #</li> <li>District #</li></ul></TD>
+    </tr>
+	
+	
+	<tr>
+        <td>Crimes</td> <TD>Display crime incidents for the previous day</TD> <TD>Crimes</TD> <TD>Crimes</TD> <TD><ul><li>Address</li> <li>Incident Date</li> <li>Primary</li> <li>Description</li> <li>Current IUCR</li> <li>Current IUCR Date</li> <li>Status</li> <li>Beat</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>Fire Mobile Assets</td> <TD>Displays all fire mobile assets from CMAT by type; If asset type is omitted, all fire mobile assets from CMAT are displayed</TD> <TD>fire &lt;asset type&gt;</TD> <TD>fire &lt;asset type&gt;</TD> <TD><ul><li>Direction</li> <li>ID</li> <li>Type</li> <li>Date</li> <li>Unit</li> <li>Workstation Name</li> <li>Speed</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>Business License</td> <TD>Displays business licenses; display last N most recent business licenses; if N is omitted, all business license for the last week is displayed  (Note: if new type of licenses are supported in the future, the type of license needs to be added as a qualifier e.g. “license business 10”</TD> <TD>license &lt;N&gt;</TD> <TD>license 10</TD> <TD><ul><li>Legal Name</li> <li>Doing Business As</li> <li>Address</li><li>Description</li> <li>Status</li> <li>Issued Date</li> <li>Expiration Date</li></ul></TD>
+    </tr>
+	
+	<tr>
+        <td>Permits</td> <TD>Displays recently issued Rights of Way Permits or Building Permits (for the last week) </TD> <TD>permit&lt; permit type&gt;</TD> <TD>permit row  permit building</TD> <TD><u><b>Building Permits</u></b> <ul><li>Permit Number</li> <li>Issued Date</li> <li>Address</li> <li>Permit Type</li></ul> <u><b>Row Permits</u></b> <p>In addition to above,</p><ul><li>Company</li> <li>Status Description</li> <li>Effective Date</li> <li>Expiration Date</li></ul></TD>
+</tr>
+</table>
 
 The search results for the above type of search will appear as either
 points on the map or as custom icons, when applicable (a bus icon for a
