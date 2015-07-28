@@ -261,13 +261,11 @@ with the user’s permission.
     <col style="width:45%">
     <thead>   
    <tr>
-	
         <th>Query Type</th>
         <th>Description</th>
         <th>Command Syntax</th>
 	<th>Sample</th>
 	<th>Display Columns on Search Result</th>
-
     </tr>
     <tr>
         <td width="10%">Address</td> <TD width="30%">Finds the specified address using the Map/GIS Service</TD>	<TD>&lt;number&gt;&lt;direction&gt;&lt;streetname&gt;</TD> <TD>50 W. Washington</TD> <TD>N/A; simply displayed as marker on the map</TD>     
@@ -285,7 +283,7 @@ with the user’s permission.
     </tr>
 	
 	<tr>
-        <td>Weather</td> <TD>Displays a point in the middle of the map showing weather information for the zip code</TD> <TD>weather&lt;zip code&gt;</TD> <TD>weather 60601</TD> <TD><ul><li>Temperature in (Fahrenheit)</li>  <li>Wind</li> <li>Conditions</li> <li>Humidity</li> <li>Forecast</li></ul></TD>
+        <td>Weather</td> <TD>Displays a point in the middle of the map showing weather information for the zip code</TD> <TD>weather &lt;zip code&gt;</TD> <TD>weather 60601</TD> <TD><ul><li>Temperature in (Fahrenheit)</li>  <li>Wind</li> <li>Conditions</li> <li>Humidity</li> <li>Forecast</li></ul></TD>
     </tr>
 </table>
 
