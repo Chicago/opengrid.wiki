@@ -1,4 +1,4 @@
-<p align="center">WindyGrid 2.0</p>
+<p align="center">OpenGrid 1.0</p>
 <p align="center">Functional Design</p>
 <p align="center">Version 1.2</p>
 <p align="center"><i>Submitted for Review and Approval To</i></p>
@@ -31,12 +31,9 @@
     * [Advanced Search](#advanced-search)
     * [Saved Queries](#saved-queries)
     * [Data Views](#data-views)
-    * [Tile Maps](#tile-maps)
-    * [VidSys Camera](#vidsys-camera)
 * [Administration](#administration)
     * [User Administration](#user-administration)
     * [Group Administration](#group-administration)
-    * [Data Administration](#data-administration)
 * [System Help](#system-help)
 
 
@@ -44,14 +41,7 @@
 
 |**Revision**|**Date**  |**Author** | **Notes**  
 |------------|----------|-----------|--------------------
-|1.0         |05/11/2015| EKI       |Initial Version 
-|1.1         |05/15/2015| EKI       |Updated based on feedback from review 
-|            |          |           |Updated 2.1. User Roles with 
-|            |          |           |Added new quick search commands granular privileges 
-|            |          |           |Updated screenshots                                     
-|1.2         |06/04/2015| EKI       |Updated based on feedback from review 
-|            |          |           |Updated screenshots as needed 
-
+|1.0         |07/28/2015| EKI       |Initial Version 
 
 **Acceptance**
 ---------------------------------------------------------------------------------
@@ -100,18 +90,13 @@ again, translate well to mobile devices.
 ### Document Purpose
 
 This document provides the detailed Functional Design for the
-**WindyGrid 2.0 application**. This requirements document is one of the
+**OpenGrid 1.0 application**. This design document is one of the
 deliverables in the Design Phase of the project and is the basis for
 application low-level design.
 
 ## System Access
 
-The system, like the existing WindyGrid version, will allow access to
-authorized users from both the City Network and Public Safety Network.
-City staff will login to the system using the same username and password
-they use to access their email while the Police staff will use their
-Oracle ID and password (the same username and password they use to
-access the CLEAR application).
+OpenGrid has to be customized to an end user security systems in order to gain access.
 
 ### User Roles
 
@@ -129,23 +114,21 @@ functions as shown in the table below.
 | Full-access – Reporting (a.k.a. Level 1 - Reporting)|||√|√|
 
 This is the same way WindyGrid’s user roles are structured today.
-Existing Windy Grid groups on the City’s Active Directory and Oracle
-LDAP (used for authenticating police staff) will be leveraged.
 
 ### Login/Logout
 
 ##### Functional Requirements Ref: 2.2.1-2.2.4, 2.2.6
 
 When the application is initially opened on the browser and no active
-WindyGrid 2.0 session exists, a login window will be displayed. See
+OpenGrid 1.0 session exists, a login window will be displayed. See
 Figure 1 below.
 
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image3.png)</center>
 
-<p align="center">**Figure 1. WindyGrid 2.0 Login Page**</p>
+<p align="center">**Figure 1. OpenGrid 1.0 Login Page**</p>
 
-*Figure X. Mobile: WindyGrid 2.0 Login Page (Mobile versions of the
+*Figure X. Mobile: OpenGrid 1.0 Login Page (Mobile versions of the
 screens will be provided later)*
 
 The Login button will be disabled until both User Name and Password have
@@ -168,7 +151,7 @@ Section 4.1 for more details.
 
 ##### Functional Requirements Ref: 2.2.5
 
-When there has been no server activity on WindyGrid application after 15
+When there has been no server activity on OpenGrid application after 15
 minutes, the user will be logged out automatically and a message similar
 to the one on Figure 3 below will be displayed.
 
@@ -187,7 +170,7 @@ to the one on Figure 3 below will be displayed.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)</center>
 
-<p align="center">**Figure 4. WindyGrid 2.0 Landing Page**</p>
+<p align="center">**Figure 4. OpenGrid 1.0 Landing Page**</p>
 
 |**Page Element #**|**Element Name/Description**|
 |---------------------|-----------------------------|
@@ -202,7 +185,7 @@ to the one on Figure 3 below will be displayed.
 | 9 | Expandable table view panel
 | 10 | Map attribution; this will display a link for any copyright information, terms of use, etc.
 
-*Figure X. Mobile: WindyGrid 2.0 Main Page (to be supplied later)*
+*Figure X. Mobile: OpenGrid 1.0 Main Page (to be supplied later)*
 
 ### Map
     
@@ -234,8 +217,7 @@ sample dynamic legend can also be seen in Figure 5 above.
 
 ##### Functional Requirements Ref: 2.9
 
-The initial map zoom level should display the entire City of Chicago.
-Using the Map Navigation Controls, the user should be able to zoom
+The initial map zoom level is configurable (OpenGrid has been configured to display the entire City Of Chicago by default.). Using the Map Navigation Controls, the user should be able to zoom
 in/out, pan in any direction and reset the zoom level to default. Once
 the map zoom has been customized by the user, it will not reset to the
 default zoom until the user logs out and logs back in or the Reset Zoom
@@ -298,23 +280,6 @@ with the user’s permission.
 	<tr>
         <td>Place Name</td> <TD>Shows location of the place specified</TD> <TD>&lt;name of place&gt;</TD> <TD>Daley Center</TD> <TD>N/A; simply displayed as marker on the map</TD>
     </tr>
-	
-	<tr>
-        <td>CMAT</td> <TD>Shows location of the CMAT asset; If asset id is omitted, current locations of all CMAT assets are displayed</TD> <TD>cmat &lt;asset ID&gt;</TD> <TD>cmat s10121</TD> <TD><ul><li>Direction</li> <li>ID</li> <li>Type</li> <li>Date</li> <li>Speed</li> <li>GPS Status</li> <li>GPS Fix</li></ul></TD>
-    </tr>
-	
-	<tr>
-        <td>CMAT Asset Type</td> <TD>Displays locations of CMAT assets with type specified</TD> <TD>cmat &lt;asset type name&gt;</TD> <TD>cmat suv</TD> <TD>See CMAT above</TD>
-    </tr>
-	
-	<tr>
-        <td>Buses</td> <TD>Shows current location of bus with ID entered; If bus id is omitted, current locations of all CTA buses are displayed</TD> <TD>bus &lt;bus number&gt;</TD> <TD>bus 6642</TD> <TD><ul><li>Direction</li> <li>Bus ID</li> <li>Route</li> <li>Speed</li> <li>Date</li></ul></TD>
-    </tr>
-	
-	<tr>
-        <td>Bus Route</td> <TD>Shows all buses for the specified bus route</TD> <TD>route &lt;bus route number&gt;</TD> <TD>route 85</TD>	<TD>See Buses above</TD>
-    </tr>
-	
 	<tr>
         <td>Tweets</td> <TD>Displays recent tweets matching keyword, if provided. Keyword can be a bareword or a double-quoted set of words.</TD> <TD>tweet &lt;keyword&gt;</TD> <TD>tweet</TD> <TD><ul><li>Date</li> <li>Screen Name</li> <li>Text</li> <li>City</li></ul></TD>
     </tr>
@@ -322,31 +287,6 @@ with the user’s permission.
 	<tr>
         <td>Weather</td> <TD>Displays a point in the middle of the map showing weather information for the zip code</TD> <TD>weather&lt;zip code&gt;</TD> <TD>weather 60601</TD> <TD><ul><li>Temperature in (Fahrenheit)</li>  <li>Wind</li> <li>Conditions</li> <li>Humidity</li> <li>Forecast</li></ul></TD>
     </tr>
-	
-	<tr>
-        <td>311</td> <TD>Displays 311 calls for the last hour</TD> <TD>311</TD> <TD>311</TD> <TD><ul><li>Creation Date/time</li> <li>Status</li> <li>Call Type (code)</li> <li>Call Description</li> <li>Address</li> <li> Ward</li></ul></TD>
-    </tr>
-	
-	<tr>
-        <td>911</td> <TD>Displays 911 calls (both Fire and Police) for the last hour</TD> <TD>911</TD> <TD>911</TD> <TD><ul><li>Creation Date/time</li> <li>Call Type</li> <li>Address</li> <li>Beat #</li> <li>District #</li></ul></TD>
-    </tr>
-	
-	
-	<tr>
-        <td>Crimes</td> <TD>Display crime incidents for the previous day</TD> <TD>Crimes</TD> <TD>Crimes</TD> <TD><ul><li>Address</li> <li>Incident Date</li> <li>Primary</li> <li>Description</li> <li>Current IUCR</li> <li>Current IUCR Date</li> <li>Status</li> <li>Beat</li></ul></TD>
-    </tr>
-	
-	<tr>
-        <td>Fire Mobile Assets</td> <TD>Displays all fire mobile assets from CMAT by type; If asset type is omitted, all fire mobile assets from CMAT are displayed</TD> <TD>fire &lt;asset type&gt;</TD> <TD>fire &lt;asset type&gt;</TD> <TD><ul><li>Direction</li> <li>ID</li> <li>Type</li> <li>Date</li> <li>Unit</li> <li>Workstation Name</li> <li>Speed</li></ul></TD>
-    </tr>
-	
-	<tr>
-        <td>Business License</td> <TD>Displays business licenses; display last N most recent business licenses; if N is omitted, all business license for the last week is displayed  (Note: if new type of licenses are supported in the future, the type of license needs to be added as a qualifier e.g. “license business 10”</TD> <TD>license &lt;N&gt;</TD> <TD>license 10</TD> <TD><ul><li>Legal Name</li> <li>Doing Business As</li> <li>Address</li><li>Description</li> <li>Status</li> <li>Issued Date</li> <li>Expiration Date</li></ul></TD>
-    </tr>
-	
-	<tr>
-        <td>Permits</td> <TD>Displays recently issued Rights of Way Permits or Building Permits (for the last week) </TD> <TD>permit&lt; permit type&gt;</TD> <TD>permit row  permit building</TD> <TD><u><b>Building Permits</u></b> <ul><li>Permit Number</li> <li>Issued Date</li> <li>Address</li> <li>Permit Type</li></ul> <u><b>Row Permits</u></b> <p>In addition to above,</p><ul><li>Company</li> <li>Status Description</li> <li>Effective Date</li> <li>Expiration Date</li></ul></TD>
-</tr>
 </table>
 
 The search results for the above type of search will appear as either
@@ -365,19 +305,13 @@ refreshed every set interval depending on the type of data:
 
 -   Tweets (30 seconds)
 
--   911 service calls (30 seconds)
-
--   311 service calls (15 minutes)
-
 Clearing Quick Search Results
 
 Quick Search results can be cleared/reset by clicking on the Clear Data
 button from the command bar. This action will also stop all data
 auto-refresh activities, if any, happening in the background.
 
-
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image10.png)</center>
-
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image11.png)</center>
 
@@ -393,43 +327,12 @@ photos of a location.
 
 The user must be able to select one or more data sets to include in the
 search. He/she must also be able to enter a combination of common
-criteria such as date range and filters specific to the dataset: Service
-Request Number for 311 data, for example.
+criteria such as date range and filters specific to the dataset,for example.
 
 To further filter the search results, a geo-spatial filter can be
 specified by drawing a polygon or selecting one of the pre-defined
 boundaries listed below and selecting one or more values from the list
 of valid values:
-
--   Citywide
-
--   Census Block
-
--   Census Tract
-
--   CDOT Asphalt District
-
--   CDOT Electric District
-
--   Community Area
-
--   CPS Safe Passage
-
--   Fire Battalion
-
--   Fire District
-
--   Police Beat
-
--   Police District
-
--   Special Service Area
-
--   TIF District
-
--   Ward (2003)
-
--   Ward (2015)
 
 -   ZIP Code
 
@@ -548,7 +451,6 @@ The user will be able to export the tabular data into a CSV or a
 XLS/XLSX file by clicking on the Export button and selecting the
 respective format.
 
-
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image17.png)</center>
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image18.png)</center>
@@ -593,40 +495,6 @@ Advanced Search results can be cleared/reset by clicking on the Clear
 Data button from the command bar. This action will also stop all data
 auto-refresh activities, if any, happening in the background.
 
-### Tile Maps
-
-##### Functional Requirements Ref: 2.14.2.4
-
-Tile Maps will allow the user to visualize on the map high levels of
-variance for 911 and 311 call volume analytics. To access available tile
-views, from the command bar, click on the ‘Tile Maps’ button. This will
-display the Tile Maps panel. See Figure 14 below.
-
-From this screen, 911 or 311 can be selected from the Tile Map Type
-dropdown. Selecting the view will populate available options. For 911
-and 311, a Type dropdown is available for the user to specify the type
-of calls. The user can pick the geographic boundary to view the data by
-selecting an option from the View By field (currently only Census Tract
-is available).
-
-In addition, the user will have the ability to pick the color scheme for
-the tile map. Clicking on the Submit button will generate the map.
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image22.png)</center>
-
-<p align="center">**Figure 14. Tile Views Screen**</p>
-
-### VidSys Camera
-
-#### Functional Requirements Ref: 2.12.5
-
-From the Layer control, the camera layer can be turned on. When turned
-on, a dialog box appears asking for user credentials to login to the
-VidSys application. Camera locations will show on the map as points.
-Clicking on a certain point will display basic information about the
-camera and a View Feed link that will allow them to access the video
-feed from OEMC’s VidSys application.
-
 ## Administration
 
 Administration screens can be accessed by clicking on the “Manage”
@@ -646,9 +514,9 @@ the following tasks:
 
 -   Add/Remove users to Active Directory group
 
--   Add a WindyGrid group
+-   Add a OpenGrid group
 
--   Modify an existing WindyGrid group
+-   Modify an existing OpenGrid group
 
 -   Add/remove group owner
 
@@ -660,10 +528,9 @@ the following tasks:
 ##### Functional Requirements Ref: 2.16
 
 On the application’s administration page, users with Administrator role
-should be able to add and remove users from WindyGrid Active Directory
-groups. From the Manage pane, when the Manage Users option is selected
-from the menu, a user search screen is displayed where users can be
-searched by typing in the user name (user ID) or given name (will
+should be able to add and remove users from OpenGrid groups. From the Manage 
+pane, when the Manage Users option is selected from the menu, a user search screen 
+is displayed where users can be searched by typing in the user name (user ID) or given name (will
 require both First and Last Name).
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image24.png)</center>
@@ -673,21 +540,13 @@ require both First and Last Name).
 The results will be displayed on a list. From the list, the
 administrator should be able to do one of the following operations:
 
-a)  Add or remove the user to/from a WindyGrid Active Directory group
-    (Security Group), if the user is a City user – only one group can be
-    selected for a given user; the list of AD groups will be presented
-    as radio buttons with “No Access” as one of the options.
-
-b)  Update the user’ email address – if the user is from the Public
-    Safety Network with Oracle credentials.
-
-c)  Add the user to one or more WindyGrid groups (not AD group).
+a)  Add or remove the user to/from a OpenGrid group (Security Group).
 
 ### Group Administration
 
 ##### Functional Requirements Ref: 2.18-2.19
 
-The administrator must be able to create a WindyGrid group and manage a
+The administrator must be able to create a OpenGrid group and manage a
 group’s membership.
 
 On the group administration screen, the administrator should also be
@@ -730,20 +589,10 @@ able to:
 
 <p align="center">**Figure 18. Manage Alerts Screen**</p>
 
-## Data Administration
-
-##### Functional Requirements Ref: 2.17
-
-Note: this requirement, to be able to provide a user interface for
-managing datasets, is mitigated by the new application architecture
-where dataset configuration is all moved to the service side of the
-system, making the process more streamlined and less error-prone.
-
-
 ## System Help
 
 ##### Functional Requirements Ref: 2.20
 
-The System Help will cover the same list of topics as the current
-WindyGrid application. Relevant screens will be refreshed from the
-WindyGrid 2.0.
+The System Help will cover a list of topics as the current
+OpenGrid application. Relevant screens will be refreshed from the
+OpenGrid 1.0.
