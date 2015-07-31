@@ -55,37 +55,11 @@ Department of Innovation & Technology Date
 
 ## Background and Overview
 
-The City of Chicago’s Department of Innovation & Technology (DoIT)
-developed WindyGrid, an enterprise geographic information system, to
-support situational awareness and incident monitoring and response. In
-lieu of reviewing numerous and disparate reports, WindyGrid gives key
-personnel access to 911 and 311 service calls, asset locations, building
-information, tweets and other critical information all in one place.
+Open Grid is an enterprise geographical information system. Developed to support situational awareness, incident monitoring and responses, historical data retrieval, and real-time advanced analytics.  Open Grid utilizes MongoDB, a NoSQL database optimized to handle big spatially-enabled data. From the application layer, users may query data by type, time and distance from a point or within a boundary, while retrieving real-time or historical data. Queries and data flow through a web service to ensure data security. 
 
-Data from City source systems are regularly fed into WindyGrid’s
-database layer, MongoDB, which is a NoSQL database optimized to handle
-big spatially-enabled data. From the application layer, users may then
-query data by type, time and distance from a point or within a boundary,
-and retrieve real-time or historical data. Queries and data flow through
-a web service to ensure that data is secure and that only authorized
-users are accessing the information.
+ Open Grid (1.0) has a HTML/JavaScript interface modernized to support usage on mobile devices and terminals in public safety vehicles. The user interface is clean, intuitive, and again, translates well to mobile devices.
 
-To further support situational monitoring, events entered into the
-Office of Emergency Management & Communications’ WebEOC application and
-camera feeds may also be accessed via WindyGrid. To identify potential
-trends across the city, WindyGrid calculates expected call volume by
-type for 911 and 311 service calls and identifies types with significant
-variance between expected and actual values. Using these analytics
-tools, City personnel can make quicker, smarter decisions and better
-allocate resources.
 
-This project (Windy Grid 2.0) will modernize the user interface, moving
-it from a not well-supported and aging technology, Flash, to a
-HTML/JavaScript interface. The same functionality currently available
-through the Flash interface will be replicated in the modernized version
-and will support use on mobile devices and terminals in public safety
-vehicles. The updated user interface should be clean, intuitive, and
-again, translate well to mobile devices.
 
 ### Document Purpose
 
