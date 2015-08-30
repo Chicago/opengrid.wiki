@@ -7,8 +7,8 @@ Enter license information below:
   * CSS: MIT License
 * [jQuery](jquery.org/license) - MIT License
 * json2
-* leaflet
-* bootbox
+* [leaflet](http://leafletjs.com/) - MIT License
+* [bootbox](https://github.com/makeusabrew/bootbox/) - MIT License
 * HTML5 Shiv - MIT/GPL2 License
 * Respond.js - MIT License
 * [jsPDF](http://jspdf.com)    - MIT License
