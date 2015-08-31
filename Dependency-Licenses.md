@@ -6,13 +6,15 @@ Enter license information below:
 * [bootstrap-table](https://github.com/wenzhixin/bootstrap-table) - MIT License
 * [Chart.js](https://github.com/nnnick/Chart.js) - MIT License
 * [chroma.js](https://github.com/gka/chroma.js) - BSD License
-  * [chroma-colors] (http://colorbrewer2.org/) - Apache 2 License
+  * [chroma-colors] (http://colorbrewer2.org/) - Apache License 2.0
 * [font-awesome](http://fontawesome.io)
   * Font: SIL OFL 1.1
   * CSS: MIT License
 * [HTML5 Shiv](https://github.com/afarkas/html5shiv) - MIT/GPL2 License
 * [jQuery](jquery.org/license) - MIT License
 * [jQuery dragtable plugin](https://github.com/akottr/dragtable) - MIT & GPL Licenses
+* [jQuery-extendext](https://github.com/mistic100/jQuery.extendext) - MIT License
+* [jQuery-QueryBuilder](https://github.com/mistic100/jQuery-QueryBuilder) - MIT License
 * [jQuery tableExport plugin](https://github.com/hhurz/tableExport.jquery.plugin) - MIT License
 * [jQuery-tmpl](https://github.com/KanbanSolutions/jquery-tmpl) - MIT License
 * [jQuery-timer](https://github.com/jchavannes/jquery-timer) - MIT License
@@ -21,6 +23,11 @@ Enter license information below:
 * [jsPDF](http://jspdf.com)    - MIT License
 * [jwt-decode](https://github.com/auth0/jwt-decode) - MIT License
 * [leaflet](http://leafletjs.com/) - MIT License
+  * [leaflet-EasyButton](https://github.com/CliffCloud/Leaflet.EasyButton) - MIT License
+  * [easri-leaflet](https://github.com/Esri/esri-leaflet) - Apache License 2.0 
+  * [leaflet-locatecontrol](https://github.com/domoritz/leaflet-locatecontrol) - MIT License
+  * [leaflet.ZoomBox](https://github.com/consbio/Leaflet.ZoomBox) - ??
+  * [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - MIT License
 * [moment](https://github.com/moment/moment/) - MIT License
 * [Respond.js](https://github.com/scottjehl/Respond) - MIT License
 
