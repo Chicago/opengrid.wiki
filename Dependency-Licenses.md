@@ -12,13 +12,13 @@ Enter license information below:
   * CSS: MIT License
 * [HTML5 Shiv](https://github.com/afarkas/html5shiv) - MIT/GPL2 License
 * [jQuery](jquery.org/license) - MIT License
-* [jQuery dragtable plugin](https://github.com/akottr/dragtable) - MIT & GPL Licenses
-* [jQuery-extendext](https://github.com/mistic100/jQuery.extendext) - MIT License
-* [jQuery-QueryBuilder](https://github.com/mistic100/jQuery-QueryBuilder) - MIT License
-* [jQuery tableExport plugin](https://github.com/hhurz/tableExport.jquery.plugin) - MIT License
-* [jQuery-tmpl](https://github.com/KanbanSolutions/jquery-tmpl) - MIT License
-* [jQuery-timer](https://github.com/jchavannes/jquery-timer) - MIT License
-* [jQuery-UI](https://github.com/jquery/jquery-ui) - MIT License
+  * [jQuery dragtable plugin](https://github.com/akottr/dragtable) - MIT & GPL Licenses
+  * [jQuery-extendext](https://github.com/mistic100/jQuery.extendext) - MIT License
+  * [jQuery-QueryBuilder](https://github.com/mistic100/jQuery-QueryBuilder) - MIT License
+  * [jQuery tableExport plugin](https://github.com/hhurz/tableExport.jquery.plugin) - MIT License
+  * [jQuery-tmpl](https://github.com/KanbanSolutions/jquery-tmpl) - MIT License
+  * [jQuery-timer](https://github.com/jchavannes/jquery-timer) - MIT License
+  * [jQuery-UI](https://github.com/jquery/jquery-ui) - MIT License
 * [json2](https://github.com/douglascrockford/JSON-js) - ??
 * [jsPDF](http://jspdf.com)    - MIT License
 * [jwt-decode](https://github.com/auth0/jwt-decode) - MIT License
