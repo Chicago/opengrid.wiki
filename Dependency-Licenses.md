@@ -19,7 +19,7 @@ Enter license information below:
   * [jQuery-tmpl](https://github.com/KanbanSolutions/jquery-tmpl) - MIT License
   * [jQuery-timer](https://github.com/jchavannes/jquery-timer) - MIT License
   * [jQuery-UI](https://github.com/jquery/jquery-ui) - MIT License
-* [json2](https://github.com/douglascrockford/JSON-js) - ??
+* [json2](https://github.com/douglascrockford/JSON-js) - Public Domain
 * [jsPDF](http://jspdf.com)    - MIT License
 * [jwt-decode](https://github.com/auth0/jwt-decode) - MIT License
 * [leaflet](http://leafletjs.com/) - MIT License
@@ -28,9 +28,13 @@ Enter license information below:
   * [leaflet-locatecontrol](https://github.com/domoritz/leaflet-locatecontrol) - MIT License
   * [leaflet.ZoomBox](https://github.com/consbio/Leaflet.ZoomBox) - ??
   * [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - MIT License
+  * [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) - BSD License
+  * [Leaflet.groupedlayercontrol](https://github.com/ismyrnow/Leaflet.groupedlayercontrol) - MIT License
+  * [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat) - BSD License
+  * [leaflet-measure](https://github.com/ljagis/leaflet-measure) - MIT License
+  * [leaflet-pip](https://github.com/mapbox/leaflet-pip) - Unlicense
 * [moment](https://github.com/moment/moment/) - MIT License
 * [Respond.js](https://github.com/scottjehl/Respond) - MIT License
-
 
 
 ## Service Layer
