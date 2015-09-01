@@ -26,7 +26,7 @@ Enter license information below:
   * [leaflet-EasyButton](https://github.com/CliffCloud/Leaflet.EasyButton) - MIT License
   * [easri-leaflet](https://github.com/Esri/esri-leaflet) - Apache License 2.0 
   * [leaflet-locatecontrol](https://github.com/domoritz/leaflet-locatecontrol) - MIT License
-  * [leaflet.ZoomBox](https://github.com/consbio/Leaflet.ZoomBox) - ??
+  * [leaflet.ZoomBox](https://github.com/consbio/Leaflet.ZoomBox) - ISC License
   * [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - MIT License
   * [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) - BSD License
   * [Leaflet.groupedlayercontrol](https://github.com/ismyrnow/Leaflet.groupedlayercontrol) - MIT License
@@ -38,3 +38,11 @@ Enter license information below:
 
 
 ## Service Layer
+* [Apache CXF](http://cxf.apache.org/) - [Various Licenses](http://cxf.apache.org/docs/licenses.html)
+* [Hibernate JPA API](https://github.com/hibernate/hibernate-jpa-api) - Eclipse Public License 1.0/Eclipse Distribution License 1.0
+* [jackson-jaxrs-providers - json](https://github.com/FasterXML/jackson-jaxrs-providers) - Apache License 2.0
+* [jjwt](https://github.com/jwtk/jjwt) - Apache License 2.0
+* [JSON-Java](https://github.com/douglascrockford/JSON-java) - JSON License
+* [JUnit](https://github.com/junit-team/junit) - Eclipse Public License 1.0
+* [MongoDB Java Driver](http://docs.mongodb.org/ecosystem/drivers/java/) - Creative Commons
+* [Spring Framework](http://projects.spring.io/spring-framework/) - Apache License 2.0
