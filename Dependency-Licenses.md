@@ -38,7 +38,7 @@ Enter license information below:
 
 
 ## Service Layer
-* [Apache CXF](http://cxf.apache.org/) - [Various Licenses](http://cxf.apache.org/docs/licenses.html)
+* [Apache CXF](http://cxf.apache.org/) - [Various licenses](http://cxf.apache.org/docs/licenses.html)
 * [Hibernate JPA API](https://github.com/hibernate/hibernate-jpa-api) - Eclipse Public License 1.0/Eclipse Distribution License 1.0
 * [jackson-jaxrs-providers - json](https://github.com/FasterXML/jackson-jaxrs-providers) - Apache License 2.0
 * [jjwt](https://github.com/jwtk/jjwt) - Apache License 2.0
