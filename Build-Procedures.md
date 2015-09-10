@@ -34,4 +34,4 @@ The *release* task creates a release build under the *./dist* folder. The releas
 gulp release
 </pre>
 #### Deploy
-Deploy the files under the *./dist* folder to your web server. For quick preview using Node.js, you can use the npm module node-http-server. (Note: *add note on cross-domain calls here*)
+Deploy the files under the *./dist* folder to your web server. For quick preview using Node.js, you can use the npm module [node-http-server](https://www.npmjs.com/package/node-http-server). (Note: *add note on cross-domain calls here*)
