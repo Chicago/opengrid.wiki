@@ -12,7 +12,7 @@ npm install
 </pre>
 
 #### Customize/Configure
-Edit the `src/js/custom/Config.js` file. At a minimum, the *service endpoint* URL must be edited to point to the correct location of the OpenGrid-compliant service.
+Edit the `src/js/custom/Config.js` file. At a minimum, the *service endpoint* setting must be edited to point to the correct location of the OpenGrid-compliant service.
 
 Refer to the [Customizing OpenGrid](./Customizing-OpenGrid) wiki for more details on OpenGrid customization points.
 
