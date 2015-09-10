@@ -4,7 +4,7 @@ git clone https://github.com/Chicago/opengrid.git
 </pre>
 
 #### Install Dependencies
-Install npm, if you haven't yet.
+Install [npm](https://www.npmjs.com/package/npm), if you haven't yet.
 Once installed, download and install the necessary npm modules by running the *install* command.
 <pre>
 cd opengrid
@@ -12,12 +12,26 @@ npm install
 </pre>
 
 #### Customize/Configure
-Edit the `src/js/custom/Config.js` file.
+Edit the `src/js/custom/Config.js` file. At a minimum, the *service endpoint* URL must be edited to point to the correct location of the OpenGrid-compliant service.
 
 Refer to the [Customizing OpenGrid](./Customizing-OpenGrid) wiki for more details on OpenGrid customization points.
 
 #### Run Gulp Tasks
-lkjasldkjas
-
+The application uses [Gulp](http://gulpjs.com/) as its build system and [Mocha](https://mochajs.org/) for its test framework.
+###### Debug Task
+The *debug* task creates a debug build under the *./debug* folder. The debug build injects local file references into the main HTML page for debugging purposes.
+<pre>
+gulp debug
+</pre>
+###### Test Task
+The *test* task runs all the Mocha unit tests.
+<pre>
+gulp test
+</pre>
+###### Release Task
+The *release* task creates a release build under the *./dist* folder. The release build runs the lint and test tasks, and minifies the application and third-party Javascript and CSS files. *release* is the default Gulp task.
+<pre>
+gulp release
+</pre>
 #### Deploy
-lkjalskjdkjasd
+Deploy the files under the *./dist* folder to your web server. For quick preview using Node.js, you can use the npm module node-http-server. (Note: *add note on cross-domain calls here*)
