@@ -4,7 +4,10 @@ git clone https://github.com/Chicago/opengrid.git
 </pre>
 
 #### Install Dependencies
+Install PhantomJS by following the instructions on this [page](http://phantomjs.org/download.html).
+
 Install [npm](https://www.npmjs.com/package/npm), if you haven't yet.
+
 Once installed, download and install the necessary npm modules by running the *install* command.
 <pre>
 cd opengrid
