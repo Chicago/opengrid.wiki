@@ -12,7 +12,7 @@ npm install
 </pre>
 
 #### Customize/Configure
-Edit the `src/js/custom/Config.js` file. At a minimum, the *service endpoint* setting must be edited to point to the correct location of the OpenGrid-compliant service.
+Edit the `src/js/custom/Config.js` and `config/EnvSettings.js` files. `EnvSettings.js` overrides default settings specified in `Config.js` (build system can be configured later to pull a different copy of `EnvSettings.js` depending on the application environment i.e. Test, Production, etc). At a minimum, the *service endpoint* setting in `EnvSettings.js` must be edited to point to the correct location of the OpenGrid-compliant service.
 
 Refer to the [Customizing OpenGrid](./Customizing-OpenGrid) wiki for more details on OpenGrid customization points.
 
