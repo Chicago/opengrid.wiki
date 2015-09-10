@@ -36,4 +36,4 @@ gulp release
 #### Deploy
 Deploy the files under the *./dist* folder to your web server. For quick preview using Node.js, you can use the npm module [node-http-server](https://www.npmjs.com/package/node-http-server). 
 
-Note: As of this writing, OpenGrid has an open issue for supporting cross-domain service calls. Currently, you'll have to open the application in Chrome with the *--disable-web-security* setting if the service *lives* under a different domain.
+Note: As of this writing, OpenGrid has an open issue for supporting cross-domain service calls. Currently, you'll have to open the application in Chrome with the *--disable-web-security* parameter if the service *lives* under a different domain.
