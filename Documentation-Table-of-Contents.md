@@ -1,5 +1,7 @@
 Below is a working outline of the OpenGrid documentation. The documentation will discuss end-user operations (e.g., how to conduct a query), administrators (e.g., how to install, how to add users), and developers (e.g., documenting the API).
 
+Documentation will be written in Markdown and placed in the `docs/` folder. Documentation will be rendered in [ReadTheDocs](www.readthedocs.org) with the following table of contents:
+
 + User Documentation
     - Getting Started
         - Supported browsers
