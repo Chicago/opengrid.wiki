@@ -3,6 +3,7 @@
      * Security review process
      * [Git flow](http://nvie.com/posts/a-successful-git-branching-model/) process
      * Internal process should be documented internally
+     * Version number process (e.g., [Semantic versioning](http://semver.org/))
  * Establish external contributing documentation
      * Should be shared in the CONTRIBUTING.md document
      * Establish coding standards/suggestions
