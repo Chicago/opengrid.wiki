@@ -10,7 +10,6 @@
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
 <p align="center"><b>May 2015</b></p>
 
-
 # Table of Contents
 
 * [ACCEPTANCE](#acceptance)
@@ -272,16 +271,19 @@ login page with a message indicating that the session has expired.</p>
 <li>Click on “Clear Data” this will clear the map and table view.</li>
 <li> Userid with admin rights. Click on “Manage” to bring up the administration screens.</li>
 <li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
-<td><ol type="a"> <li> Side panel should expose with the Advanced Search menu.  Values already on map remain.</li> <br><br> <li> All values on map and grid are reset.  Monitoring is turned off.</li> <br><br> <li> Side panel should expose with Admin screens.</li><br><br> <li> “Manage” button should not be on command bar</li></ol> </td> <td></td> <td></td>
- </tr>
+
+<td><ol type="a"> <li> Side panel should expose with the Advanced Search menu.  Values already on map remain.</li> <br> <li> All values on map and grid are reset.  Monitoring is turned off.</li> <br>
+<li> Side panel should expose with Admin screens.</li><br> 
+<li> “Manage” button should not be on command bar</li></ol> </td> <td></td> <td></td>
+</tr>
 
 <tr>
- <td>3. User panel, displaying the name of the currently logged in user, system data/time (not based on workstation date/time) and Help link.</td> <td>Display as Described. </td> <td></td> <td></td>
- </tr>
+<td>3. User panel, displaying the name of the currently logged in user, system data/time (not based on workstation date/time) and Help link.</td> <td>Display as Described. </td> <td></td> <td></td>
+</tr>
 
 <tr>
-<td>4. Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png); <br> Reset zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image35.png);<br> Geo-location control 
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)</td>
+<td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">; <br><br>Reset zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png">; <br><br>
+Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png"></td>
 <td><p>Map should zoom in, zoom out.</p> 
 <p>Map should reset to city-wide view.</p> 
 <p>Current location is pinned on the map.</p></td> 
@@ -289,22 +291,38 @@ login page with a message indicating that the session has expired.</p>
 </tr>
 
 <tr>
-<td>5. Measurement Tools <br><ol type="a"> <li>Distance between points.</li> <br> <li> Distance around a point.</li> <br><li>Turn off measurement tool by clicking on icon again.</li></ol></td> <td><ol type="a"> <li> Cursor should measure click to click on map.  Measurement in feet, miles, yards, meters, or kilometers.</li> <br><li> Create circle around point in feet, miles, yards, meters, or kilometers.</li><br><li>Clear measurement mode.</li></ol></td><td></td><td></td>
-</tr>
+<td>5. Measurement Tools <br><br>
+<ol type="a"> <li>Distance between points.</li>
+<li> Distance around a point.</li>
+<li>Turn off measurement tool by clicking on icon again.</li></ol></td> 
 
-<tr>
-<td>6. Zoom box control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png);<br> 
-
-Full-Screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png);</td> <td>Map zooms within a box.<br> 
-
-Full screen control returns map to full screen mode.</td>
+<td><ol type="a"> <li> Cursor should measure click to click on map. Measurement in feet, miles, yards, meters, or kilometers.</li>
+<li> Create circle around point in feet, miles, yards, meters, or kilometers.</li>
+<li>Clear measurement mode.</li></ol></td>
 <td></td><td></td>
 </tr>
 
 <tr>
-<td>7. Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png); this will let the user switch between <br>
+<td>6. Zoom box control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png">;<br> 
+Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png">;</td> 
 
-<ol type="a"><li>Street View.</li> <br> <li>Aerial View.</li> <br><li> Display list of available layers.</li></ol></td> <td><ol type="a"><li>Street View.</li> <br><li>  Aerial View.</li> <br><li>Display list of available layers.</li></ol></td> <td></td><td></td>
+<td><p>Map zooms within a box.<br> 
+Full screen control returns map to full screen mode.</p></td>
+<td></td><td></td>
+</tr>
+
+<tr>
+<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png">; 
+this will let the user switch between <br>
+
+<ol type="a"><li>Street View.</li> 
+<li>Aerial View.</li> 
+<li> Display list of available layers.</li></ol></td>
+
+<td><ol type="a"><li>Street View.</li> 
+<li> Aerial View.</li> 
+<li>Display list of available layers.</li></ol></td> 
+<td></td><td></td>
 </tr>
 
 <tr>
@@ -393,7 +411,6 @@ Full screen control returns map to full screen mode.</td>
 
 
 ## Monitor mode of Quick Search
-
 
 <font color="red"><b>Precondition:</font> Valid login to OpenGrid.</b> 
 <html>
@@ -726,7 +743,7 @@ Functions (what type of functionality assigned to the Group)</li></ol>
 <ul type="none"><li>Update ID</li>
 <li> Update Name</li>
 <li>Update Description</li></ul></td>
-<td><ol type="a"> <li>The Update Item text box appears.</li><br><li>The updated information should replace the old data.</li></ol>
+<td><ol type="a"> <li>The Update Item text box appears.</li><li>The updated information should replace the old data.</li></ol>
 <ul type="none"><li>The ID should not be editable.</li></ul><br>
 <p>The Name and Description can be updated.</p>
 <p>The changes should appear in the group details columns after the updates are submitted.</p>
