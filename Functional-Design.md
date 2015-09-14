@@ -568,3 +568,6 @@ able to:
 The System Help will cover a list of topics as the current
 OpenGrid application. Relevant screens will be refreshed from the
 OpenGrid 1.0.
+<br><br><br>
+
+<a href="#top">Back to Top</a>
