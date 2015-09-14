@@ -280,7 +280,8 @@ login page with a message indicating that the session has expired.</p>
  </tr>
 
 <tr>
-<td>4. Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png); <br> Reset zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image35.png);<br> Geo-location control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)</td>
+<td>4. Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png); <br> Reset zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image35.png);<br> Geo-location control 
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)</td>
 <td><p>Map should zoom in, zoom out.</p> 
 <p>Map should reset to city-wide view.</p> 
 <p>Current location is pinned on the map.</p></td> 
@@ -292,16 +293,16 @@ login page with a message indicating that the session has expired.</p>
 </tr>
 
 <tr>
-<td>6. Zoom box control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png);<br> 
+<td>6. Zoom box control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png);<br> 
 
-Full-Screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png);</td> <td>Map zooms within a box.<br> 
+Full-Screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png);</td> <td>Map zooms within a box.<br> 
 
 Full screen control returns map to full screen mode.</td>
 <td></td><td></td>
 </tr>
 
 <tr>
-<td>7. Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png); this will let the user switch between <br>
+<td>7. Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png); this will let the user switch between <br>
 
 <ol type="a"><li>Street View.</li> <br> <li>Aerial View.</li> <br><li> Display list of available layers.</li></ol></td> <td><ol type="a"><li>Street View.</li> <br><li>  Aerial View.</li> <br><li>Display list of available layers.</li></ol></td> <td></td><td></td>
 </tr>
