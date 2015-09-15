@@ -15,7 +15,7 @@
  * Choose a license for opengrid repo
  * Choose a license for opengrid service layer
  * Place license in the `LICENSE.md` file in the repo
-- [ ] ReadTheDocs Documentation
+- [ ] [ReadTheDocs Documentation](https://github.com/Chicago/opengrid/wiki/Documentation-Table-of-Contents)
  * User documentation
  * Installation and setup
  * Developer documentation
