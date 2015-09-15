@@ -13,7 +13,9 @@
  * Place document in the `CONTRIBUTING.md` file in the repo
 - [ ] LICENSE
  * Choose a license for opengrid repo
+     * Need to ensure compatibility between software and the license we choose
  * Choose a license for opengrid service layer
+     * Need to ensure compatibility between software and 
  * Place license in the `LICENSE.md` file in the repo
 - [ ] [ReadTheDocs Documentation](https://github.com/Chicago/opengrid/wiki/Documentation-Table-of-Contents)
  * User documentation
