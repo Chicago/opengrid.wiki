@@ -10,10 +10,16 @@
      * Process to communicate with the City development team
      * Guidelines when opening issues, bugs, and enhancement requests
      * Establish the labels that will be used in Issues
+ * Place document in the `CONTRIBUTING.md` file in the repo
 - [ ] LICENSE
  * Choose a license for opengrid repo
  * Choose a license for opengrid service layer
+ * Place license in the `LICENSE.md` file in the repo
 - [ ] ReadTheDocs Documentation
  * User documentation
  * Installation and setup
  * Developer documentation
+ * Place documentation in the `docs/` folder in the repo
+- [ ] Testing protocol
+ * Desktop testing script
+ * Mobile device testing
