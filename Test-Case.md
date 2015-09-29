@@ -288,8 +288,7 @@ login page with a message indicating that the session has expired.</p>
  </tr>
 
 <tr>
-<td>4. Zoom-in/out controls 
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png);
+<td>4. Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png);
 </td><td>Map should zoom in, zoom out.</td> <td></td><td></td>
 </tr>
 
