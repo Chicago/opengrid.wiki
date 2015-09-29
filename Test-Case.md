@@ -288,23 +288,23 @@ login page with a message indicating that the session has expired.</p>
  </tr>
 
 <tr>
-<td>4. Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png);
+<td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">
 </td><td>Map should zoom in, zoom out.</td> <td></td><td></td>
 </tr>
 
 <tr>
-<td>5. Reset Map view ![](https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png); <br>Circumference Zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png);</td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
+<td>5. Reset Map view <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png">; <br>Circumference Zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png">;</td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
 </tr>
 
 <tr>
-<td>6. Zoom specification control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png);<br> 
+<td>6. Zoom specification control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png">;<br> 
 
-Full-Screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png); <br> <br> Geo-location control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)</td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
+Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png">; <br> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png"></td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
 <td></td><td></td>
 </tr>
 
 <tr>
-<td>7. Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png); this will let the user switch between <br>
+<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png">; this will let the user switch between <br>
 
 <ol type="a"><li>Street View.</li> 
 <li>Aerial View.</li> 
