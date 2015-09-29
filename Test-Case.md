@@ -244,7 +244,13 @@ login page with a message indicating that the session has expired.</p>
 
 ***Page should match Functional Design section 3.1***
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)</center>
+
+![](media/image_1_admin.png)
+
+<div align="center"><b>User with Administrative Rights</b></div>
+
+![(media/image_1_user.png)
+<div align="center"><b>User without Administrative Rights</b></div>
 
 <html>  
 <table>
@@ -278,42 +284,27 @@ login page with a message indicating that the session has expired.</p>
 </tr>
 
 <tr>
-<td>3. User panel, displaying the name of the currently logged in user, system data/time (not based on workstation date/time) and Help link.</td> <td>Display as Described. </td> <td></td> <td></td>
+ <td>3. User panel, displaying the name of the currently logged in user with a drop down arrow to right of the username for logging out.</td> <td>Display as Described. </td> <td></td> <td></td>
+ </tr>
+
+<tr>
+<td>4. Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png);
+</td><td>Map should zoom in, zoom out.</td> <td></td><td></td>
 </tr>
 
 <tr>
-<td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">; <br><br>Reset zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png">; <br><br>
-Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png"></td>
-<td><p>Map should zoom in, zoom out.</p> 
-<p>Map should reset to city-wide view.</p> 
-<p>Current location is pinned on the map.</p></td> 
+<td>5. Reset Map view ![](https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png); <br>Circumference Zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png);</td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
+</tr>
+
+<tr>
+<td>6. Zoom specification control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png);<br> 
+
+Full-Screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png); <br> <br> Geo-location control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)</td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
 <td></td><td></td>
 </tr>
 
 <tr>
-<td>5. Measurement Tools <br><br>
-<ol type="a"> <li>Distance between points.</li>
-<li> Distance around a point.</li>
-<li>Turn off measurement tool by clicking on icon again.</li></ol></td> 
-
-<td><ol type="a"> <li> Cursor should measure click to click on map. Measurement in feet, miles, yards, meters, or kilometers.</li>
-<li> Create circle around point in feet, miles, yards, meters, or kilometers.</li>
-<li>Clear measurement mode.</li></ol></td>
-<td></td><td></td>
-</tr>
-
-<tr>
-<td>6. Zoom box control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png">;<br> 
-Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png">;</td> 
-
-<td><p>Map zooms within a box.<br> 
-Full screen control returns map to full screen mode.</p></td>
-<td></td><td></td>
-</tr>
-
-<tr>
-<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png">; 
-this will let the user switch between <br>
+<td>7. Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png); this will let the user switch between <br>
 
 <ol type="a"><li>Street View.</li> 
 <li>Aerial View.</li> 
@@ -326,7 +317,7 @@ this will let the user switch between <br>
 </tr>
 
 <tr>
-<td>8. Main map display</td> <td>Default is City of Chicago </td> <td></td> <td></td>
+<td>8. Measurement Tools <br><ol type="a"> <li>Distance between points.</li> <br> <li> Distance around a point.</li> <br><li>Turn off measurement tool by clicking on icon again.</li></ol></td> <td><ol type="a"> <li> Cursor should measure click to click on map.  Measurement in feet, miles, yards, meters, or kilometers.</li> <br><li> Create circle around point in feet, miles, yards, meters, or kilometers.</li><br><li>Clear measurement mode.</li></ol></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -334,6 +325,10 @@ this will let the user switch between <br>
 <td><p>Bottom panel shows.</p>
 <p>Results of data search with displayable fields for each data point.</p></td> 
 <td></td> <td></td>
+</tr>
+
+<tr>
+<td>10. Main map display</td> <td>Default is City of Chicago </td> <td></td> <td></td>
 </tr>
 </table>
 </html>
