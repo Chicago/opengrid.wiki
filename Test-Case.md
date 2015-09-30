@@ -293,19 +293,17 @@ login page with a message indicating that the session has expired.</p>
 </tr>
 
 <tr>
-<td>5. Reset Map view <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png">; <br>Circumference Zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png">;</td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
+<td>5. Reset Map view <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png"> <br>Circumference Zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png"></td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
 </tr>
 
 <tr>
-<td>6. Zoom specification control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png">;<br> 
-
-Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png">; <br> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png"></td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
+<td>6. Zoom specification control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png"><br> 
+Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png"> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png"></td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
 <td></td><td></td>
 </tr>
 
 <tr>
-<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png">; this will let the user switch between <br>
-
+<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> this will let the user switch between:
 <ol type="a"><li>Street View.</li> 
 <li>Aerial View.</li> 
 <li> Display list of available layers.</li></ol></td>
@@ -493,7 +491,6 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 <li>Save query. Clear Data, Load saved query,submit.</li>
 <li>Repeat steps b, c and d. Clear Data, Load saved query, submit.</li>
 
-
 <p>Finally, a query can be saved along with the selected options on how the points are displayed and any customizations performed by the user to the tabular view e.g. column sizes, column arrangement, etc.</p>
 
 <li>Save query name with special characters.Maximize the number of characters.</li>
@@ -543,31 +540,38 @@ query filter and save it as a query under a different name.</p>
 
 <tr> 
 <td>
-<ol type="#"><li>Click on Advance Search</li>
-<li> Create a query and name and save it.</li> <li>Click on “Load saved query”.New saved query should display.</li>
-<li>Click on Manage Saved query.</li>
-<li>Click on name of query.</li>
-<li>Click back to Build Query.</li>
-<li> Query details should be loaded.</li>
-<li>Run Query</li>
-<li>Modify color on dataset tab.</li>
-<li>Saved query.</li>
-<li>Click on Manage Saved Query</li>
-<li>Click on Run button on saved query.</li>
-<li>Click on Share button.</li></ol></td>
+<ol>
+<li>Click on Advance Search</li>
+<li> Create a query,name it and save it.</li> 
+</ol>
+<ul>
+<li>Go to Datasets and Standard Filters
+<li>Click on Add datasets; select the dataset from drop down.</li>
+<li>Add rule, group or color.</li>
+<li>Add additional Geo Spatial Filters (optional).</li>
+<li>Create new query name in the "Save Query As" text box;click save. </li>
+</ul>
+<ol start="3">
+<li>Click on “Load saved query”.New query should display from dropdown list. Click Submit.</li>
+<li>Click on Manage Queries.</li>
+<li>Select from the list the saved query.</li>
+<li>Click back to Advanced Search by clicking on the Search link.</li>
+<li>Modify color in dataset tab by selecting color of preference,click submit.</li>
+<li>Save modified color in dataset,click save.</li>
+</ol>
+</td>
 
-<td><ol type="#"> <li>Panel displays, default tab is Build Query.</li>
-<li>Should get message that query is saved.</li>
+<td>
+<ol> 
+<li>Panel displays, default tab is Build Query.</li>
+<li>Should display message "Success: Query was saved successfully."</li>
 <li>Validate new saved query displays.</li>
-<li>New page should display all of your saved queries as well as shared queries.</li>
-<li>Name should be clickable.</li>
-<li>Query should load into build screen.</li>
-<li>Same results as original run.</li>
-<li>New color should be saved.</li>
-<li>Saved over original saved query.</li>
-<li>Saved query is on screen.</li>
-<li>Results of saved query (new color) should display on map. </li>
-<li>Share button will allow user to share with Group.</li></ol></td>
+<li>Should display all of your saved queries.</li>
+<li>Save Query Name should be clickable.</li>
+<li>Query should load;query should display in the "Load Save Query" section.</li>
+<li>New color should display on the map.</li>
+<li>New color should be saved and results of saved query (new color) should display on map.</li>
+</ol></td>
 <td></td> <td></td>
 </tr>
 </table>
