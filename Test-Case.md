@@ -291,7 +291,7 @@ login page with a message indicating that the session has expired.</p>
 </tr>
 
 <tr>
-<td>5. Reset Map view <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png"> <br>Circumference Zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png"></td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
+<td>5. Reset Map view and Area Zoom<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png"></td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
 </tr>
 
 <tr>
