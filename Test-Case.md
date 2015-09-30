@@ -70,7 +70,6 @@ Department of Innovation & Technology Date
 <br>
 <br>
 
- 
 ## **Revision History**
 
 <html>
@@ -244,13 +243,12 @@ login page with a message indicating that the session has expired.</p>
 
 ***Page should match Functional Design section 3.1***
 
-
+<div align="center"><b>User with Administrative Rights</b></div>
 ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image99.png)
 
-<div align="center"><b>User with Administrative Rights</b></div>
-
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image98.png)
 <div align="center"><b>User without Administrative Rights</b></div>
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/image98.png)
+
 
 <html>  
 <table>
