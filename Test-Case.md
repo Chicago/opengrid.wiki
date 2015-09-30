@@ -301,7 +301,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 </tr>
 
 <tr>
-<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> this will let the user switch between:
+<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> this will allow the user to switch between:
 <ol type="a"><li>Street View.</li> 
 <li>Aerial View.</li> 
 <li> Display list of available layers.</li></ol></td>
