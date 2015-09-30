@@ -542,7 +542,7 @@ query filter and save it as a query under a different name.</p>
 <td>
 <ol>
 <li>Click on Advance Search</li>
-<li> Create a query,name it and save it.</li> 
+<li> Create a query,name and save it.</li> 
 </ol>
 <ul>
 <li>Go to Datasets and Standard Filters
