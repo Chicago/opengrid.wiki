@@ -552,7 +552,7 @@ query filter and save it as a query under a different name.</p>
 <ol start="3">
 <li>Click on “Load saved query”.New query should display from dropdown list. Click Submit.</li>
 <li>Click on Manage Queries.</li>
-<li>Select from the list the saved query.</li>
+<li>Select from the list of saved queries.</li>
 <li>Click back to Advanced Search by clicking on the Search link.</li>
 <li>Modify color in dataset tab by selecting color of preference,click submit.</li>
 <li>Save modified color in dataset,click save.</li>
