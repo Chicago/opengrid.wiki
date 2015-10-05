@@ -33,6 +33,7 @@ Enter license information below:
   * [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat) - BSD License
   * [leaflet-measure](https://github.com/ljagis/leaflet-measure) - MIT License
   * [leaflet-pip](https://github.com/mapbox/leaflet-pip) - Unlicense
+* [Login Image](https://www.flickr.com/photos/aku-ma/5232482717/) - [Creative Commons Attribution-NonCommercial 2.0 Generic](https://creativecommons.org/licenses/by-nc/2.0/) by Lucho Molina
 * [moment](https://github.com/moment/moment/) - MIT License
 * [Respond.js](https://github.com/scottjehl/Respond) - MIT License
 
