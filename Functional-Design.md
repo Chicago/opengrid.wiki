@@ -54,11 +54,9 @@ Knowledge Interchange.
 Department of Innovation & Technology Date
 
 ## Background and Overview
+<p>OpenGrid is an enterprise geographical information system. Developed to support situational awareness, incident monitoring and responses, historical data retrieval, and real-time advanced analytics. OpenGrid utilizes MongoDB, a NoSQL database optimized to handle big spatially-enabled data. From the application layer, users may query data by type, time and distance from a point or within a boundary, while retrieving real-time or historical data. Queries and data flow through a web service to ensure data security. </p>
 
-OpenGrid is an enterprise geographical information system. Developed to support situational awareness, incident monitoring and responses, historical data retrieval, and real-time advanced analytics.  OpenGrid utilizes MongoDB, a NoSQL database optimized to handle big spatially-enabled data. From the application layer, users may query data by type, time and distance from a point or within a boundary, while retrieving real-time or historical data. Queries and data flow through a web service to ensure data security. 
-
- OpenGrid (1.0) has a HTML/JavaScript interface modernized to support usage on mobile devices and terminals in public safety vehicles. The user interface is clean, intuitive, and again, translates well to mobile devices.
-
+<p>OpenGrid (1.0) has a HTML/JavaScript interface modernized to support usage on mobile devices and terminals in public safety vehicles. The user interface is clean, intuitive, and again, translates well to mobile devices.</p>
 
 
 ### Document Purpose
@@ -97,41 +95,37 @@ When the application is initially opened on the browser and no active
 OpenGrid 1.0 session exists, a login window will be displayed. See
 Figure 1 below.
 
+<div align="center">
+<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image50.png"></div>
+<div align="center">Figure 1. OpenGrid 1.0 Login Page</div>
+<br>
+<p>Figure X. Mobile: OpenGrid 1.0 Login Page (Mobile versions of the screens will be provided later)</p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image3.png)</center>
+<p>The Login button will be disabled until both User Name and Password have
+been entered.<br> When the Login button is clicked, the user credentials
+will be validated by the system.</p>
 
-<p align="center">**Figure 1. OpenGrid 1.0 Login Page**</p>
-
-*Figure X. Mobile: OpenGrid 1.0 Login Page (Mobile versions of the
-screens will be provided later)*
-
-The Login button will be disabled until both User Name and Password have
-been entered. When the Login button is clicked, the user credentials
-will be validated by the system.
-
-If the login failed, an error message will be displayed saying “The
+<p>If the login failed, an error message will be displayed saying “The
 login failed due to invalid username/password or you do not have
 permissions to access the system.” The system will allow the user to
-enter the user name or password again. (Figure 2)
+enter the user name or password again. (Figure 2)</p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image4.png)</center>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image96.png"></div><br>
+<div align="center">Figure 2. Login Error Message</div>
+<br> <br> If the login is successful, the main application page is displayed. See Section 4.1 for more details.
 
-<p align="center">**Figure 2. Login Error Message**</p>
-
-If the login is successful, the main application page is displayed. See
-Section 4.1 for more details.
 
 ### Session Timeout
 
 ##### Functional Requirements Ref: 2.2.5
 
-When there has been no server activity on OpenGrid application after 15
+<p>When there has been no server activity on OpenGrid application after 15
 minutes, the user will be logged out automatically and a message similar
-to the one on Figure 3 below will be displayed.
+to the one on Figure 3 below will be displayed.</p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image5.png)</center>
-
-<p align="center">**Figure 3. Message when Session Expires**</p>
+<div align="center">
+<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image52.png"></div>
+<div align="center">Figure 3. Message when Session Expires</div>
 
 ## Application Home/Landing Page
 
@@ -140,24 +134,126 @@ to the one on Figure 3 below will be displayed.
 
 > The main application page is shown below.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image33.png) </center>)
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image53a.png) </center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image7.png)</center>
+<p align="center"><b>Figure 4. OpenGrid 1.0 Landing Page</b></p>
 
-<p align="center">**Figure 4. OpenGrid 1.0 Landing Page**</p>
+<table>
+<tr>
+<th>Page Element #</th>
+<th>Element Name/Description</th>
+</tr>
 
-|**Page Element #**|**Element Name/Description**|
-|---------------------|-----------------------------|
-| 1 | Quick Search box; clicking on the quick hint icon will display a “cheat sheet” with all the available commands and syntax
-| 2 | Command bar; “Clear Data” will clear the map (enabled only if there is data on the map/table) and table view; “Advanced Search” will bring up the search panel; “Tile Maps” will display list of available tile maps and options and “Manage”, the administration screens. The Manage button is only visible to administrators and group managers.
-| 3 | User panel, displaying the name of the currently logged in user, system data/time (not based on workstation date/time, source TBD) and Help link.
-| 4 | Zoom-in/out controls ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png); Reset zoom ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image35.png); Geo-location control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png)
-| 5 |Measurement tools
-| 6 | Zoom box control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png); Full-screen control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png)
-| 7 | Layer control ![](https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png); this will let the user switch between Street View and Aerial View and display list of available layers
-| 8 | Main map display
-| 9 | Expandable table view panel
-| 10 | Map attribution; this will display a link for any copyright information, terms of use, etc.
+<tr>
+<td>
+<ol>
+<li> 
+</td>	
+<td>
+<p>Quick Search box; clicking on the quick hint icon will display a “cheat sheet” with all the available commands and syntax.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="2">
+<li> 
+</td>	
+<td>
+<p>Command bar; “Clear Data” will clear the map (enabled only if there is data on the map/table) and table view; “Advanced Search” will bring up the search panel and “Manage”, the administration screens. The Manage button is only visible to administrators and group managers.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="3">
+<li> 
+</td>	
+<td>
+<p>User panel, displaying the name of the currently logged in user with a dropdown arrow to the right of the username for logging out.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="4">
+<li> 
+</td>	
+<td>
+Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="5">
+<li> 
+</td>	
+<td>
+Reset Map View and Area Zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png">
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="6">
+<li> 
+</td>	
+<td>
+Zoom specification Control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png"> <br> Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png"> <br>Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png">.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="7">
+<li> 
+</td>	
+<td>
+Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png">; this will allow users to switch between Street View, Aerial View and display list of available layers.
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="8">
+<li> 
+</td>	
+<td>
+<p>Measurement Tools</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="9">
+<li> 
+</td>	
+<td>
+<p> Expandable table view panel</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="10">
+<li> 
+</td>	
+<td>
+<p>Map attribution; this will display a link for any copyright information, terms of use, etc.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<ol start="11">
+<li> 
+</td>	
+<td>
+<p>Main map display</p>
+</td>
+</tr>
+</table>
 
 *Figure X. Mobile: OpenGrid 1.0 Main Page (to be supplied later)*
 
@@ -171,9 +267,9 @@ to the one on Figure 3 below will be displayed.
 > layer control, an aerial view can be instead selected. See figure
 > below.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image8.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image54.png)</center>
 
-<p align="center">**Figure 5. Selecting Aerial View from the Layer Control**</p>
+<p align="center"><b>Figure 5. Selecting Aerial View from the Layer Control</b></p>
 #### Layers
 
 ##### Functional Requirements Ref: 2.8.1.3-2.8.1.5
@@ -207,18 +303,18 @@ with the user’s permission.
 
 >##### Functional Requirements Ref: 2.15
 
-> By Clicking on the Measure button on the command bar, measurement
+> By Clicking on the Measurement Icon, measurement
 > tools can be turned on to enable measurement of the following:
 
 -   Distance between points
 
 -   Distance around a point
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image9.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image55.png)</center>
 
-<p align="center">**Figure 6. Measuring an Area Using Polygon Tool**</p>
+<p align="center"><b>Figure 6. Measuring an Area Using Polygon Tool</b></p>
 
-## **Queries**
+## Queries
   
 ### Quick Search
 
@@ -283,11 +379,8 @@ Quick Search results can be cleared/reset by clicking on the Clear Data
 button from the command bar. This action will also stop all data
 auto-refresh activities, if any, happening in the background.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image10.png)</center>
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image11.png)</center>
-
-<p align="center"> **Figure 7. Quick Search on Tweets**</p>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image56.png)</center>
+<p align="center"><b>Figure 7. Quick Search on Tweets</b></p>
 
 Popups of tweets will have a link that, when clicked, will open in new
 browser window so users can see tweeted content, such as articles or
@@ -296,39 +389,26 @@ photos of a location.
 ### Advanced Search
 
 ##### Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
+<p>The user should have the ability to enter a combination of search criteria such as selecting and or creating one or more datasets, adding rule/s or group/s to a dataset.</p>
+<p>The user must be able to customize the color, size and opacity of the resulting points.</p>
 
-The user must be able to select one or more data sets to include in the
-search. He/she must also be able to enter a combination of common
-criteria such as date range and filters specific to the dataset,for example.
 
-To further filter the search results, a geo-spatial filter can be
-specified by drawing a polygon or selecting one of the pre-defined
-boundaries listed below and selecting one or more values from the list
-of valid values:
+<p>To further filter the search results, a geo-spatial filter can be specified by drawing a polygon or selecting one of the pre-defined boundaries by utilizing the “Additional/Geo-spatial Filters feature (see figure below). </p>
 
--   ZIP Code
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine2.jpg) </center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine3.jpg)</center>
+<p align="center"><b>Datasets and Geo Spatial Features in Advanced Search Screen</b></p>
 
-On the advanced search screen, the user must be able to specify if the
-query will be auto-refreshed and by what interval in seconds (minimum of
-20 seconds, maximum of 600 seconds or 10 minutes.).
+<p>On the advanced search screen, the user must be able to specify if the query will be auto-refreshed and by what interval in seconds (minimum of 20 seconds, maximum of 600 seconds or 10 minutes.).</p>
+<p>When a query is submitted, the application will display a message when
+the query execution times out. It will also display a message when the search service returns no data.</p>
 
-The user must be able to customize the color, size and opacity of the
-resulting points.
+<p>Finally, a query can be saved along with the selected options on how the points are displayed and any customizations performed by the user to the tabular view e.g. column sizes, column arrangement, etc.</p>
 
-Finally, a query can be saved along with the selected options on how the
-points are displayed and any customizations performed by the user to the
-tabular view e.g. column sizes, column arrangement, etc.
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine4.png) </center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image12.png) </center>
+<p align="center"><b>Figure 8. Advanced Search Screen</b></p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image13.png) </center>
-
-<p align="center"> **Figure 8. Advanced Search Screen**</p>
-
-When a query is submitted, the application will display a message when
-the query execution times out (after X number of minutes
-(application-wide setting). It will also display a message when the
-search service returns no data.
 
 ### Saved Queries
 
@@ -342,16 +422,14 @@ also be given the option to save the query using an existing name
 (effectively updating the definition of the old query) on the same
 window. The Cancel button will cancel the save action.
 
+<div align="center">
+<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine9.jpg"></div>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image14.png)</center>
+<p align="center"> <b>Figure 9. Saved Queries Screen</b></p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image15.png)</center>
-
-<p align="center"> **Figure 9. Saved Queries Screen**</p>
-
-All previously saved queries are accessible from the Manage Saved
+All previously saved queries are accessible from the Manage
 Queries tab on the main. When this option is selected, a list of the
-user’s Saved Queries is displayed where he/she can submit/run, share or
+user’s Saved Queries is displayed where users can submit/run, share or
 delete the query. The name of the query is an active link that will open
 on the “Build Query” tab when clicked. Queries shared with the user (or
 groups that the user belongs to) are indicated by the Group icon and
@@ -388,25 +466,6 @@ currently selected layers and dynamic legend) as a PDF file by clicking
 on Export button on the table view panel, and selecting PDF format
 (Figure 11).
 
-To playback data points over time, from the Advanced Search panel, go to
-the Data Playback tab. From there the relevant dataset and filters can
-be selected (similar to Build Query tab with restrictions imposed on
-dataset selection). Playback will be limited to one day’s worth of data
-and maximum of X data points per day. (Note that based on performance
-tests, we will adjust restrictions on the maximum data points that can
-be retrieved and displayed on the map during payback). When a Data
-Playback is requested, playback navigation controls become visible. See
-figure below.
-
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image16.png)</center>
-
-<p align="center"> **Figure 10. Map Showing Data Points and Playback Controls**</p>
-
-|Playback Controls|                | 
-|-----------------|----------------|
-|1 – Date Time Display|This will display the date and time as the playback slider is moved (or whenever data is played back)|
-|2 – Play Button/Time Slider|Play will "animate" the data over time within the day, while the Time Slider will let the user control the time manually.|
 
 ###### Tabular/Grid View
 
@@ -419,15 +478,14 @@ selected by the user. (This will help distinguish one dataset of from
 another of the same type, in cases where more than 1 dataset of the same
 type is included in the query.)
 
-The user will be able to export the tabular data into a CSV or a
-XLS/XLSX file by clicking on the Export button and selecting the
-respective format.
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image59.png)</center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image17.png)</center>
+The user will be able to export the tabular data into a CSV, Ms Excel or PDF 
+file by clicking on the Export button and selecting the respective format.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image18.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image60.png)</center>
 
-<p align="center">**Figure 11. Sample Tabular View of Data**</p>
+<p align="center"><b>Figure 11. Sample Tabular View of Data</b></p>
 
 ###### Heat Map View
 
@@ -436,11 +494,13 @@ currently displayed on the map by clicking on the View Heat Map button.
 The heat map will be based on the density of the data points.
 
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image19.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image64.png)</center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image20.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image65.png)</center>
 
-<p align="center">**Figure 12. Heat map View of Data**</p>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image66.png)</center>
+
+<p align="center"><b>Figure 12. Heat map View of Data</b></p>
 
 ###### Graph/Chart View
 
@@ -448,10 +508,10 @@ A user must be able to generate a pie, line or bar graph showing the
 data grouped using a column that the user has selected. The graph can be
 exported as a PDF file.
 
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image67.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image68.png)</center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image21.png)</center>
-
-<p align="center">**Figure 13. 311 Graph Grouped by Status**</p>
+<p align="center"><b>Figure 13. 311 Graph Grouped by Status</b></p>
 
 ###### Tile Map View
 
@@ -475,14 +535,7 @@ visible only to Group Owners and Administrators.
 
 A Group Owner will be able to perform the following tasks:
 
--   Manage email alerts
-
--   Manage pending group members – approve or deny subscription requests
-
 -   Add/remove group members
-
-In addition to the above tasks, an Administrator will be able to perform
-the following tasks:
 
 -   Add/Remove users to Active Directory group
 
@@ -492,27 +545,23 @@ the following tasks:
 
 -   Add/remove group owner
 
--   Modify user email
-
    
 ### User Administration
    
 ##### Functional Requirements Ref: 2.16
+ 
 
-On the application’s administration page, users with Administrator role
-should be able to add and remove users from OpenGrid groups. From the Manage 
-pane, when the Manage Users option is selected from the menu, a user search screen 
-is displayed where users can be searched by typing in the user name (user ID) or given name (will
-require both First and Last Name).
+<p>In the Manage tab, the user administrator should be able to do one of the following operations: </p>
+- Add a new user
+- Update an existing user
+- Remove a user to/from an OpenGrid group (Security Group). 
+<br>
+<p>From the Manage panel, the Manage Users option is selected; displaying a list of all users and user information (User ID, First Name, Last Name and Groups).</p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image24.png)</center>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image72.png"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image76.png"></div>
 
-<p align="center">**Figure 15. Manager Users Screen**</p>
-
-The results will be displayed on a list. From the list, the
-administrator should be able to do one of the following operations:
-
-a)  Add or remove the user to/from a OpenGrid group (Security Group).
+<p align="center"><b>Figure 15. Manager Users Screen<b></p>
 
 ### Group Administration
 
@@ -525,41 +574,13 @@ On the group administration screen, the administrator should also be
 able to:
 
 -   Add a new group
-
 -   Update an existing group
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image25.png)</center>
-
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image26.png)</center>
-
-<p align="center">**Figure 16. Manage Groups Screen**</p>
-
 -   Add one or more owners to a group
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image27.png)</center>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image73.png"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image75.png"></div>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image28.png)</center>
-
-<p align="center">**Figure 17. Manage Group Owners Screen**</p>
-
--   View and approve/deny user requests to subscribe to a group
-
--   Update denial email response on-the-fly when denying user
-    subscription requests individually or in bulk.
-
--   Create email alerts for the group
-
--   Designate a personal query as a group query
-
--   View all email alerts and enable/disable one or more alerts at a
-    time (See Manage Alerts screen below)
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image29.png)</center>
-
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image30.png)</center>
-
-<p align="center">**Figure 18. Manage Alerts Screen**</p>
+<p align="center"><b>Figure 16. Manage Groups Screen</b></p>
 
 ## System Help
 
