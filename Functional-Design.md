@@ -36,7 +36,6 @@
     * [Group Administration](#group-administration)
 * [System Help](#system-help)
 
-
 ## **Revision History**
 
 |**Revision**|**Date**  |**Author** | **Notes**  
@@ -75,7 +74,7 @@ OpenGrid has to be customized to an end user security systems in order to gain a
 ##### Functional Requirements Ref: 2.1
 
 The 5 roles below will be used to restrict user access to certain
-functions as shown in the table below.
+functions as shown in the table below. This is the same way WindyGrid’s user roles are structured today.
 
 |**Role Name**|**Privileges**|  |  |  |  | | | | |  |  |
 |---------------|---------------|----------|-------|---------|-------|------|-------|-------|-------|-----|----|
@@ -84,8 +83,6 @@ functions as shown in the table below.
 | Group Owner || | | √|||||√|√|√|
 |Full-access - Real-time (a.k.a. Level 1 Real-time)|||√|√|
 | Full-access – Reporting (a.k.a. Level 1 - Reporting)|||√|√|
-
-This is the same way WindyGrid’s user roles are structured today.
 
 ### Login/Logout
 
@@ -99,7 +96,6 @@ Figure 1 below.
 <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image50.png"></div>
 <div align="center">Figure 1. OpenGrid 1.0 Login Page</div>
 <br>
-<p>Figure X. Mobile: OpenGrid 1.0 Login Page (Mobile versions of the screens will be provided later)</p>
 
 <p>The Login button will be disabled until both User Name and Password have
 been entered.<br> When the Login button is clicked, the user credentials
@@ -135,8 +131,10 @@ to the one on Figure 3 below will be displayed.</p>
 > The main application page is shown below.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image53a.png) </center>
-
 <p align="center"><b>Figure 4. OpenGrid 1.0 Landing Page</b></p>
+
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/mobile4.jpg) </center>
+<p align="center"><b>Figure 4A. Mobile OpenGrid 1.0 Main Page</b></p>
 
 <table>
 <tr>
@@ -255,8 +253,6 @@ Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/med
 </tr>
 </table>
 
-*Figure X. Mobile: OpenGrid 1.0 Main Page (to be supplied later)*
-
 ### Map
     
 #### Base Map
@@ -362,7 +358,7 @@ points on the map or as custom icons, when applicable (a bus icon for a
 bus search, for example). Quick search results will also be displayed in
 the grid section as rows of data. In general, any type of query whether
 performed via Quick search or Advanced Search will display on both the
-map and the grid. In some cases, there will only be one row of data on
+map and the grid. <br><br>In some cases, there will only be one row of data on
 the grid (weather or bus ID search, for example). Quick search results
 can be cleared/reset by clicking on the Clear Data button from the
 command bar. This action will also stop all data auto-refresh
@@ -536,26 +532,21 @@ visible only to Group Owners and Administrators.
 A Group Owner will be able to perform the following tasks:
 
 -   Add/remove group members
-
 -   Add/Remove users to Active Directory group
-
 -   Add a OpenGrid group
-
 -   Modify an existing OpenGrid group
-
 -   Add/remove group owner
-
    
 ### User Administration
    
 ##### Functional Requirements Ref: 2.16
- 
 
 <p>In the Manage tab, the user administrator should be able to do one of the following operations: </p>
 - Add a new user
 - Update an existing user
 - Remove a user to/from an OpenGrid group (Security Group). 
-<br>
+
+
 <p>From the Manage panel, the Manage Users option is selected; displaying a list of all users and user information (User ID, First Name, Last Name and Groups).</p>
 
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image72.png"></div>
@@ -589,6 +580,6 @@ able to:
 The System Help will cover a list of topics as the current
 OpenGrid application. Relevant screens will be refreshed from the
 OpenGrid 1.0.
-<br><br><br>
+<br><br>
 
 <a href="#top">Back to Top</a>
