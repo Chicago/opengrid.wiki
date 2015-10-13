@@ -353,7 +353,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 <li>Type in “50 Washington”</li></td>
 
 <td><ol type="a"> <li>Finds the specified address on map and in grid.</li>
-<li>Finds 50 East Washington and in grid.</li></ol></td>
+<li>Finds 50 East Washington on map and in grid.</li></ol></td>
 <TD></TD> 
 <TD></TD>
 </tr>
