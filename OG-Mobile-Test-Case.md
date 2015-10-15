@@ -24,7 +24,7 @@
 
  	* [Test environment and client](#test-environment-and-client)
 
-* [OPENGRID APPLICATION TEST CASES](#opengrid-application-test-cases)
+* [OPENGRID MOBILE APPLICATION TEST CASES](#opengrid-mobile-application-test-cases)
 
  	* [User Roles](#user-roles)
 
@@ -122,7 +122,7 @@ quality assurance environment. </p>
 <p>These tests have been performed in the QA environment using the Open
 Grid client application.</p>
 
-## Open Grid 1.0 (OG1.0) Application Test Cases
+## OpenGrid Mobile Application Test Cases
 
 <p>This section specifies the test cases that should be executed in order
 to complete Quality Assurance Test of the <b>Open Grid 1.0 (OG1.0)</b>
