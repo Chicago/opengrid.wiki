@@ -30,9 +30,7 @@
 
  	* [Authentication and Authorization](#authentication-and-authorization)
 
-	* [Functional Requirements](#functional-requirements)
-
- 	  * [Login and Logout](#login-and-logout)
+	  * [Login and Logout](#login-and-logout)
 
  	  * [Session Time-Out](#session-time-out)
 
@@ -150,7 +148,6 @@ data freshness
 delay in data freshness
 
 ## Authentication and Authorization 
-
 ###  Login and Logout
 <font color="red"><b>Precondition:</font> User has unique User ID and password.</b>
  
