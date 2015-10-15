@@ -8,7 +8,7 @@
 <br>
 <p align="center"><b>Submitted By:</b></p>
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
-<p align="center"><b>May 2015</b></p>
+<p align="center"><b>September 2015</b></p>
 
 # Table of Contents
 
