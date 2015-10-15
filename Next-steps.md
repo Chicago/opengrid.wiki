@@ -17,7 +17,7 @@
   *  Business licenses
   *  Building permits
 * Prepare OpenGrid for AWS Marketplace (UTurn)
-** Launch Event **
+**Launch Event**
 * October 29: Screenshots for Brenna at City Club
 * Week 1 (TBD)
   *  OpenGov Hack Night
