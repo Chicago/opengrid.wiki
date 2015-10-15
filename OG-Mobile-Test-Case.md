@@ -200,7 +200,7 @@ delay in data freshness
 
 ## Session Time-out
 
-<p>Functional requirement 2.2.5 as amended in change request.</p>
+#### Functional Requirements
 
 <b>Session Timeout</b>
 
