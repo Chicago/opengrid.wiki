@@ -5,7 +5,7 @@
 * Write UI components (TBD)
   *   Remove login screen
   *   Manage queries?
-* Add data sources to Plenario [fed from Data Portal] (UChicago)
+* Add data sources to Plenario (fed from Data Portal) (UChicago)
   *  311 requests (x12)
   *  Bus locations
   *  Food inspections
