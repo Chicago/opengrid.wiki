@@ -1,5 +1,97 @@
+<p align="center"><b>Open Grid 1.0</b></p>
+
+<p align="center"><b>Test Cases</b></p>
+
+<p align="center"><b>Version 1.0</b></p>
+
+<p align="center"><b>Submitted By:</b></p>
+
+<div align="center">
+<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png">
+</div>
+
+<div align="center">
+<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png">
+</div>
+
+<p align="center"><b>September, 2015</b></p>
 
 
+# Table of Contents
+
+* [ACCEPTANCE](#acceptance)
+
+* [REVISION HISTORY](#revision-history)
+
+* [PROJECT OVERVIEW](#project-overview)
+
+ 	* [Document Purpose](#document-purpose)
+
+* [SETUP](#setup)
+
+ 	* [Test environment and client](#test-environment-and-client)
+
+* [OPENGRID 1.0 (OG1.0) APPLICATION TEST CASES](#open-grid-1.0-og1.0-application-test-cases)
+
+ 	* [User Roles](#user-roles)
+
+ 	* [Authentication and Authorization](#authentication-and-authorization)
+
+	* [Functional Requirements Ref: 2.2.1-2.2.4, 2.2.6 10](#functional-requirements)
+
+ 		* [Login and Logout](#login-and-logout)
+
+ 		* [Session Time-out 11](#session-time-out)
+
+ 	* [Page Layout](#page-layout)
+
+	* [Quick Search](#quick-search)
+
+	* [Monitor mode of Quick Search](#monitor-mode-of-quick-search)
+
+	* [Advanced Search](#advanced-search)
+
+	* [Table Functions](#table-functions)
+
+	* [Manage saved queries](#manage-saved-queries)
+
+* [ADMINISTRATION “MANAGE” FUNCTION](#administration-manage-function)
+
+	* [User Administration](#user-administration)
+
+	* [Group Administration](#group-administration)
+<br>
+<br>
+
+# Acceptance
+
+The signatures below indicate that the City of Chicago’s Department of
+Innovation and Technology concurs with the test plan described in this
+document prepared by Electronic Knowledge Interchange.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Department of Innovation & Technology Date
+
+## **Revision History**
+
+<html>
+<table>
+<tr>
+<th>Revision</th>
+<th>Date</th>
+<th>Author</th>
+<th>Notes</th>
+</tr>
+
+<tr>
+<td>1.0</td> <td></td> <td>Diana Clem</td><td><li>Initial Version</td></tr>
+
+<tr>
+<td>1.0</td> <td></td> <td>Regina Hightower</td><td></td></tr>
+</table>
+</html>
 
 <br>
 ## Project Overview
