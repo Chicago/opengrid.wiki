@@ -248,12 +248,16 @@ login page with a message indicating that the session has expired.</p>
 ***Page should match Functional Design section 3.1***
 
 <div align="center"><b>User with Administrative Rights</b></div>
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image99.png)
-
+<div align="center"><b>Android and Iphone</b></div>
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine10.jpg)
+<br>
+<br>
 <div align="center"><b>User without Administrative Rights</b></div>
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/image98.png)
+<div align="center"><b>Android and Iphone</b></div><br>
+![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine11.jpg)
 
-
+<br>
+<br>
 <html>  
 <table>
  <tr>
@@ -275,7 +279,7 @@ login page with a message indicating that the session has expired.</p>
 
 <tr>
 <td> 2. Command bar</li><br> 
-<ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/manage1.png"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
+<ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/manage.png"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
 <li>Click the dropdown icon to the right, Click on “Clear Data” this will clear the map and table view.</li>
 <li>Userid with admin rights. Click the dropdown icon to the right, Click on “Manage” to bring up the administration screens.</li>
 <li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
