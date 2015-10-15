@@ -1,21 +1,14 @@
+<br>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div> <br>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coc.png"></div> 
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coclogo.jpg"> </div><br><br>
 <p align="center"><b>Open Grid 1.0</b></p>
-
-<p align="center"><b>Test Cases</b></p>
-
+<p align="center"><b>OpenGrid Mobile Test Cases</b></p>
 <p align="center"><b>Version 1.0</b></p>
-
+<br>
 <p align="center"><b>Submitted By:</b></p>
-
-<div align="center">
-<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png">
-</div>
-
-<div align="center">
-<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png">
-</div>
-
-<p align="center"><b>September, 2015</b></p>
-
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
+<p align="center"><b>May 2015</b></p>
 
 # Table of Contents
 
@@ -31,17 +24,17 @@
 
  	* [Test environment and client](#test-environment-and-client)
 
-* [OPENGRID 1.0 (OG1.0) APPLICATION TEST CASES](#open-grid-1.0-og1.0-application-test-cases)
+* [OPENGRID APPLICATION TEST CASES](#opengrid-application-test-cases)
 
  	* [User Roles](#user-roles)
 
  	* [Authentication and Authorization](#authentication-and-authorization)
 
-	* [Functional Requirements Ref: 2.2.1-2.2.4, 2.2.6 10](#functional-requirements)
+	* [Functional Requirements](#functional-requirements)
 
- 		* [Login and Logout](#login-and-logout)
+ 	  * [Login and Logout](#login-and-logout)
 
- 		* [Session Time-out 11](#session-time-out)
+ 	  * [Session Time-Out](#session-time-out)
 
  	* [Page Layout](#page-layout)
 
