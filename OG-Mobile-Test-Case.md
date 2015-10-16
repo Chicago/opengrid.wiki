@@ -11,6 +11,7 @@
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
 <H4 align="center"><b>September 2015</b></H4>
 
+<br>
 # Table of Contents
 
 * [ACCEPTANCE](#acceptance)
