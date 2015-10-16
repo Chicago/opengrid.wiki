@@ -1,7 +1,7 @@
 <br>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div> <br>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coc.png"></div> 
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coclogo.jpg"> </div><br><br>
+<div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div> <br>
+<div align="right"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine13.jpg"></div> 
+<br>
 <p align="center"><b>Open Grid 1.0</b></p>
 <p align="center"><b>Test Cases</b></p>
 <p align="center"><b>Version 1.0</b></p>
