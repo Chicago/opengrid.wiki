@@ -275,7 +275,7 @@ login page with a message indicating that the session has expired.</p>
 <li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
 
 <td><ol type="a"> <li> Side panel should expose with the Advanced Search menu.  Values already on map remain.</li> <br> <li> All values on map and grid are reset.  Monitoring is turned off.</li> <br>
-<li> Side panel should expose with Admin screens.</li><br> 
+<li> Side panel should expose with Admin screen.</li><br> 
 <li> “Manage” button should not be on command bar</li></ol> </td> <td></td> <td></td>
 </tr>
 
@@ -352,8 +352,8 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 
 <td><ol type="a"> <li>Finds the specified address on map and in grid.</li>
 <li>Finds 50 East Washington on map and in grid.</li></ol></td>
-<TD></TD> 
-<TD></TD>
+<td></td> 
+<td></td>
 </tr>
 
 <tr> 
@@ -364,8 +364,8 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 
 <td><ol type="a"><li>Displays a marker to show location of latitude and longitude entered. Nothing in grid.</li>
 <li> No marker on map and in grid.</li></ol></td> 
-<TD></TD> <TD></TD>
- </tr>
+<td></td> <td></td>
+</tr>
 
 <tr> 
 <td>
@@ -374,7 +374,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 <li>Type “Eiffel Tower”</li></ol></td>
 <td><ol type="a"><li>Shows location of Daley Center, 50 W. Washington. Nothing in grid.</li>
 <li> Finds all data points for Eiffel Tower and centers the map. Data in grid.</li></ol></td>
-<TD></TD> <TD></TD>
+<td></td> <td></td>
 </tr>
 
 <tr> 
@@ -384,7 +384,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 <li>Type tweet coupon</li></td>
 <td><ol type="a"><li>Pulls up all tweets throughout the grid.</li>
 <li>Pull up tweets that have key phrase coupon.</li></ol></td>
-<TD></TD> <TD></TD>
+<td></td> <td></td>
 </tr>
 
 <tr> 
@@ -393,7 +393,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 <ol type="a"><li>Type “weather 60602”</li>
 <li>Type “weather 60611”</li></td>
 <td><ol type="a"><li>Displays a point in the middle of the zip code showing weather information. Data also in grid.</li>
-<li>Displays a point in the middle of zip code showing weather information. Data also in Grid.</li></ol></td> <TD></TD> <TD></TD>
+<li>Displays a point in the middle of zip code showing weather information. Data also in Grid.</li></ol></td> <td></td> <td></td>
  </tr>
 </table>
 </html>  
@@ -604,7 +604,6 @@ query filter and save it as a query under a different name.</p>
 </table>
 </html>
 
-
 # Administration “Manage” function
 ## User Administration
 
@@ -621,10 +620,10 @@ require both First and Last Name).</p>
 <p>On the User administration screen, the administrator should also be able
 to:</p>
 
--   Add a new User
--   Add a group or groups to a User
--   Update an existing User
--   Delete A User
+-  Add a new User
+-  Add a group or groups to a User
+-  Update an existing User
+-  Delete A User
 
 <html>
 <table>
@@ -697,7 +696,6 @@ Select “Manage”
 <TD></TD> <TD></TD>
 </tr>
 
-
 <tr> 
 <td>
 <p>Delete a User</p> 
@@ -713,7 +711,6 @@ Select “Manage”
 </html>                           
 
 ## Group Administration
-
 **Precondition:** Valid login to OpenGrid. ID has been given access as
 an administrator.
 
