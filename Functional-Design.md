@@ -1,7 +1,7 @@
-<p align="center">OpenGrid 1.0</p>
-<p align="center">Functional Design</p>
-<p align="center">Version 1.2</p>
-<p align="center"><i>Submitted for Review and Approval To</i></p>
+<H1 align="center"><B>OpenGrid 1.0</B></H1>
+<H2 align="center">Functional Design</H2>
+<H2 align="center">Version 1.2</H2>
+<H3 align="center"><i>Submitted for Review and Approval To</i></H3>
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png"> </div>
 <p align="center">Department of Innovation & Technology</p>
 <p align="center"><i>Submitted By</i></p> 
