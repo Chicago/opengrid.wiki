@@ -1,5 +1,5 @@
 <br>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div> <br>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine12.jpg"></div> 
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coc.png"></div> 
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coclogo.jpg"> </div><br><br>
 <p align="center"><b>Open Grid 1.0</b></p>
