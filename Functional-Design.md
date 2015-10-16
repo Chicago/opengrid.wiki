@@ -1,6 +1,6 @@
 <div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/eki.gif"> </div>
 <div align="right"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine13.jpg"> </div>
-
+<br>
 <H1 align="center"><B>OpenGrid 1.0</B></H1>
 <H2 align="center">Functional Design</H2>
 <H2 align="center">Version 1.2</H2>
@@ -11,7 +11,7 @@
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/eki.gif"> </div>
 <p align="center">Electronic Knowledge Interchange</p>
 <p align="center">May, 2015</p>
-
+<br>
 # Table of Contents
 
 * [Revision History](#revision-history)
