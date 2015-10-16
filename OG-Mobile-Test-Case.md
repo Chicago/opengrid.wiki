@@ -1,14 +1,15 @@
 <br>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine12.jpg"></div> 
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coc.png"></div> 
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/coclogo.jpg"> </div><br><br>
-<p align="center"><b>Open Grid 1.0</b></p>
-<p align="center"><b>OpenGrid Mobile Test Cases</b></p>
-<p align="center"><b>Version 1.0</b></p>
+<div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
+
+
+
+<H1 align="center"><b>Open Grid 1.0</b></H1>
+<H1 align="center"><b>OpenGrid Mobile Test Case</b></H1>
+<H2 align="center"><b>Version 1.0</b></H2>
 <br>
-<p align="center"><b>Submitted By:</b></p>
+<H3 align="center"><b>Submitted By:</b></H3>
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
-<p align="center"><b>September 2015</b></p>
+<H4 align="center"><b>September 2015</b></H4>
 
 # Table of Contents
 
