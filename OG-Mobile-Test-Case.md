@@ -1,6 +1,6 @@
 <br>
 <div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
-
+<div align="right"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine13.jpg"></div> 
 
 
 <H1 align="center"><b>Open Grid 1.0</b></H1>
