@@ -2,14 +2,14 @@
 <div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div> <br>
 <div align="right"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine13.jpg"></div> 
 <br>
-<p align="center"><b>Open Grid 1.0</b></p>
-<p align="center"><b>Test Cases</b></p>
-<p align="center"><b>Version 1.0</b></p>
+<H1 align="center"><b>Open Grid 1.0</b></H1>
+<H1 align="center"><b>OpenGrid User Test Case</b></H1>
+<H2 align="center"><b>Version 1.0</b></H2>
 <br>
-<p align="center"><b>Submitted By:</b></p>
+<H3 align="center"><b>Submitted By:</b></H3>
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
-<p align="center"><b>May 2015</b></p>
-
+<H4 align="center"><b>May 2015</b></H4>
+<br>
 # Table of Contents
 
 * [ACCEPTANCE](#acceptance)
@@ -661,7 +661,7 @@ require both First and Last Name).</p>
 <li>Click cancel</li>
 <li>Click OK</li></ol></td>
 <td><ol type="a"> <li>The Manage Users textbox will appear with a question “All queries saved by this user will be deleted as well. Continue?” </li></ol>
-<ul type="none"><li><p>If click cancel the User will remain within the list.</li><li>Click OK the User will be removed from the list.</li></ul></p></td>
+<ul type="none"><li><p>If click cancel the User will remain within the list.</li><li>If click OK the User will be removed from the list.</li></ul></p></td>
 <td></td> <td></td>
 </tr>
 </table>
@@ -727,7 +727,7 @@ Functions (what type of functionality assigned to the Group)</li></ol>
 <ol type="a"><li>Functions and Data Types columns are both drop down boxes. Functions column consist of app functionality (i.e. Quick Search, Advanced Search)</li>
 <li>Data Types consist of datasets within the app (i.e. Twitter, weather)</li></ol>
 <p>Select a function and data types based on group column row. By clicking the drop down tab in each column for every group row.</p></td>
-<td><ol type="a"> <li>Drop box appears with selection options. </li></ol></td> 
+<td><ol type="a"> <li>Drop box appears with selection options.</li></ol></td> 
 <td></td> <td></td>
 </tr>
 
@@ -754,8 +754,8 @@ Functions (what type of functionality assigned to the Group)</li></ol>
 <ol type="a"><li>Click on the circle with the (x) in the middle on the first left column before the Group Details column.</li></ol>
 <ul type="none"><li>Click cancel</li>
 <li>Click OK</li></ul></td>
-<td><ol type="a"> <li>The Manage Users textbox will appear with a question “All queries saved by this user will be deleted as well. Continue?” </li></ol>
-<ul type="none"><li><p>If click cancel the User will remain within the list.</li><li>Click OK the User will be removed from the list.</li></ul></p></td>
+<td><ol type="a"> <li>The Manage Group textbox will appear with a question “Are you sure you wnat to delete this group?" </li></ol>
+<ul type="none"><li><p>If click cancel the Group will remain within the list.</li><li>Click OK the Group will be removed from the list.</li></ul></p></td>
 <td></td> <td></td>
 </tr>
 </table>
