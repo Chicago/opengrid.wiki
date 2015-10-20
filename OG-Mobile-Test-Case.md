@@ -4,7 +4,7 @@
 
 
 <H1 align="center"><b>Open Grid 1.0</b></H1>
-<H1 align="center"><b>OpenGrid Mobile Test Case</b></H1>
+<H2 align="center"><b>OpenGrid Mobile Test Case</b></H2>
 <H2 align="center"><b>Version 1.0</b></H2>
 <br>
 <H3 align="center"><b>Submitted By:</b></H3>
