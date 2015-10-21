@@ -2,7 +2,6 @@
 <div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/ekdi.png"></div>
 <div align="right"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine13.jpg"></div> 
 
-
 <H1 align="center"><b>Open Grid 1.0</b></H1>
 <H2 align="center"><b>OpenGrid Mobile Test Case</b></H2>
 <H2 align="center"><b>Version 1.0</b></H2>
@@ -188,7 +187,7 @@ delay in data freshness
  </tr>
 
 <tr>
-<td><b><p>4. Logout</p></b>
+<td><b>4. Logout</b>
 <p>Execute step 2.</p>
 <p>Go to the command bar; click the box on the right side. From the dropdown list select your name, click on the down arrow dropdown list, and select Logout.</p></td> 
 <td><ul type="none"><li>Logout should be in the name dropdown list.</li><br>
