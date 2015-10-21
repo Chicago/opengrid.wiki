@@ -1,11 +1,11 @@
 <div align="left"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/eki.gif"> </div>
 <div align="right"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/combine13.jpg"> </div>
 <br>
-<H1 align="center"><B>OpenGrid 1.0</B></H1>
-<H2 align="center">Functional Design</H2>
-<H2 align="center">Version 1.2</H2>
-<br> <br>
-<H4 align="center"><i>Submitted for Review and Approval To</i></H4>
+<H2 align="center"><B>OpenGrid 1.0</B></H2>
+<H3 align="center">Functional Design</H3>
+<H4 align="center">Version 1.2</H4>
+<br>
+<H5 align="center"><i>Submitted for Review and Approval To</i></H5>
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png"> </div>
 <p align="center">Department of Innovation & Technology</p>
 <p align="center"><i>Submitted By</i></p> 
@@ -114,7 +114,6 @@ enter the user name or password again. (Figure 2)</p>
 <div align="center">Figure 2. Login Error Message</div>
 <br> <br> If the login is successful, the main application page is displayed. See Section 4.1 for more details.
 
-
 ### Session Timeout
 
 ##### Functional Requirements Ref: 2.2.5
@@ -136,10 +135,10 @@ to the one on Figure 3 below will be displayed.</p>
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image53a.png) </center>
 <p align="center"><b>Figure 4. OpenGrid 1.0 Landing Page</b></p>
-
+<br><br>
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/mobile4.jpg) </center>
 <p align="center"><b>Figure 4A. Mobile OpenGrid 1.0 Main Page</b></p>
-
+<br>
 <table>
 <tr>
 <th>Page Element #</th>
