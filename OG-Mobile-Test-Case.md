@@ -235,10 +235,9 @@ login page with a message indicating that the session has expired.</p>
 
 ## Page Layout
 
-***Functional Requirements Ref: 2.3.1-2.3.2***
-
+***Functional Requirements Ref: 2.3.1-2.3.2*** <br>
 ***Page should match Functional Design section 3.1***
-
+<br>
 <div align="center"><b>User with Administrative Rights</b></div>
 <div align="center"><b>Android and Iphone</b></div>
 ![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine10.jpg)
