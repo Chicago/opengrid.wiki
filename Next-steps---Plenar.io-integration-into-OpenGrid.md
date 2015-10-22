@@ -6,16 +6,11 @@
   *   Remove login screen
   *   Manage queries?
 * Add data sources to Plenario (fed from Data Portal) (UChicago)
-  *  311 requests (x12)
-  *  Bus locations
-  *  Food inspections
   *  Active alcohol licenses
   *  Abandoned vehicles
   *  Relocated vehicles
   *  TIF projects
   *  Towed vehicles
-  *  Business licenses
-  *  Building permits
 * Prepare OpenGrid for AWS Marketplace (UTurn)
 
 **Launch Event**
