@@ -109,7 +109,7 @@ real-time or historical data.</p>
 <p>This document contains test scripts that will walk through the possible
 paths the end user is presented with while navigating the application
 and the expected results of each action. The document also contains
-sample data-set that that can be used to conduct the testing.</p>
+sample data-set that can be used to conduct the testing.</p>
 
 <br>
 ## Setup
