@@ -1,0 +1,3 @@
+[Census Reporter](www.censusreporter.org) is a robust repository of Census data with an easy-to-use API. Census data is frequently requested by our users to put data in context. The Census Reporter application uses Leaflet, which can be used to easily integrate Census Reporter [maps](http://censusreporter.tumblr.com/post/112435574469/more-ways-to-use-census-boundaries-on-your-slippy).
+
+It would be very useful to include several pre-defined Census Reporter maps into OpenGrid as predefined layers. Users can toggle various Census maps that would then display as layers on the map. Users can then overlay events those maps to provide additional context.
