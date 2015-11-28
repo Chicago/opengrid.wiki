@@ -37,6 +37,12 @@ Enter license information below:
 * [moment](https://github.com/moment/moment/) - MIT License
 * [Respond.js](https://github.com/scottjehl/Respond) - MIT License
 
+## gh-pages
+* [Monitor by Nicolas Vicent](https://thenounproject.com/search/?q=computer&i=91140) - CC BY 3.0 US
+* [Handshake by Sergey Demushkin](https://thenounproject.com/term/handshake/176712/) - CC BY 3.0 US
+* [Vegur font by Sora Sagano](http://www.dotcolon.net/font/vegur/) - SIL Open Source Font v1.1
+
+
 
 ## Service Layer
 * [Apache CXF](http://cxf.apache.org/) - [Various licenses](http://cxf.apache.org/docs/licenses.html)
