@@ -184,7 +184,7 @@ delay in data freshness
 <ol type="a"><li>“The login failed due to invalid username/password.”</li>
 </ol></td> 
 <td></td> <td></td>
- </tr>
+</tr>
 
 <tr>
 <td><b>4. Logout</b>
@@ -251,7 +251,7 @@ login page with a message indicating that the session has expired.</p>
 <html>  
 <table>
  <tr>
-  <th>Execution Steps <br> Page Element #, Element Name/Description</th>
+  <th>Execution Steps <br> Page Element#, Element Name/Description</th>
   <th>Expected Results</th>
   <th>Actual Result</th>
  <th>Comments</th>
@@ -270,7 +270,7 @@ login page with a message indicating that the session has expired.</p>
 <tr>
 <td> 2. Command bar</li><br> 
 <ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/manage.png"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
-<li>Click the icon to th e far right if the command bar. Click on “Clear Data” this will clear the map and table view.</li>
+<li>Click the icon to the far right if the command bar. Click on “Clear Data” this will clear the map and table view.</li>
 <li>Userid with admin rights. Click the dropdown icon to the right, Click on “Manage” to bring up the administration screens.</li>
 <li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
 
@@ -281,7 +281,7 @@ login page with a message indicating that the session has expired.</p>
 
 <tr>
  <td>3. User panel, displaying the name of the currently logged in user with a drop down arrow to right of the username for logging out.</td> <td>Display as Described. </td> <td></td> <td></td>
- </tr>
+</tr>
 
 <tr>
 <td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">
@@ -311,7 +311,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 </tr>
 
 <tr>
-<td>8. Measurement Tools <br><ol type="a"> <li>Distance between points.</li> <br> <li> Distance around a point.</li> <br><li>Turn off measurement tool by clicking on icon again.</li></ol></td> <td><ol type="a"> <li> Cursor should measure click to click on map.  Measurement in feet, miles, yards, meters, or kilometers.</li> <br><li> Create circle around point in feet, miles, yards, meters, or kilometers.</li><br><li>Clear measurement mode.</li></ol></td><td></td><td></td>
+<td>8. Measurement Tools <br><ol type="a"> <li>Distance between points.</li> <br> <li> Distance around a point.</li> <br><li>Turn off measurement tool by clicking on icon again.</li></ol></td> <td><ol type="a"> <li> Cursor should measure from point to point on the map.  Measurement in feet, miles, yards, meters, or kilometers.</li> <br><li> Create circle around point in feet, miles, yards, meters, or kilometers.</li><br><li>Clear measurement mode.</li></ol></td><td></td><td></td>
 </tr>
 
 <tr>
@@ -436,7 +436,7 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 <td>
 <p>Existing Queries</p>
 <ol>
-<li type="a">Click the dropdown box on the right. Go to Advanced Search; Existing Queries: In the commonly used query drop down list select one of the commonly used queries, then click submit.</li>
+<li type="a">Click the dropdown box on the right. Go to Advanced Search; <br> Existing Queries: In the commonly used query drop down list select one of the commonly used queries, then click submit.</li>
 <li type="a"> Load saved query drop down select the saved query, click submit.</li></ol>
 
 <p>Adding data sets and Standard filters</p>
@@ -493,23 +493,20 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 
 <p>Complete an Advanced Search with results. At the bottom of the screen,
 pull up the table grid. The table consists of standard columns: Date,
-Screen Name, Text, City, Latitude and Longitude. The phone held
-vertically - to the right under the menu bar there is a search text box.
-If the phone is held horizontally - to the left next to the menu bar the
+Screen Name, Text, City, Latitude and Longitude. When the phone is held
+vertically, to the right under the menu bar there is a search text box.
+If the phone is held horizontally,to the left next to the menu bar the
 search textbox is displayed.</p>
 
 <p>The menu bar holds functions for Columns, Exportation, Graph, Heat Map,
-Tile Map and Refreshing. The Columns icon is interchangeable allows you
-to setup table columns suitable to the user. The export function is a
+Tile Map and Refreshing. The columns in the table grid are interchangeable; allows the user to add or remove columns suitable to the end user preference. The export function is a
 dropdown format that gives you the option to export the data from the
-table into csv, pdf or excel format. The graph icon gives you the
-ability to place the data into a graph based off screen name or city.
+table into csv, pdf or excel format. The graph icon allows the user to place the data into a graph based off the query data-set results.
 The Heat Map gives you a graphical representation of data where the
 values contained in a matrix are represented as colors. The refresh
 function allows you to pause, resume or refresh data within the grid.
 The Tile Map presents an overview of selected data in tile format.</p>
 
-  
 <html>
 <table>
 <tr>
@@ -521,7 +518,7 @@ The Tile Map presents an overview of selected data in tile format.</p>
 
 <tr> 
 <td>
-<ol type="a"> <li>Click on one of the Rows. Click on another Row</li>
+<ol type="a"><li>Click on one of the Rows. Click on another Row</li>
 <li>Save query with special characters. Maximize the number of characters.   </li>
 <li>Save the query with a new name but have the new query name the same as the original query name.</li>
 <li>Set multiple color attributes and save query, Clear Data and rerun the save query.</li>
@@ -529,7 +526,7 @@ The Tile Map presents an overview of selected data in tile format.</p>
 <td>
 <ol type="a"> <li> Selected column from the table should highlight on the map. Data bubble should open. On second click, first data bubble should close and new one will open.</li>
 
-<li>Not sure what the limit is for a query name.? </li>
+<li>Saved queries have a maximum character length of over 230 characters. Please be advised when saving a query to create a query name of reasonable length to maintain the appearance of the editing functions in the manage queries panel.</li>
 
 <li>Should get error message within a textbox “A query with name 'Happy Tweets' already exists. This will overwrite the existing query. Continue?” </li>
 
@@ -540,23 +537,19 @@ The Tile Map presents an overview of selected data in tile format.</p>
 </table>
 </html>
 
-
 ## Manage Saved Queries
-
-<p>All previously saved queries are accessible from the Saved Queries
-option on the main navigation menu. When this option is selected, a list
-of the user’s Saved Queries is displayed where user can delete or rename
+<p>All previously saved queries are accessible from the Manage Queries Panel. When this option is selected, a list of the user’s Saved Queries are displayed where user can delete or rename
 the query. The name of the query is an active link that will perform the
 search when clicked.</p>
 
 <p>Opening a saved query will invoke the query and used the user options
 saved along with the search criteria.</p>
 
-<p>Recently saved queries can also be opened from the Build query tab.
+<p>Recently saved queries can also be opened from the Manage Queries Panel.
 Selecting a specific query from the Load Saved Query dropdown will load
 the saved query. At this point the user can choose to submit the query
 as-is or update the query definition to add more datasets or change the
-query filter and save it as a query under a different name.</p>
+query filter and/or save it as a query under a different name.</p>
 
 <font color="red"><b>Precondition:</font> Valid login to OpenGrid.</b>
 
@@ -572,7 +565,7 @@ query filter and save it as a query under a different name.</p>
 <tr> 
 <td>
 <ol type="#"><li>Click the icon on the right; Then click on Advanced Search.</li>
-<li> Create a query,name and save it.</li></ol>
+<li> Create a query,name and save it.<br><i><small> (Note: Please create a query name of reasonable length to maintain the appearance of the editing functions in the manage queries panel.)</br></i></small></li></ol>
 
 <ul>
 <li>Go to Datasets and Standard Filters</li>
@@ -673,6 +666,7 @@ Select “Manage”
 <td>
 <p>Add a group/s to a User</p>
 <ol type="a"><li>Select from dropdown list. Select each separately and all of them on different user ids and test functionality by logging on as each user.</li></ol></td>
+
 <td><ol type="a"> <li>Each user id should only have the access granted. Each group can have different dataset access. If a user does not have access to a particular dataset, a message will be returned stating that they do not have access to xx dataset. This occurs for both quick search of data as well as advance search of the data. The dataset will be on the list of available datasets but will return no values and a message.</li></ol></td> <td></td> <td></td>
  </tr>
 
@@ -762,7 +756,11 @@ New Group text box consist of:<br>
 To add a New Group:
 
 <ol type="a"><li>Select the green new group button.
-<ul><li>Create a GroupID, Enter Name, Description of new group and check preference of AdminGroup and/or Enabled.</li></ul>
+<p>Create a GroupID</p>
+<ul><li>Enter Name</li> 
+<li>Description of new group</li> 
+<li>AdminGroup</li> 
+<li>Enabled</li></ul>
 <li>Click the Submit button.</li></ol></td>
 
 <td><ol type="a"> <li> New Group textbox appears.</li><br>
@@ -777,9 +775,9 @@ To add a New Group:
 
 <p>Functions and Data Types columns are both drop down boxes.</p>
  
-<p>Functions column consist of app functionality (i.e. Quick Search, Advanced Search).</p>
+<p>Functions column consist of the application functionality (i.e. Quick Search, Advanced Search).</p>
 
-<p>Data Types column consist of datasets within the app (i.e. Twitter, weather).</p>
+<p>Data Types column consist of datasets within the application (i.e. Twitter, weather).</p>
 
 <p>To add function/s and/or data types you will need to know the group you want to add a function and/or datatypes towards.</p>
 
