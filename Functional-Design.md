@@ -388,9 +388,8 @@ photos of a location.
 ### Advanced Search
 
 ##### Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
-<p>The user should have the ability to enter a combination of search criteria such as selecting and or creating one or more datasets, adding rule/s or group/s to a dataset.</p>
+<p>The user should have the ability to enter a combination of search criteria such as selecting and/or creating one or more datasets, adding rule/s or group/s to a dataset.</p>
 <p>The user must be able to customize the color, size and opacity of the resulting points.</p>
-
 
 <p>To further filter the search results, a geo-spatial filter can be specified by drawing a polygon or selecting one of the pre-defined boundaries by utilizing the “Additional/Geo-spatial Filters feature (see figure below). </p>
 
@@ -399,10 +398,9 @@ photos of a location.
 <p align="center"><b>Datasets and Geo Spatial Features in Advanced Search Screen</b></p>
 
 <p>On the advanced search screen, the user must be able to specify if the query will be auto-refreshed and by what interval in seconds (minimum of 20 seconds, maximum of 600 seconds or 10 minutes.).</p>
-<p>When a query is submitted, the application will display a message when
-the query execution times out. It will also display a message when the search service returns no data.</p>
+<p>When a query is submitted, the application will display a message when the query execution times out. It will also display a message when the search service returns no data.</p>
 
-<p>Finally, a query can be saved along with the selected options on how the points are displayed and any customizations performed by the user to the tabular view e.g. column sizes, column arrangement, etc.</p>
+<p>Finally, a query can be saved along with the selected options on how the points are displayed and any customizations performed by the user to the tabular view (e.g. column sizes, column arrangement, etc.).</p>
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine4.png) </center>
 
@@ -433,11 +431,11 @@ delete the query. The name of the query is an active link that will open
 on the “Build Query” tab when clicked. Queries shared with the user (or
 groups that the user belongs to) are indicated by the Group icon and
 cannot be edited, re-shared or deleted.
-
+<br>
 Running a saved query will invoke the query and used the user options
 saved along with the search criteria. See also Section 4.3.2 on what
 user options are saved.
-
+<br>
 Recently saved queries can also be opened from the Build query tab.
 Selecting a specific query from the Load Saved Query dropdown will load
 the saved query. At this point the user can choose to submit the query
@@ -465,7 +463,6 @@ currently selected layers and dynamic legend) as a PDF file by clicking
 on Export button on the table view panel, and selecting PDF format
 (Figure 11).
 
-
 ###### Tabular/Grid View
 
 A tabular view will be displayed for each result set. The columns
@@ -473,7 +470,7 @@ displayed will vary by the type of dataset selected. The table columns
 will be resizable, sortable and can be re-arranged to user’s liking. If
 there are multiple datasets selected, the tab corresponding to the
 selected dataset will use the same color as the data point color as
-selected by the user. (This will help distinguish one dataset of from
+selected by the user. (This will help distinguish one dataset from
 another of the same type, in cases where more than 1 dataset of the same
 type is included in the query.)
 
@@ -492,7 +489,6 @@ A heat map can be generated on-the-fly based on the data points
 currently displayed on the map by clicking on the View Heat Map button.
 The heat map will be based on the density of the data points.
 
-
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image64.png)</center>
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image65.png)</center>
@@ -503,9 +499,7 @@ The heat map will be based on the density of the data points.
 
 ###### Graph/Chart View
 
-A user must be able to generate a pie, line or bar graph showing the
-data grouped using a column that the user has selected. The graph can be
-exported as a PDF file.
+A user must be able to generate a graph showing the data grouped using a column that the user has selected. The graph can be exported.
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image67.png)</center>
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image68.png)</center>
@@ -514,17 +508,17 @@ exported as a PDF file.
 
 ###### Tile Map View
 
-A choropleth map can be generated on-the-fly based on the data currently
-displayed on the table by clicking on the View Tile Map button. The data
-will be grouped by the selected predefined boundary from dropdown (as
+A Tile Map can be generated on-the-fly based on the data currently
+displayed in the table by clicking on the Tile Map button. The data
+will be grouped by the selected predefined boundary from the dropdown (as
 listed on Section 3.3.2) and will be based on the density of the data
 points. See Figure 11 above.
 
 ###### Clearing Advanced Search Results
 
 Advanced Search results can be cleared/reset by clicking on the Clear
-Data button from the command bar. This action will also stop all data
-auto-refresh activities, if any, happening in the background.
+Data tab from the command bar. This action will also stop all data
+auto-refresh activities happening in the background.
 
 ## Administration
 
@@ -561,8 +555,7 @@ A Group Owner will be able to perform the following tasks:
 
 ##### Functional Requirements Ref: 2.18-2.19
 
-The administrator must be able to create a OpenGrid group and manage a
-group’s membership.
+The administrator must be able to create a OpenGrid group and manage a group’s membership.
 
 On the group administration screen, the administrator should also be
 able to:
