@@ -263,14 +263,14 @@ login page with a message indicating that the session has expired.</p>
 
 <td>
 <ol type="a"><li><p>Should be able to type in quick search box.</p></li>
-<li><p>Clicking on hint icon should bring up the “cheat sheet” with available commands. This box should not block the quick search and should remain visible until closed.</p></li></ol></td> 
+<li><p>Clicking on the hint icon should bring up the “cheat sheet” with available commands. This box should not block the quick search and should remain visible until closed.</p></li></ol></td> 
 <td></td> <td></td>
 </tr>
 
 <tr>
 <td> 2. Command bar</li><br> 
 <ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/manage.png"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
-<li>Click the icon to the far right if the command bar. Click on “Clear Data” this will clear the map and table view.</li>
+<li>Click the icon to the far right of the command bar. Click on “Clear Data” this will clear the map and table view.</li>
 <li>Userid with admin rights. Click the dropdown icon to the right, Click on “Manage” to bring up the administration screens.</li>
 <li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
 
@@ -299,14 +299,14 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 </tr>
 
 <tr>
-<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> this will allow the user to switch between:
-<ol type="a"><li>Street View.</li> 
-<li>Aerial View.</li> 
-<li> Display list of available layers.</li></ol></td>
+<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> will allow the user to switch between:
+<ol type="a"><li>Street View</li> 
+<li>Aerial View</li> 
+<li> Display list of available layers</li></ol></td>
 
-<td><ol type="a"><li>Street View.</li> 
-<li> Aerial View.</li> 
-<li>Display list of available layers.</li></ol></td> 
+<td><ol type="a"><li>Street View</li> 
+<li> Aerial View</li> 
+<li>Display list of available layers</li></ol></td> 
 <td></td><td></td>
 </tr>
 
@@ -315,7 +315,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 </tr>
 
 <tr>
-<td><p>9. Expandable table view panel.</p> <p>Perform any quick search or Chicago Find.</p></td>
+<td><p>9. Expandable table view panel.</p> <p>Perform any quick search</p></td>
 <td><p>Bottom panel shows.</p>
 <p>Results of data search with displayable fields for each data point.</p></td> 
 <td></td> <td></td>
@@ -342,7 +342,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
   <th>Expected Result</th>
   <th>Actual Result</th>
  <th>Comments</th>
- </tr>
+</tr>
 <tr> 
 <td>
 <p>Address</P>
@@ -363,7 +363,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 <li>Type in 418270, - 87.6423</li></ol></td>
 
 <td><ol type="a"><li>Displays a marker to show location of latitude and longitude entered. Nothing in grid.</li>
-<li> No marker on map and in grid.</li></ol></td> 
+<li> No marker on map or in grid.</li></ol></td> 
 <td></td> <td></td>
 </tr>
 
@@ -373,7 +373,7 @@ Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/do
 <ol type="a"><li>Type “Daley Center” </li>
 <li>Type “Eiffel Tower”</li></ol></td>
 <td><ol type="a"><li>Shows location of Daley Center, 50 W. Washington. Nothing in grid.</li>
-<li> Finds all data points for Eiffel Tower and centers the map. Data in grid.</li></ol></td>
+<li> Finds all data points for Eiffel Tower and centers on the map. Data in grid.</li></ol></td>
 <td></td> <td></td>
 </tr>
 
@@ -456,7 +456,7 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 <li type="a"> Clear Data - On the command bar to the right select the icon and click on the Clear Data button.</li>
 <li type="a">Reset on advance search</li>
 <li type="a">Modify the color, size and opacity of the points using icons in advanced search.</li>
-<li type="a">Select Near, there are options to have “Me” or Near Marker.  Select Near me, select “Me”, and then submit.</li>
+<li type="a">Select Near, there are options to have “Me” or "Near Marker".  Select Near me, select “Me”, and then submit.</li>
 <li type="a">Select Marker, place markers on the map to specify points, click submit.</li>
 </ol></td>
 
@@ -494,18 +494,11 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 <p>Complete an Advanced Search with results. At the bottom of the screen,
 pull up the table grid. The table consists of standard columns: Date,
 Screen Name, Text, City, Latitude and Longitude. When the phone is held
-vertically, to the right under the menu bar there is a search text box.
-If the phone is held horizontally,to the left next to the menu bar the
-search textbox is displayed.</p>
+vertically - to the right under the menu bar there is a search text box.
+If the phone is held horizontally - to the left next to the menu bar the
+search textbox will display.</p>
 
-<p>The menu bar holds functions for Columns, Exportation, Graph, Heat Map,
-Tile Map and Refreshing. The columns in the table grid are interchangeable; allows the user to add or remove columns suitable to the end user preference. The export function is a
-dropdown format that gives you the option to export the data from the
-table into csv, pdf or excel format. The graph icon allows the user to place the data into a graph based off the query data-set results.
-The Heat Map gives you a graphical representation of data where the
-values contained in a matrix are represented as colors. The refresh
-function allows you to pause, resume or refresh data within the grid.
-The Tile Map presents an overview of selected data in tile format.</p>
+<p>The menu bar holds functions for Columns, Exportation, Graph, Heat Map, Tile Map and Refreshing. The columns in the table grid are interchangeable; allows the user to add or remove columns suitable to the end user preference. <br> The export function is a dropdown format that gives you the option to export the data from the table into csv, pdf or excel format. <br> The graph icon allows the user to place the data into a graph based off the query data-set results. <br>The Heat Map gives you a graphical representation of data where the values contained in a matrix are represented as colors. The refresh function allows you to pause, resume or refresh data within the grid. The Tile Map presents an overview of selected data in tile format.</p>
 
 <html>
 <table>
@@ -518,13 +511,13 @@ The Tile Map presents an overview of selected data in tile format.</p>
 
 <tr> 
 <td>
-<ol type="a"><li>Click on one of the Rows. Click on another Row</li>
-<li>Save query with special characters. Maximize the number of characters.   </li>
+<ol type="a"><li>Click on one of the Rows. Click on another Row.</li>
+<li>Save query with special characters. Maximize the number of characters.</li>
 <li>Save the query with a new name but have the new query name the same as the original query name.</li>
 <li>Set multiple color attributes and save query, Clear Data and rerun the save query.</li>
 
 <td>
-<ol type="a"> <li> Selected column from the table should highlight on the map. Data bubble should open. On second click, first data bubble should close and new one will open.</li>
+<ol type="a"> <li> Selected column from the table should highlight on the map. Data bubble should open. On the second click, the first data bubble should close and new one will open.</li>
 
 <li>Saved queries have a maximum character length of over 230 characters. Please be advised when saving a query to create a query name of reasonable length to maintain the appearance of the editing functions in the manage queries panel.</li>
 
@@ -565,7 +558,7 @@ query filter and/or save it as a query under a different name.</p>
 <tr> 
 <td>
 <ol type="#"><li>Click the icon on the right; Then click on Advanced Search.</li>
-<li> Create a query,name and save it.<br><i><small> (Note: Please create a query name of reasonable length to maintain the appearance of the editing functions in the manage queries panel.)</br></i></small></li></ol>
+<li>Create a query,name and save it.<br><i><small> (Note: Please create a query name of reasonable length to maintain the appearance of the editing functions in the manage queries panel.)</br></i></small></li></ol>
 
 <ul>
 <li>Go to Datasets and Standard Filters</li>
@@ -590,7 +583,7 @@ query filter and/or save it as a query under a different name.</p>
 <li>Saved query should be clickable.  </li>
 <li>Query should load; query should display in the "Load Save Query" section.</li>
 <li>New color should be displayed on the map. </li>
-<li>New color should be saved and results of saved query (new color) should display on map.</li>
+<li>New color should be saved and results of saved query (new color) should display on the map.</li>
 </ol></td>
 <td></td> <td></td>
 </tr>
@@ -667,7 +660,7 @@ Select “Manage”
 <p>Add a group/s to a User</p>
 <ol type="a"><li>Select from dropdown list. Select each separately and all of them on different user ids and test functionality by logging on as each user.</li></ol></td>
 
-<td><ol type="a"> <li>Each user id should only have the access granted. Each group can have different dataset access. If a user does not have access to a particular dataset, a message will be returned stating that they do not have access to xx dataset. This occurs for both quick search of data as well as advance search of the data. The dataset will be on the list of available datasets but will return no values and a message.</li></ol></td> <td></td> <td></td>
+<td><ol type="a"> <li>Each user id should only have the access granted. Each group can have different dataset access. If a user does not have access to a particular dataset, a message will be returned stating that they do not have access to xxx dataset. This occurs for both quick search and advance search data. The dataset will be on the list of available datasets but will return no values and a message.</li></ol></td> <td></td> <td></td>
  </tr>
 
 <tr> 
@@ -753,6 +746,7 @@ New Group text box consist of:<br>
 <li>Description (Type of Group)</li>
 <li>AdminGroup checkbox</li>
 <li>Enabled checkbox</li></ul> 
+
 To add a New Group:
 
 <ol type="a"><li>Select the green new group button.
@@ -777,7 +771,7 @@ To add a New Group:
  
 <p>Functions column consist of the application functionality (i.e. Quick Search, Advanced Search).</p>
 
-<p>Data Types column consist of datasets within the application (i.e. Twitter, weather).</p>
+<p>Data Types column consist of datasets within the application (i.e. Twitter, Weather).</p>
 
 <p>To add function/s and/or data types you will need to know the group you want to add a function and/or datatypes towards.</p>
 
@@ -829,7 +823,7 @@ To add a New Group:
 <li>Click OK</li></ul></td>
 
 <td><ol type="a"> <li>The Manage Groups textbox will appear with a question “ Are you sure you want to delete this group?" </li></ol>
-<ul type="none"><li><p>If click cancel the Group will remain within the list.</li><li>Click OK the Group will be removed from the list.</li></ul></p></td>
+<ul type="none"><li><p>If click cancel, the Group will remain within the list.</li><li>Click OK, the Group will be removed from the list.</li></ul></p></td>
 <td></td> <td></td>
 </tr>
 </table>
