@@ -211,7 +211,7 @@ Zoom specification Control <img src="https://github.com/Chicago/opengrid/blob/ma
 <li> 
 </td>	
 <td>
-Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png">; this will allow users to switch between Street View, Aerial View and display list of available layers.
+Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> will allow users to switch between:<br> Street View <br> Aerial View <br>And display list of available layers.
 </td>
 </tr>
 
