@@ -441,25 +441,25 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 <ol type="a"> <li>In the commonly used query drop down select the commonly used query, then click submit.</li>
 <li> Load saved query drop down select the saved query, click submit.</li>
 
-<p>Adding data sets and Standard filters</p>
+<p>Adding Datasets and Standard filters</p>
 
 <li>Click on add datasets, select the saved dataset from the list (for ex: twitter). Click submit.</li>
 <p>Add a rule or group to your dataset 
 <br>Adding a rule gives you the option to query by date, city, screen name or text.</p>
 
-<p>Additional/Geo-spatial filters<br>There are two filters to search by “Within” and “Near”</p>
+<p>Additional/Geo-spatial filters<br>There are two filters to search by <b>“Within”</b> and <b>“Near”</b></p>
 
-<li>Select within, the dropdown menu consist of Map Extent, Drawn Extent, Citywide, Zipcode and Ward. Click on Drawn Extent and submit.</li>
-<li> Clear Data - select Clear Data button.</li>
+<li>Select <b>"Within"</b>, the dropdown menu consist of Map Extent, Drawn Extent, Citywide, Zipcode and Ward. Click on Drawn Extent and submit.</li>
+<li> Clear Data - Select the Clear Data button.</li>
 <li>Reset on advance search</li>
-<li>Modify the color, size and opacity of the points using icons in advanced search.</li></ol></td> 
+<li>Modify the Color, Size and Opacity of the points using icons in advanced search.</li></ol></td> 
 
 <td> 
 <ol type="a"> <li>The results from the commonly used query should appear.</li>
 <li>The results from the saved query should appear.</li>
 <li>The results from the dataset should appear on the map.</li>
-<li>Map, table and advance search are all reset as if initially logging on.</li>
-<li>Map and table do not change. Criteria on advance search panel are removed (as if initial time to Advanced Search).</li>
+<li>Map, table and Advance Search are all reset as if initially logging on.</li>
+<li>Map and table do not change. Criteria on Advance Search panel are removed (as if initial time to Advanced Search).</li>
 <li>Attributes should change as specified.</li></ol></td>
 <td></td> <td></td>
  </tr>
