@@ -237,7 +237,7 @@ login page with a message indicating that the session has expired.</p>
 ***Functional Requirements Ref: 2.3.1-2.3.2*** <br>
 ***Page should match Functional Design section 3.1***
 <br>
-![](https://github.com/Chicago/opengrid/blob/master/docs/media/2015-12-01_1211.png)
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/2015-12-01_1211.png"></div>
 <div align="center"><b>User with Administrative Rights</b></div>
 <div align="center"><b>Android and Iphone</b></div>
 ![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine10.jpg)
