@@ -32,7 +32,8 @@ No new issues were opened.
 **The next version of OpenGrid in the OpenGrid repo is v1.0.1, expected delivery during the week of February 1, 2016**
 Currently, the next stable release will include:
 
-* Improvements to the Quick Search function to 
+* Improvements to the Quick Search function that addresses the searching outside of the Chicago-area. For other deployments, it will be easier to configure the bounding box around a specific area. [#135](https://github.com/Chicago/opengrid/issues/135)
+  * When ESRI geocoder detects and address, it will only display the top result. Points-of-interest will display the top 20 results.
 * Several minor documentation and Git-related fixes:
   * Adding dist and node_modules folders to a root .gitignore file [#132](https://github.com/Chicago/opengrid/pull/132)
   * Clarifying contribution instructions. See [#136](https://github.com/Chicago/opengrid/pull/136) and [#130](https://github.com/Chicago/opengrid/issues/130)
