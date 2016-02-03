@@ -14,4 +14,5 @@
 * [Mobile device UAT script](https://github.com/Chicago/opengrid/wiki/OG-Mobile-Test-Case)
 * [Open source libraries & licenses](https://github.com/Chicago/opengrid/wiki/Dependency-Licenses)
 * [Planned TOC for documentation](https://github.com/Chicago/opengrid/wiki/Documentation-Table-of-Contents)
+* [Documentation outline](https://github.com/Chicago/opengrid/wiki/Documentation-Planning)
 
