@@ -1,14 +1,14 @@
-## Weekly meeting notes:
+### Weekly meeting notes:
 * [2016-01-28](https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes---2016-01-28)
 * [2016-02-05](https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes-2016-02-03)
 
-## Roadmap proposals
+### Roadmap proposals
 
 * [Interactive Buildings & Street Objects](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Interactive-Buildings-&-Street-Objects)
 * [Pull data from Census Reporter](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Pull-data-from-Census-Reporter)
 * [Use results to "search around" and measurement](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Use-results-to-%22search-around%22-and-measurement)
 
-## Scope and Planning
+### Scope and Planning
 
 * [OpenGrid Functional Design](https://github.com/Chicago/opengrid/wiki/Functional-Design)
 * [Mobile device UAT script](https://github.com/Chicago/opengrid/wiki/OG-Mobile-Test-Case)
