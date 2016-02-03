@@ -1,11 +1,13 @@
 ## Agenda
 1. Weekly review of work
-  * Review existing pull requests
-  * Review progress on existing issues
+  * Review existing pull requests [OpenGrid]
+  * Review progress on existing issues [OpenGrid]
+  * Review of recent work [Plenar.io] 
 2. New work
-  * New pull requests
-  * New issues
-3. Discussion on next stable release (v1.0.1)
+  * New pull requests [OpenGrid]
+  * New issues [OpenGrid]
+  * Review upcoming work [Plenar.io]
+3. Discussion on next OpenGrid stable release (v1.0.1)
   * Review notes for upcoming release
   * Discuss subsequent deployment schedules
 4. Identify upcoming work
