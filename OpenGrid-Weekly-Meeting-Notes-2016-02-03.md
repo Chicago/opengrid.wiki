@@ -53,3 +53,8 @@ Bug fixes:
   * Corrections and formatting changes to the user documentation
   * Fixed issue where "busy" message is not being displayed when performing address/POI quick search
   * Corrected quick search help html from "Tweet Ballet" to "tweet Ballet", and from "Weather 60602" to "weather 60602" (i.e. lowercase trigger words)
+
+### Identify next steps:
+
+  * 
+  * 
