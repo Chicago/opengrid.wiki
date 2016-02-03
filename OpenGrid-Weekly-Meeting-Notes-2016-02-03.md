@@ -7,7 +7,7 @@
   * New issues
 3. Discussion on next stable release (v1.0.1)
   * Review notes for upcoming release
-  * Discuss deployment schedule to opengrid.io
+  * Discuss subsequent deployment schedules
 4. Identify upcoming work
 
 ## Materials
@@ -51,5 +51,3 @@ Bug fixes:
   * Corrections and formatting changes to the user documentation
   * Fixed issue where "busy" message is not being displayed when performing address/POI quick search
   * Corrected quick search help html from "Tweet Ballet" to "tweet Ballet", and from "Weather 60602" to "weather 60602" (i.e. lowercase trigger words)
-
-#### Deployment schedule to opengrid.io
