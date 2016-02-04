@@ -15,7 +15,8 @@ After an issue is classified into a type, these labels inform everyone on the st
 ##### Accepted issues
  * [ready] - issue ready to be worked on and can be worked on by the project team or other contributors
 requested will not be prioritized by the team--likely because it doesn't fit within the vision of the OpenGrid project.
- * [in_progress] - item is currently being worked on by the project team or partner
+ * [in progress] - item is currently being worked on by the project team or partner
+ * [on dev] - issue has been deployed to the `dev` branch for final testing before released on the `master` branch.
  * **Closed** - Unless labelled [wontfix], the bug has been resolved or the enhancement incorporated
 
 ##### Rejected issues (sorry, not sorry)
@@ -73,7 +74,7 @@ If the pull requests satisfies these requirements, it may be accepted and integr
 In addition to automated testing, another party should conduct smoke tests and UAT tests. Below are the testing protocol that should be followed:
 
   * Desktop device testing protocol
-  * Mobile device testing protocol
+  * [Mobile device testing protocol](https://github.com/Chicago/opengrid/wiki/OG-Mobile-Test-Case)
   
 ## Releases
 The conclusion of each milestone/sprint, should result in a new, stable version of the code. Once it passes all smoke tests, UAT, and unit tests, a new "release" should be announced.
