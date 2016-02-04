@@ -45,7 +45,7 @@ Bug fixes:
   * Fixed issue when using Quick Search [#135](https://github.com/Chicago/opengrid/issues/135)​
     * Determines if the query is a Point-of-Interest (POI) or Address
       * POI will return 20 results while a query detected as an address will return the best match
-  * Adding help link location [#150](https://github.com/Chicago/opengrid/issues/150)
+  * Adding help link location [#60](https://github.com/Chicago/opengrid/issues/60)
   * Fixed issue where OpenGrid only exported the first tab from the Grid, regardless of user choice
   * Added additional documentation to describe how to configure OpenGrid for another installation, such as `bbox` parameters for other locations
   * Rearrangement of `.gitignore` files for easier housekeeping and file tracking in git [#132](https://github.com/Chicago/opengrid/pull/132)
