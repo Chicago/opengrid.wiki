@@ -13,8 +13,9 @@
 4. Identify upcoming work
 
 ## Materials
-  * OpenGrid: www.github.com/Chicago/opengrid
-  * OpenGrid Service Layer: www.github.com/Chicago/opengrid-svc-template
+  * OpenGrid Kanban Board: https://waffle.io/Chicago/opengrid
+  * OpenGrid repo: www.github.com/Chicago/opengrid
+  * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template
   * Previous meeting notes: https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes---2016-01-28
 
 ## Discussion items
