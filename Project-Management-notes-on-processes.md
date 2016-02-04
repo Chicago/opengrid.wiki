@@ -1,4 +1,4 @@
-## Labeling issues
+## Labels
 
 Issues will be categorized into "types" on a regular basis with input from the project team. During weekly meetings, the status of the issues will be updated and will also be prioritized. Subsequently, issues will be assigned to milestones to organize the deliverable. Below is a description of the labels to help clarify the organization of each issue.
 
