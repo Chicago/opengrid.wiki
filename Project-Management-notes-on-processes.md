@@ -68,6 +68,13 @@ Most pull requests will be classified as "major".
 
 If the pull requests satisfies these requirements, it may be accepted and integrated into the `dev` branch.
 
+### Testing changes
+
+In addition to automated testing, another party should conduct smoke tests and UAT tests. Below are the testing protocol that should be followed:
+
+  * Desktop device testing protocol
+  * Mobile device testing protocol
+  
 ## Releases
 The conclusion of each milestone/sprint, should result in a new, stable version of the code. Once it passes all smoke tests, UAT, and unit tests, a new "release" should be announced.
 
