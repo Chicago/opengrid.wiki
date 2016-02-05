@@ -17,6 +17,7 @@
   * OpenGrid repo: www.github.com/Chicago/opengrid
   * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template
   * Previous meeting notes: https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes---2016-01-28
+  * Plenar.io Q1 Roadmap: https://github.com/UrbanCCD-UChicago/plenario/wiki/Roadmap-February-through-April-2016
 
 ## Discussion items
 
@@ -30,13 +31,18 @@
 
   * See [issues](../issues)
 
+#### Plenar.io existing issues/work
+
 ### New Work
 
   * 
   * 
 
-### Next stable release: v1.0.1
+#### New Plenar.io work
 
+  * Plenar.io team has provided a rough roadmap of upcoming work in Q1 2016 at: https://github.com/UrbanCCD-UChicago/plenario/wiki/Roadmap-February-through-April-2016
+
+### Next stable release: v1.0.1
 
 #### Draft release notes
 :calendar: Expected :shipit: date: 2016-02-05 (today)
