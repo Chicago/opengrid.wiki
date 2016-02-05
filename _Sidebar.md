@@ -7,6 +7,7 @@
 * [Interactive Buildings & Street Objects](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Interactive-Buildings-&-Street-Objects)
 * [Pull data from Census Reporter](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Pull-data-from-Census-Reporter)
 * [Use results to "search around" and measurement](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Use-results-to-%22search-around%22-and-measurement)
+* [Natural language quick searches](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Natural-Language-Processing)
 
 ### Scope and Planning
 
