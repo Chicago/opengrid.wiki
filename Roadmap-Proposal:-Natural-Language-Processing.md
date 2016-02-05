@@ -2,7 +2,7 @@
 
 The current version of OpenGrid uses a combination of quick queries (e.g., tweets Chicago Bulls) based on a very basic syntax and advanced queries that require users to complete a form of various parameters. Ideally, the advanced search becomes less important in the user interface by relying on more robust natural language processing in the quick search bar.
 
-Almost all users have become accustomed to interacting the internet with a single search box. Whether it's the homepage of Google or a single bar in the browser: web users understand how to type what they're looking for into a bar and search. Meanwhile, "advanced search" capability (although once part of Google) has been deprecated. Likewise, we should strive to 
+Almost all users have become accustomed to interacting the internet with a single search box. Whether it's the homepage of Google or a single bar in the browser: web users understand how to type what they're looking for into a bar and search. Meanwhile, "advanced search" capability (although once part of Google) has been deprecated. Likewise, we should strive to make queries easier based on human language rather than filling out forms to build a query.
 
 The advanced query consists of some basic parameters:
 * Range of dates
@@ -24,6 +24,10 @@ Though similar to previous example, this can be more complex. Burglaries could c
 In the absence of specific dates, the application could rely upon our current protocol to displaying a fixed number (e.g., 6,000) of the most recent data points.
 
 Resulting query: `Dataset == Crimes AND Dataset == 911p WHERE Primary Description == Burglaries AND Community Area == Rogers Park`
+
+* Tweets around me
+
+Resulting query: `Dataset == Twitter AND geoWithin: {center, ([current location])}`
 
 * Tweets about Chicago Bulls on May 20, 2015
 
