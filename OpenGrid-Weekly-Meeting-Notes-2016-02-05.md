@@ -30,20 +30,12 @@
 #### Progress on existing issues
 
   * See [issues](../issues)
-
-#### Plenar.io existing issues/work
-
-### New Work
-
-  * 
-  * 
-
-#### New Plenar.io work
-
-  * Plenar.io team has provided a rough roadmap of upcoming work in Q1 2016 at: https://github.com/UrbanCCD-UChicago/plenario/wiki/Roadmap-February-through-April-2016
+  * Issues closed:
+    * #133 - incorrect restaurant query on chicago.opengrid.io
+    * #129 - Filters with a space in the filter value produce an error
+    * Issues mentioned in v1.0.1 draft release notes (below)    
 
 ### Next stable release: v1.0.1
-
 #### Draft release notes
 :calendar: Expected :shipit: date: 2016-02-05 (today)
 
@@ -61,7 +53,16 @@ Bug fixes:
   * Fixed issue where "busy" message is not being displayed when performing address/POI quick search
   * Corrected quick search help html from "Tweet Ballet" to "tweet Ballet", and from "Weather 60602" to "weather 60602" (i.e. lowercase trigger words)
 
-### Identify next steps:
+#### Plenar.io existing issues/work
 
-  * 
-  * 
+  * Plenar.io team is working on introducing Shapefile support in the platform, permitting references to polygons
+
+### New Work
+
+  * Determined that v1.0.1 is ready and a pull request would be prepared to put it into master. Once accepted (assuming all tests pass), that will become v1.0.1.
+  * Work will continue on [opengrid-svc-template#3](https://github.com/Chicago/opengrid-svc-template/issues/3). Expected delivery time in the next couple of weeks. This will be a backward compatible change, so the application *may* be able to use the new functionality, but is not required.
+
+#### New Plenar.io work
+
+  * Plenar.io team has provided a rough roadmap of upcoming work in Q1 2016 at: https://github.com/UrbanCCD-UChicago/plenario/wiki/Roadmap-February-through-April-2016
+  * Continuing to work on adding Shapefile support. Plenar.io team will visit City of Chicago to look at how WindyGrid interacts with ArcGIS server so similar functionality can be provided.
