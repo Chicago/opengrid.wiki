@@ -8,6 +8,7 @@ Each issue should be labeled as one of the following types:
  * [bug] - OpenGrid is not behaving in a manner that you expected
  * [enhancement] - a request for a new feature or capabilities of the platform. See below for guidelines on how to best request an enhancement.
  * [question] - issue is predominately a question with no specific issue or feature being requested
+ * [documentation] - pertaining to the documentation in the repo, such as `README.md`, `CONTRIBUTING.md`, `docs/`, or inline comments in the code.
 
 #### Issue Status
 After an issue is classified into a type, these labels inform everyone on the status of an issue:
@@ -83,7 +84,7 @@ The conclusion of each milestone/sprint, should result in a new, stable version 
 Each release should be accompanied by informative release notes. At the minimum, the release notes should outline the features introduced or bugs that were fixed since the last stable release. Preferably, the release notes should link back to the issues and pull requests that were specifically addressed in the release.
 
 ### Version number
-The version number should be determined at the conclusion of each milestone. 
+The version number should be determined at the conclusion of each milestone following [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html).
 
 ### Communication platforms
 The new releases can be announced in a number of ways. Where as bug fixes should only have limited communication, minor and major releases should be communicated in a number of ways, including, but not limited to:
