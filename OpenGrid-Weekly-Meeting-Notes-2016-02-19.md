@@ -55,6 +55,7 @@
     * Roadmap discussion
     * Merging codebase between 
     * Nominate "top" issues
+    * Review (or create) Roadmap proposals
 
 #### New Plenar.io work
 
