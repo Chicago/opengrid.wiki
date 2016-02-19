@@ -28,7 +28,7 @@
 #### Recent releases
 
   * Version 1.0.1 of OpenGrid was released. Specifics are at https://github.com/Chicago/opengrid/releases/tag/v1.0.1
-  * Status on merging changes into [opengrid.chicago.io](http://opengrid.chicago.io
+  * Status on merging changes into [opengrid.chicago.io](http://opengrid.chicago.io)
 
 #### Existing pull requests
 
