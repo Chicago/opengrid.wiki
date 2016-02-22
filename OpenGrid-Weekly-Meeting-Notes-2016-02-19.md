@@ -29,6 +29,7 @@
 
   * Version 1.0.1 of OpenGrid was released. Specifics are at https://github.com/Chicago/opengrid/releases/tag/v1.0.1
   * Status on merging changes into [opengrid.chicago.io](http://opengrid.chicago.io)
+    * Aiming to release new version of chicago.opengrid.io (based on v1.0.1) by next week.
 
 #### Existing pull requests
 
@@ -42,11 +43,18 @@
   * Discussion on [opengrid-svc-template#3](https://github.com/Chicago/opengrid-svc-template/issues/3)
     * Update on progress since call:
     * **Reminder: Please use GitHub issues to help document meetings in the open to garner potential outside contributors**
+    * @willengler will post work estimates on modifications needed on Plenario 
+      * If the estimated work is too long, will forgo the modifications.
+    * Next week, the new geographic filtering API will be deployed to `opengrid-svc-template`
 
 #### Plenar.io existing issues/work
 
   * Update on supporting Shapefiles in Plenar.io
+     * Examples of the API are available
+       * https://gist.github.com/WillEngler/c10ccc0c9d16f05a269b
+       * https://gist.github.com/WillEngler/45105a10803f0a34b5b3
   * Other upcoming work
+       * No other work
 
 ### New Work
 
@@ -59,4 +67,4 @@
 
 #### New Plenar.io work
 
-  * Discussion.
+  * No new work.
