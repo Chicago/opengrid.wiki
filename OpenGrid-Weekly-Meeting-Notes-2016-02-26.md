@@ -7,10 +7,8 @@
   * New OpenGrid pull requests
   * New OpenGrid issues
   * Review upcoming Plenario work
-3. Discussion on next OpenGrid stable release (v1.0.1)
-  * Review notes for upcoming release
-  * Discuss subsequent deployment schedules
-4. Identify upcoming work
+3. CUT Group
+  * Review upcoming [CUT Group](cutgroup.org) work
 
 ## Materials
   * OpenGrid Kanban Board: https://waffle.io/Chicago/opengrid
@@ -33,9 +31,9 @@
   * Issues closed:
     * None.
   * Discussion on [opengrid-svc-template#3](https://github.com/Chicago/opengrid-svc-template/issues/3)
-    * Progress on new API additions (slated for opengrid-svc-template v1.1.0 & opengrid v1.1.0)
-    * @willengler - supporting multiple polygon searches now deployed to Plenario
-  * [Improve JSON Formatting in API Documentation](https://github.com/Chicago/opengrid/issues/160)
+    * Competing priorities this past week, so no progress on the API (slated for opengrid-svc-template v1.1.0 & opengrid v1.1.0)
+    * @willengler - supporting multiple polygon searches now deployed to Plenario, which is compatible with the upcoming API change.
+  * [Improve JSON Formatting in API Documentation](https://github.com/Chicago/opengrid/issues/160) -- @reve0716 is checking with @rladines to double-check on the new formatting.
 
 #### Plenar.io existing issues/work
 
@@ -49,4 +47,10 @@
 
 #### New Plenar.io work
 
-  * Discuss upcoming work items
+  * Discuss upcoming work items -- @willengler not on the phone
+
+#### CUT Group
+
+  * @smarziano is going to provide some documentation to @reve0716
+  * Target timeline for CUT Group would be sometime in April
+    * Issues, bugs, and feature requests will be documented by @smarziano and shared with everyone (including some items in GitHub issue tracker).
