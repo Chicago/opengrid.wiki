@@ -17,7 +17,7 @@
 
 #### Review existing OpenGrid pull requests
 
-  * None
+  * Pull request [#168](https://github.com/Chicago/opengrid/issues/168) fixed bug #163 (see below). Has been accepted into the `dev` branch.
 
 #### Review progress on existing OpenGrid issues
 
