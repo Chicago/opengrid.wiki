@@ -1,7 +1,7 @@
 #Weekly meeting 
 ##  Materials
 *	OpenGrid Kanban Board: https://waffle.io/Chicago/opengrid 
-*	OpenGrid repo:www.github.com/Chicago/opengrid 
+*	OpenGrid repo: www.github.com/Chicago/opengrid 
 *	OpenGrid Service Layer repo:www.github.com/Chicago/opengrid-svc-template 
 *	Previous meeting notes:https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes-2016-04-01 
 *	Plenar.io Q1 Roadmap: https://github.com/UrbanCCD-UChicago/plenario/wiki/Roadmap-February-through-April-2016 
@@ -10,6 +10,7 @@
 ###  1. Production OpenGrid issues 
 Last week, UTurn team continued to modify chicago.opengrid.io to update the cache on a weekly basis to avoid errors seen in #171. Seemed to provide a temporary fix.
 *	Update on the issue? Fix is in Dev and will be tested over the weekend. Hope to deploy in prod early next week
+
 ### 2. Weekly review of work OpenGrid v1.0.2
 OpenGrid v1.0.2 is now available at https://github.com/Chicago/opengrid/releases/tag/v1.0.2 which closed the following issues:
 *	No return result for an Address in the Quick Search Bar - #163 -- was fixed last week. 
