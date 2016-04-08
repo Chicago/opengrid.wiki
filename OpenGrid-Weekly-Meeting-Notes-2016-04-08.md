@@ -18,7 +18,7 @@ Review existing OpenGrid pull requests None. Review progress on existing OpenGri
 
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-Show default radius or where radius should be chosen #161, being completed by UTurn [Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer#3 Review of recent Plenario work
+[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer#3 Review of recent Plenario work
 
 @willengler to discuss Update on AWS AMI Deployment
 
