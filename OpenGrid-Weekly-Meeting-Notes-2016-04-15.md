@@ -9,6 +9,8 @@
 ### 1. Production OpenGrid.io issues 
 
 * Follow-up on fix to refreshing data sets
+  * Fix has not yet been deployed, still working on testing. Hard to reproduce so trying to derive a strategy to do so.
+  * The servers were rebooted to avoid the issue
 
 ### 2. Review of existing work
 
@@ -24,21 +26,35 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### Update on AWS AMI Deployment
 
 * Provisional approval of AWS AMI on marketplace - *UTurn to provide overview*
+  * Won't be able to release the AMI on the marketplace by next week. Shouldn't been a major issue.
 * High-availability added to Plenario (new issue [#181](https://github.com/Chicago/opengrid/issues/181)) has been completed - *brief update by @willengler*
+  * This was completed by @willengler and confirmation was sent to Amazon for confirmation.
+  * Amazon asked if the database is being backed-up---it is.
+  * UTurn asked Amazon if there were any other architectural issues.
 * Moving Plenario API/web tier to auto-scaling zone [#182](https://github.com/Chicago/opengrid/issues/182) - *work estimate by @willengler*
+  * The administrative panel in Plenario would need to be moved to a caching layer
+  * Would need to rework the Plenario deployment process.
+  * It would be about 3 working days (100%)
+        * This has been on Plenario team's radar, but has been a "nice to have".
 * Determining any remaining steps **required** for AWS launch - *group discussion*
 * Update on press release - *UTurn to provide update*
+    * A version of the press release has been submitted to Amazon. Expected to have an update by Tuesday.
+    * It will be a UTurn press release
  
 #### Review of recent and upcoming  Plenario work
 
 * @willengler to discuss 
+* API work from Roadmap is on schedule to be completed by end of April
+* Frontend work is also on track for completion (better response time for polygon queries)
+* ETL work has been de-prioritized, but most work has been completed.
+* Next items:
+    * UChicago is attempting to hiring a full-time systems integrator to combine Array of Things data and its integration into Plenario. @willengler will be focusing more on this job until the full-time person is hired.
 
 ### 2. CUTGroup Planning
 
 * @smarziano and @reve0716 will review CUTGroup test
-* Follow-up on test questions
-* Reminder to [review invitation](http://us5.campaign-archive1.com/?u=085247dea37361c266002462c&id=83f354f9ec&e=%5BUNIQID%5D)
-
+  * Testing will commence on April 20th
+  
 ### 3. New Work
 
 #### New OpenGrid pull requests
