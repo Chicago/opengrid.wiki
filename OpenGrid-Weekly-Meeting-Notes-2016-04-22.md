@@ -23,7 +23,16 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 *	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer#3 @willengler to discuss
-
+* Data points remain on map after clicking "Reset Search" [#180](https://github.com/Chicago/opengrid/issues/180)
+  * Determined by Tom as "as intended."  After CUTGroup Test Results, may need to revisit this issue.
+* Unable to scroll to view entire map info box popup [#179](https://github.com/Chicago/opengrid/issues/179)
+* Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
+  * @ tomschenkjr to fix
+* Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)
+* [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
+  * @ himaniravella to fix
+* No return results from Quick Search [#163](https://github.com/Chicago/opengrid/issues/163)
+  * this is still an issue.
 
 #### Update on AWS AMI Deployment
 
@@ -60,13 +69,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 *	None 
 
 #### New OpenGrid issues
-
-* Data points remain on map after clicking "Reset Search" [#180](https://github.com/Chicago/opengrid/issues/180)
-* Unable to scroll to view entire map info box popup [#179](https://github.com/Chicago/opengrid/issues/179)
-* Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178) @tomschenkjr to fix
-* Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)
-* [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
-* No return results from Quick Search [#163](https://github.com/Chicago/opengrid/issues/163)
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
 * Advanced Search>Adding Rules [#185](https://github.com/Chicago/opengrid/issues/185)
 * Chrome Browser: Map markers disappear when zooming in and out [#186](https://github.com/Chicago/opengrid/issues/186)
