@@ -26,7 +26,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 *	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer#3 @willengler to discuss
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
   * @tomschenkjr to fix
-* Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
   * @himaniravella to fix
 * No return results from Quick Search [#163](https://github.com/Chicago/opengrid/issues/163)
