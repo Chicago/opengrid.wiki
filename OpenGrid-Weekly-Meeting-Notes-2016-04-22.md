@@ -71,4 +71,5 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Advanced Search>Adding Rules [#185](https://github.com/Chicago/opengrid/issues/185) 
     * We currently have this functionality on WindyGrid, however, it would be too difficult to implement on Plenario since it would be more performance intensive.
     * John mentioned a Socarata API call
+
 ### 4. Other items:
