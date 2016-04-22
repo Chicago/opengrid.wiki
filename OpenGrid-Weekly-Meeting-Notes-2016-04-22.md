@@ -12,6 +12,7 @@
 * Follow-up on fix to refreshing data sets
   * Fix has not yet been deployed, still working on testing. Hard to reproduce so trying to derive a strategy to do so.
   * The servers were rebooted to avoid the issue
+* Follow-up with UTurn of when v1.0.2 will be available on opengrid.io (it will resolve some the quick search errors) 
 
 ### 2. Review of existing work
 
@@ -23,16 +24,13 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 *	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer#3 @willengler to discuss
-* Data points remain on map after clicking "Reset Search" [#180](https://github.com/Chicago/opengrid/issues/180)
-  * Determined by Tom as "as intended."  After CUTGroup Test Results, may need to revisit this issue.
-* Unable to scroll to view entire map info box popup [#179](https://github.com/Chicago/opengrid/issues/179)
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
-  * @ tomschenkjr to fix
+  * @tomschenkjr to fix
 * Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
-  * @ himaniravella to fix
+  * @himaniravella to fix
 * No return results from Quick Search [#163](https://github.com/Chicago/opengrid/issues/163)
-  * this is still an issue.
+  * this is still an issue; may be fixed by v1.0.2 update
 
 #### Update on AWS AMI Deployment
 
@@ -46,7 +44,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Determining any remaining steps **required** for AWS launch - *group discussion*
 * Update on press release - *UTurn to provide update*
     * A version of the press release has been submitted to Amazon. Expected to have an update by 4/19.
-* Follow-up with UTurn of when v1.0.2 will be available on opengrid.io (it will resolve some the quick search errors) 
 
 #### Review of recent and upcoming  Plenario work
 
@@ -69,9 +66,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 *	None 
 
 #### New OpenGrid issues
+* Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
 * Advanced Search>Adding Rules [#185](https://github.com/Chicago/opengrid/issues/185)
-* Chrome Browser: Map markers disappear when zooming in and out [#186](https://github.com/Chicago/opengrid/issues/186)
-
 
 ### 4. Other items:
