@@ -37,7 +37,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Determining any remaining steps **required** for AWS launch - *group discussion*
 * Update on press release - *UTurn to provide update*
     * A version of the press release has been submitted to Amazon. Expected to have an update by 4/19.
-    * Follow-up with UTurn of when v1.0.2 will be available on opengrid.io (it will resolve some the quick search errors) 
+* Follow-up with UTurn of when v1.0.2 will be available on opengrid.io (it will resolve some the quick search errors) 
 
 #### Review of recent and upcoming  Plenario work
 
