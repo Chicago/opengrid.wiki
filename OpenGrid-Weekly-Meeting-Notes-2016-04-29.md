@@ -56,9 +56,10 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### Review of recent and upcoming  Plenario work
 
 * @willengler to discuss 
-* Is API work from Roadmap completed?
-* Is front-end work completed (better response time for polygon queries)?
-* API stabilization for geo-location filtering complete?
+- [ ] API work from Roadmap
+- [ ] Front-end work(better response time for polygon queries)
+- [ ] API stabilization for geo-location filtering 
+
 * ETL work has been de-prioritized, but most work has been completed.
 
 
