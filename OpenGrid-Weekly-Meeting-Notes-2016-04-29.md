@@ -44,14 +44,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @reve0716
 
 #### Update on AWS AMI Deployment
- 
-* Moving Plenario API/web tier to auto-scaling zone [#182](https://github.com/Chicago/opengrid/issues/182) - *work estimate by @willengler* From 4/15 discussion:
-  * The administrative panel in Plenario would need to be moved to a caching layer
-  * Would need to rework the Plenario deployment process.
-  * It would be about 3 working days (100%) 
-        * This has been on Plenario team's radar, but has been a "nice to have".
-  * Config change is set to autoscale setup, but won't trigger this unless it is necessary.
-* Confirm press release submitted on 4/25
+* UTURN to discuss.
+- [ ] Confirm press release submitted on 4/25
 
 #### Review of recent and upcoming  Plenario work
 
