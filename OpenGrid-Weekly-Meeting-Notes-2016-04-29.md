@@ -51,17 +51,17 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * It would be about 3 working days (100%) 
         * This has been on Plenario team's radar, but has been a "nice to have".
   * Config change is set to autoscale setup, but won't trigger this unless it is necessary.
-* Update on press release - *UTurn to provide update*
-    * Met with Amazon and obtained clearance needed; will submit by 4/25
+* Confirm press release submitted on 4/25
 
 #### Review of recent and upcoming  Plenario work
 
 * @willengler to discuss 
-* API work from Roadmap is on schedule to be completed by end of April
-* Frontend work is also on track for completion (better response time for polygon queries)
+* Is API work from Roadmap completed?
+* Is front-end work completed (better response time for polygon queries)?
+* API stabilization for geo-location filtering complete?
 * ETL work has been de-prioritized, but most work has been completed.
-* On goal to API stabilization for geo-location filtering by 4/29
-*
+
+
 
 ### 2. CUTGroup Planning
 
