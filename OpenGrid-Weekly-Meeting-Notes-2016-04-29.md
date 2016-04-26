@@ -56,7 +56,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### Review of recent and upcoming  Plenario work
 
 * @willengler to discuss 
-- [ ] API work from Roadmap
+- [x] API work from Roadmap
 - [ ] Front-end work(better response time for polygon queries)
 - [ ] API stabilization for geo-location filtering 
 
