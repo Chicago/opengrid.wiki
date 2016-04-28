@@ -12,8 +12,6 @@
 * Follow-up on fix to refreshing data sets
   * Fix has not yet been deployed, still working on testing. Hard to reproduce so trying to derive a strategy to do so.
   * Working on the stability around caching, but not sure that it will fix the issue.
-* Follow-up with UTurn of when v1.0.2 will be available on opengrid.io (it will resolve some the quick search errors) 
-  * Plan is to first fix the caching and then work on code to see if it can resolve both issues.  Goal is by the evening of 4/25, but not sure of the version of the caching fix.
 
 ### 2. Review of existing work
 
@@ -30,8 +28,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @tomschenkjr to fix
 * JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
   * @himaniravella to fix; sample request provided by Rod is throwing DB errors.  Rod is looking into why it is failing and will provide Himani with another sample so that she can start making change to test the arrays.
-* No return results from Quick Search [#163](https://github.com/Chicago/opengrid/issues/163)
-  * this is still an issue; may be fixed by v1.0.2 update
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid-svc-template/issues/184)
   * @nfspeedypur to fix
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid-svc-template/issues/183)
@@ -57,7 +53,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * ETL work has been de-prioritized, but most work has been completed.
 
 
-
 ### 2. CUTGroup Planning
 
 * @smarziano and @reve0716 will review CUTGroup test results on 5/19.
@@ -70,6 +65,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 *	None 
 
 #### New OpenGrid issues
-TBD
+*	None 
 
 ### 4. Other items:
