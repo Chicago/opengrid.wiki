@@ -22,7 +22,7 @@
 #### Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-*	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer#3 
+*	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer [#3](https://github.com/Chicago/opengrid/issues/3) 
   * Rod: all of the geo-filtering is happening on the front end.  There is already a plan to handle this, just need to implement the high level design.
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
   * @tomschenkjr to fix
