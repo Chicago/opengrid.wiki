@@ -65,6 +65,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 *	None 
 
 #### New OpenGrid issues
-*	None 
+* Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid-svc-template/issues/188)
+  * @nfspeedypur
 
 ### 4. Other items:
