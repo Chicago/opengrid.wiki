@@ -38,8 +38,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 #### Update on AWS AMI Deployment
 * UTURN to discuss.
-- [x] Confirm launch by next Friday 5/6.
-- [ ] Confirm teaser article to released on 5/6.
+- []  Confirm launch by Friday 5/6.
+- [] Confirm teaser article to released on 5/6.
 
 #### Review of recent and upcoming  Plenario work
 
