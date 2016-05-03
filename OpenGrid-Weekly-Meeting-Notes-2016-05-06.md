@@ -8,8 +8,7 @@
 ##  Agenda
 
 ### 1. Production OpenGrid.io issues 
-
-* Follow-up on fix to refreshing data sets -- FIXED.  Now manual instead of automatic.  So far so good.
+*	None. 
 
 ### 2. Review of existing work
 
