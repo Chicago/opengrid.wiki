@@ -9,7 +9,7 @@
 
 ### 1. Production OpenGrid.io issues 
 
-See issues Ready and In Progress.
+* Follow-up on fix to refreshing data sets -- FIXED.  Now manual instead of automatic.  So far so good.
 
 ### 2. Review of existing work
 
@@ -23,24 +23,24 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 *	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer [#3](https://github.com/Chicago/opengrid/issues/3) 
   * Rod: all of the geo-filtering is happening on the front end.  There is already a plan to handle this, just need to implement the high level design.
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
-  * @tomschenkjr to fix by 5/2
-* JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
+  * @tomschenkjr fixed the issue, @nfspeedypur to deploy on opengrid.io
+* [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
   * @himaniravella to fix; sample request provided by Rod is throwing DB errors.  Rod is looking into why it is failing and will provide Himani with another sample so that she can start making change to test the arrays.
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid-svc-template/issues/184)
   * @nfspeedypur to fix
+* Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
+  * @nfspeedypur
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid-svc-template/issues/183)
   * @nfspeedypur to fix
-* Build procedures link in Wiki is broken [#175](https://github.com/Chicago/opengrid/issues/175)
-  * @nfspeedypur to deploy
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid-svc-template/issues/166)
   * @rladines 
-* Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid-svc-template/issues/145) --- DONE; Confirm with @reve0716 if this was pushed to dev and tested.
+
 
 #### Update on AWS AMI Deployment
 * UTURN to discuss.
-- []  Confirm launch by Friday 5/6.
-- [] Confirm teaser article to released on 5/6.
-
+- [ ] Confirm 5/6 launch
+- [ ] Confirm teaser article released on 5/6
+- [ ] Sean to release article after his time off. 
 #### Review of recent and upcoming  Plenario work
 
 @willengler to discuss 
@@ -58,9 +58,10 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 #### New OpenGrid pull requests
 
-*	None 
+* Testing conversion [#189](https://github.com/Chicago/opengrid/pull/189) 
 
 #### New OpenGrid issues
-TBD
+None.
 
-### 4. Other items:
+### 4. Other items
+* Smart Data Kick Off on 5/2
