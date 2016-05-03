@@ -41,6 +41,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 - [ ] Confirm 5/6 launch
 - [ ] Confirm teaser article released on 5/6
 - [ ] Sean to release article after his time off. 
+
+
 #### Review of recent and upcoming  Plenario work
 
 @willengler to discuss 
