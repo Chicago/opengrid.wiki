@@ -97,7 +97,7 @@ OpenGrid 1.0 session exists, a login window will be displayed. See
 Figure 1 below.
 
 <div align="center">
-<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image50.png"></div>
+<img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image50.jpg"></div>
 <div align="center">Figure 1. OpenGrid 1.0 Login Page</div>
 <br>
 
@@ -110,7 +110,7 @@ login failed due to invalid username/password or you do not have
 permissions to access the system.” The system will allow the user to
 enter the user name or password again. (Figure 2)</p>
 
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image96.png"></div><br>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image96.jpg"></div><br>
 <div align="center">Figure 2. Login Error Message</div>
 <br> <br> If the login is successful, the main application page is displayed. See Section 4.1 for more details.
 
@@ -123,7 +123,7 @@ minutes, the user will be logged out automatically and a message similar
 to the one on Figure 3 below will be displayed.</p>
 
 <div align="center">
-<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image52.png"></div>
+<img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image52.jpg"></div>
 <div align="center">Figure 3. Message when Session Expires</div>
 
 ## Application Home/Landing Page
@@ -133,7 +133,7 @@ to the one on Figure 3 below will be displayed.</p>
 
 > The main application page is shown below.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image53a.png) </center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image53a.jpg) </center>
 <p align="center"><b>Figure 4. OpenGrid 1.0 Landing Page</b></p>
 <br><br>
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/mobile4.jpg) </center>
@@ -181,7 +181,7 @@ to the one on Figure 3 below will be displayed.</p>
 <li> 
 </td>	
 <td>
-Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">
+Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image34.jpg">
 </td>
 </tr>
 
@@ -191,7 +191,7 @@ Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/d
 <li> 
 </td>	
 <td>
-Reset Map View and Area Zoom <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png">
+Reset Map View and Area Zoom <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/rest.jpg">
 </td>
 </tr>
 
@@ -201,7 +201,7 @@ Reset Map View and Area Zoom <img src="https://github.com/Chicago/opengrid/blob/
 <li> 
 </td>	
 <td>
-Zoom specification Control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png"> <br> Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png"> <br>Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png">.</p>
+Zoom specification Control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image37.jpg"> <br> Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image38.jpg"> <br>Geo-location control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image36.jpg">.</p>
 </td>
 </tr>
 
@@ -211,7 +211,7 @@ Zoom specification Control <img src="https://github.com/Chicago/opengrid/blob/ma
 <li> 
 </td>	
 <td>
-Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> will allow users to switch between:<br> Street View <br> Aerial View <br>And display list of available layers.
+Layer control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image39.jpg"> will allow users to switch between:<br> Street View <br> Aerial View <br>And display list of available layers.
 </td>
 </tr>
 
@@ -266,7 +266,7 @@ Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/med
 > layer control, an aerial view can be instead selected. See figure
 > below.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image54.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image54.jpg)</center>
 
 <p align="center"><b>Figure 5. Selecting Aerial View from the Layer Control</b></p>
 #### Layers
@@ -309,7 +309,7 @@ with the user’s permission.
 
 -   Distance around a point
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image55.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image55.jpg)</center>
 
 <p align="center"><b>Figure 6. Measuring an Area Using Polygon Tool</b></p>
 
@@ -378,7 +378,7 @@ Quick Search results can be cleared/reset by clicking on the Clear Data
 button from the command bar. This action will also stop all data
 auto-refresh activities, if any, happening in the background.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image56.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image56.jpg)</center>
 <p align="center"><b>Figure 7. Quick Search on Tweets</b></p>
 
 Popups of tweets will have a link that, when clicked, will open in new
@@ -474,12 +474,12 @@ selected by the user. (This will help distinguish one dataset from
 another of the same type, in cases where more than 1 dataset of the same
 type is included in the query.)
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image59.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image59.jpg)</center>
 
 The user will be able to export the tabular data into a CSV, Ms Excel or PDF 
 file by clicking on the Export button and selecting the respective format.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image60.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image60.jpg)</center>
 
 <p align="center"><b>Figure 11. Sample Tabular View of Data</b></p>
 
@@ -489,11 +489,11 @@ A heat map can be generated on-the-fly based on the data points
 currently displayed on the map by clicking on the View Heat Map button.
 The heat map will be based on the density of the data points.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image64.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image64.jpg)</center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image65.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image65.jpg)</center>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image66.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image66.jpg)</center>
 
 <p align="center"><b>Figure 12. Heat map View of Data</b></p>
 
@@ -501,8 +501,8 @@ The heat map will be based on the density of the data points.
 
 A user must be able to generate a graph showing the data grouped using a column that the user has selected. The graph can be exported.
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image67.png)</center>
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/image68.png)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image67.jpg)</center>
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image68.jpg)</center>
 
 <p align="center"><b>Figure 13. 311 Graph Grouped by Status</b></p>
 
@@ -546,8 +546,8 @@ A Group Owner will be able to perform the following tasks:
 
 <p>From the Manage panel, the Manage Users option is selected; displaying a list of all users and user information (User ID, First Name, Last Name and Groups).</p>
 
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image72.png"></div>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image76.png"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image72.jpg"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image76.jpg"></div>
 
 <p align="center"><b>Figure 15. Manager Users Screen<b></p>
 
@@ -564,8 +564,8 @@ able to:
 -   Update an existing group
 -   Add one or more owners to a group
 
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image73.png"></div>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image75.png"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image73.jpg"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image75.jpg"></div>
 
 <p align="center"><b>Figure 16. Manage Groups Screen</b></p>
 
