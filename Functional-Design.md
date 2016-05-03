@@ -565,7 +565,7 @@ able to:
 -   Add one or more owners to a group
 
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image73.jpg"></div>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image75.jpg"></div>
+
 
 <p align="center"><b>Figure 16. Manage Groups Screen</b></p>
 
