@@ -237,7 +237,7 @@ login page with a message indicating that the session has expired.</p>
 ***Functional Requirements Ref: 2.3.1-2.3.2*** <br>
 ***Page should match Functional Design section 3.1***
 <br>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/2015-12-01_1211.png"></div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/2015-12-01_1211.jpg"></div>
 <div align="center"><b>User with Administrative Rights</b></div>
 <div align="center"><b>Android and Iphone</b></div>
 ![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine10.jpg)
@@ -270,7 +270,7 @@ login page with a message indicating that the session has expired.</p>
 
 <tr>
 <td> 2. Command bar</li><br> 
-<ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/manage.png"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
+<ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/manage.jpg"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
 <li>Click the icon to the far right of the command bar. Click on “Clear Data” this will clear the map and table view.</li>
 <li>Userid with admin rights. Click the dropdown icon to the right, Click on “Manage” to bring up the administration screens.</li>
 <li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
@@ -285,22 +285,22 @@ login page with a message indicating that the session has expired.</p>
 </tr>
 
 <tr>
-<td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image34.png">
+<td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image34.jpg">
 </td><td>Map should zoom in, zoom out.</td> <td></td><td></td>
 </tr>
 
 <tr>
-<td>5. Reset Map view and Area Zoom<img src="https://github.com/Chicago/opengrid/blob/master/docs/media/rest.png"></td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
+<td>5. Reset Map view and Area Zoom<img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/rest.jpg"></td><td>Map should reset to original view.<br> Map should redirect to include all query results.</td> <td></td><td></td>
 </tr>
 
 <tr>
-<td>6. Zoom specification control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image37.png"><br> 
-Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image38.png"> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image36.png"></td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
+<td>6. Zoom specification control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image37.jpg"><br> 
+Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image38.jpg"> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image36.jpg"></td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
 <td></td><td></td>
 </tr>
 
 <tr>
-<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image39.png"> will allow the user to switch between:
+<td>7. Layer control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image39.jpg"> will allow the user to switch between:
 <ol type="a"><li>Street View</li> 
 <li>Aerial View</li> 
 <li> Display list of available layers</li></ol></td>
