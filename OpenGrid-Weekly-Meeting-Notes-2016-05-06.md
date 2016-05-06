@@ -25,14 +25,16 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @tomschenkjr fixed the issue, @nfspeedypur to deploy on opengrid.io
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
   * @himaniravella to fix; sample request provided by Rod is throwing DB errors.  Rod is looking into why it is failing and will provide Himani with another sample so that she can start making change to test the arrays.
-* Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid-svc-template/issues/184)
+* Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
   * @nfspeedypur to fix
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
   * @nfspeedypur
-* Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid-svc-template/issues/183)
+* Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
   * @nfspeedypur to fix
-* Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid-svc-template/issues/166)
+* Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)
   * @rladines 
+* Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid/issues/145)
+  * @reve0716
 
 
 #### Update on AWS AMI Deployment
@@ -57,12 +59,18 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   
 ### 3. New Work
 
+* Update Advanced Search to support service-side geoSpatial filtering [#190](https://github.com/Chicago/opengrid/issues/190)
+  * @rladines 
+* Update OpenGrid Service API documentation with new geo-spatial filtering feature  [#191](https://github.com/Chicago/opengrid/issues/191)
+  * @rladines 
+
 #### New OpenGrid pull requests
 
-* Testing conversion [#189](https://github.com/Chicago/opengrid/pull/189) 
+None.
 
 #### New OpenGrid issues
 None.
 
 ### 4. Other items
-* Smart Data Kick Off on 5/2
+
+
