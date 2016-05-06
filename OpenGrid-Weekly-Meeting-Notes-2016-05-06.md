@@ -31,6 +31,10 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @nfspeedypur
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
   * @nfspeedypur to fix
+* Create documentation for adding datasets to Plenar.io [#174](https://github.com/Chicago/opengrid/issues/174)
+  * @nfspeedypur 
+* chicago.opengrid.io/opengrid help link formatting is off [#152](https://github.com/Chicago/opengrid/issues/152)
+  * @nfspeedypur 
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)
   * @rladines 
 * Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid/issues/145)
