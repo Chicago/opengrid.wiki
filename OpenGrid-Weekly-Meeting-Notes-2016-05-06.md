@@ -20,11 +20,11 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 *	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer [#3](https://github.com/Chicago/opengrid/issues/3) 
-  * Rod: all of the geo-filtering is happening on the front end.  There is already a plan to handle this, just need to implement the high level design.
+  * Rod: the layer is complete; wrapping up unit testing; testing of mock lat and long data has shown that everything is fine, but need to update the test data to include location (mongodb)
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
   * @tomschenkjr fixed the issue, @nfspeedypur to deploy on opengrid.io
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
-  * @himaniravella to fix; sample request provided by Rod is throwing DB errors.  Rod is looking into why it is failing and will provide Himani with another sample so that she can start making change to test the arrays.
+  * @himaniravella is awaiting the return of the dev eniornment by 5/11
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
   * @nfspeedypur to fix
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
@@ -36,9 +36,9 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * chicago.opengrid.io/opengrid help link formatting is off [#152](https://github.com/Chicago/opengrid/issues/152)
   * @nfspeedypur 
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)
-  * @rladines 
+  * @rladines will work on this after the completion of #190
 * Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid/issues/145)
-  * @reve0716
+  * @rladines to push to prod
 
 
 #### Update on AWS AMI Deployment
