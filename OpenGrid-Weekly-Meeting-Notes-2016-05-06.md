@@ -7,6 +7,8 @@
 
 ##  Agenda
 
+*	UTURN was not able to join this meeting.
+
 ### 1. Production OpenGrid.io issues 
 *	None. 
 
