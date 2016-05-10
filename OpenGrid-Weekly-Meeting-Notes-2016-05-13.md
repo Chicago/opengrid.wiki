@@ -38,14 +38,14 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @rladines will work on this after the completion of #190
 * Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid/issues/145)
   * @rladines to push to prod
-
-### 2. New Issues
-
 * Update Advanced Search to support service-side geoSpatial filtering [#190](https://github.com/Chicago/opengrid/issues/190)
   * @rladines 
 * Update OpenGrid Service API documentation with new geo-spatial filtering feature  [#191](https://github.com/Chicago/opengrid/issues/191)
   * @rladines 
 
+### 2. New Issues
+
+None.
 
 #### 3. Update on AWS AMI Deployment
 * UTURN to discuss.
