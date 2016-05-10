@@ -53,6 +53,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 - [ ] Confirm teaser article released on 5/9
 - [ ] Sean to release article after his time off. 
 - http://www.builtinchicago.org/node/136381
+- https://aws.amazon.com/marketplace/pp/B01EZ6YBTK
 
 #### 4. Review of recent and upcoming  Plenario work
 
