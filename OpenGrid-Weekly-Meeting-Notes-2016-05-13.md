@@ -7,8 +7,6 @@
 
 ##  Agenda
 
-*	UTURN was not able to join this meeting.
-
 ### 1. Review of existing work
 
 #### i. Review existing OpenGrid pull requests 
