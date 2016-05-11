@@ -49,11 +49,11 @@ None.
 
 #### 3. Update on AWS AMI Deployment
 * UTURN to discuss.
-- [ ] Confirm 5/9 launch
-- [ ] Confirm teaser article released on 5/9
+- [x] Confirm 5/9 launch
+  * [Amazon Market Place](https://aws.amazon.com/marketplace/pp/B01EZ6YBTK)
+- [x] Confirm teaser article released on 5/9
+  * [UTURN Press Release](http://www.builtinchicago.org/node/136381)
 - [ ] Sean to release article after his time off. 
-- http://www.builtinchicago.org/node/136381
-- https://aws.amazon.com/marketplace/pp/B01EZ6YBTK
 
 #### 4. Review of recent and upcoming  Plenario work
 
