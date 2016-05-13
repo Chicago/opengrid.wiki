@@ -20,18 +20,19 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * Rod: the layer is complete; wrapping up unit testing; testing of mock lat and long data has shown that everything is fine, but need to update the test data to include location (mongodb)
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
   * @tomschenkjr fixed the issue, @nfspeedypur to deploy on opengrid.io
+  * UTURN to provide Tom with access to S3 account.
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
-  * @himaniravella is awaiting the return of the dev eniornment by 5/11
+  * @himaniravella to fix
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
   * @nfspeedypur to fix
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
-  * @nfspeedypur
+  * @nfspeedypur to fix
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
   * @nfspeedypur to fix
 * Create documentation for adding datasets to Plenar.io [#174](https://github.com/Chicago/opengrid/issues/174)
-  * @nfspeedypur 
+  * Adam D. to send the instructions to windygrid.cityofchicago.org
 * chicago.opengrid.io/opengrid help link formatting is off [#152](https://github.com/Chicago/opengrid/issues/152)
-  * @nfspeedypur 
+  * CLOSE and @tomschenkjr to open a new issues.
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)
   * @rladines will work on this after the completion of #190
 * Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid/issues/145)
@@ -46,7 +47,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 None.
 
 #### 3. Update on AWS AMI Deployment
-* UTURN to discuss.
+* UTURN will work on version 2 of the AMI the week of 5/16
 - [x] Confirm 5/9 launch
   * [Amazon Market Place](https://aws.amazon.com/marketplace/pp/B01EZ6YBTK)
 - [x] Confirm teaser article released on 5/9
@@ -55,7 +56,7 @@ None.
 
 #### 4. Review of recent and upcoming  Plenario work
 
-@willengler to discuss 
+@willengler was not at meeting.
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches.  Timeline: Throughout the summer.  After the cut group testing results we can follow up with Will on items. 
 
@@ -66,3 +67,4 @@ None.
 * @smarziano and @reve0716 will review CUTGroup test results on 5/19.
 
 ### 6. Other items
+* Tom to present OG at Amazon Public Sector Summit in DC.
