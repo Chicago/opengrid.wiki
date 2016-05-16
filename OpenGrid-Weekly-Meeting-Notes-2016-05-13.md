@@ -68,3 +68,4 @@ None.
 
 ### 6. Other items
 * Tom to present OG at Amazon Public Sector Summit in DC.
+* Release 1.1.0 by the end of May
