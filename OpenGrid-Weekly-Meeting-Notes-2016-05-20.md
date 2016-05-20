@@ -46,12 +46,19 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 #### i. Effort to move to a single codebase
 * Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
+  * @nfspeedypur to push code
 * Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
+  * @nfspeedypur to push code
 * Grid View>Heat Map  [#195](https://github.com/Chicago/opengrid/issues/195)
+  * @nfspeedypur to push code
 * Help Button as configurable  [#196](https://github.com/Chicago/opengrid/issues/196)
+  * @nfspeedypur to push code
 * Admin Configurabilty [#198](https://github.com/Chicago/opengrid/issues/198)
+  * Are Managed and Saved Queries tied to the login flag?
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
+  * @UTURN to discuss with @rladines on how admin functionality works
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
+  * Need to discuss this further.
 
 #### ii. Enhancement Request
 * Use simpler naming conventions for chicago.opengrid.io [#200](https://github.com/Chicago/opengrid/issues/192)
