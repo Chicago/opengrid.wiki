@@ -17,7 +17,7 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 *	[Service layer API] Geo-location Filtering is still in progress - opengrid-svc-layer [#3](https://github.com/Chicago/opengrid/issues/3) 
-  * Rod: the layer is complete; wrapping up unit testing; testing of mock lat and long data has shown that everything is fine, but need to update the test data to include location (mongodb)
+  * @rladines COMPLETE; will not commit to GitHub until OG #190 is complete
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
   * @tomschenkjr fixed the issue, @nfspeedypur to deploy on opengrid.io
   * UTURN to provide Tom with access to S3 account.
@@ -44,27 +44,30 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 ### 2. New Issues
 
-None.
+#### i. Effort to move to a single codebase
+* Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
+* Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
+* Grid View>Heat Map  [#195](https://github.com/Chicago/opengrid/issues/195)
+* Help Button as configurable  [#196](https://github.com/Chicago/opengrid/issues/196)
+* Admin Configurabilty [#198](https://github.com/Chicago/opengrid/issues/198)
+* Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
+* Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
+
+#### ii. Enhancement Request
+* Use simpler naming conventions for chicago.opengrid.io [#200](https://github.com/Chicago/opengrid/issues/192)
 
 #### 3. Update on AWS AMI Deployment
 * UTURN will work on version 2 of the AMI the week of 5/16
-- [x] Confirm 5/9 launch
-  * [Amazon Market Place](https://aws.amazon.com/marketplace/pp/B01EZ6YBTK)
-- [x] Confirm teaser article released on 5/9
-  * [UTURN Press Release](http://www.builtinchicago.org/node/136381)
-- [ ] Sean to release article after his time off. 
 
 #### 4. Review of recent and upcoming  Plenario work
 
-@willengler was not at meeting.
-
-* Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches.  Timeline: Throughout the summer.  After the cut group testing results we can follow up with Will on items. 
+* Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches.  Timeline: Throughout the summer.  [#197](https://github.com/Chicago/opengrid/issues/197)
 
 * ETL work has been de-prioritized, but most work has been completed.
 
 ### 5. CUTGroup Planning
 
-* @smarziano and @reve0716 will review CUTGroup test results on 5/19.
+* @smarziano and @reve0716 will review CUTGroup test results on TBD.
 
 ### 6. Other items
 * Tom to present OG at Amazon Public Sector Summit in DC.
