@@ -32,7 +32,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Create documentation for adding datasets to Plenar.io [#174](https://github.com/Chicago/opengrid/issues/174)
   * Adam D. to send the instructions to windygrid.cityofchicago.org
 * chicago.opengrid.io/opengrid help link formatting is off [#152](https://github.com/Chicago/opengrid/issues/152)
-  * CLOSE and @tomschenkjr to open a new issues.
+  * CLOSE and @tomschenkjr opened #192.
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)
   * @rladines will work on this after the completion of #190
 * Images in /docs/media slow down clone [#145](https://github.com/Chicago/opengrid/issues/145)
