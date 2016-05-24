@@ -51,7 +51,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### ii. Enhancement Request
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
 
-#### iii. Enhancement Request
+#### iii. Bugs
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
 
 
