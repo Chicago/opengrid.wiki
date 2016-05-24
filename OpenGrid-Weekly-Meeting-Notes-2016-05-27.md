@@ -11,7 +11,7 @@
 
 #### i. Review existing OpenGrid pull requests 
 
-*	None. 
+*	Support for service-based geospatial filtering + minor changes [#201](https://github.com/Chicago/opengrid/issues/201) 
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
@@ -29,6 +29,10 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @rladines 
 * Use queries with relative dates [#147](https://github.com/Chicago/opengrid/issues/147)
   * @rladines 
+
+#### iii. Review Milestones for v1.1.0 Release
+https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.1.0
+
 
 ### 2. New Issues
 
