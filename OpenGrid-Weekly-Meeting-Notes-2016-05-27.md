@@ -50,7 +50,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 * Help Button as configurable  [#196](https://github.com/Chicago/opengrid/issues/196)
   * @nfspeedypur to push code
 * Admin Configurabilty [#198](https://github.com/Chicago/opengrid/issues/198)
-  * Are Managed and Saved Queries tied to the login flag?
+  * @UTURN to investigate if managed and Saved Queries are tied to the login flag
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
