@@ -18,6 +18,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @tomschenkjr 
+* Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)  
+  * @rladines will work on this after the completeion of #190; join this with #174
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
   * @tomschenkjr fixed the issue; @adamdillman to provide Tom with access to S3 account.
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
