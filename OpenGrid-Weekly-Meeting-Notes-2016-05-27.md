@@ -78,4 +78,4 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 ### 6. Other items
 * Tom to present OG at Amazon Public Sector Summit in DC.
-* Release 1.1.0 5/25
+* Release 1.1.0 5/31
