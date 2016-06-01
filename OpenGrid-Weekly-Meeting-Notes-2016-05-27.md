@@ -61,12 +61,14 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 #### iii. Bugs
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-
+  * @levyj to check if the LOCATION_1 column is being geocoded by us or Socrata?
 
 #### 3. Update on AWS AMI Deployment
 * UTURN working on version 2 of AMI.
 
 #### 4. Review of recent and upcoming  Plenario work
+
+* Welcome, Jessie! 
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
 
