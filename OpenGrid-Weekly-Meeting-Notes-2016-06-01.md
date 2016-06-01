@@ -40,7 +40,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 #### iii. Review Milestones for v1.1.0 Release
 https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.1.0
-[ ] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
+- [ ] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
 
 
 ### 2. New Issues
