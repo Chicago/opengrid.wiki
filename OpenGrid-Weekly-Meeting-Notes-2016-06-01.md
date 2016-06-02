@@ -78,7 +78,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 ### 5. CUTGroup Planning
 
-* @smarziano and @reve0716 will review CUTGroup test results on 6/2.
+* @smarziano reviewed CUTGroup results on 6/2.  Sonja will add the enhancement requests into GitHub and Product Owners will assess and prioritize. 
 
 ### 6. Other items
 * Tom to present OG at Amazon Public Sector Summit in DC.
