@@ -26,6 +26,7 @@
 
 ### Scope and Planning
 
+* [CUT Group Feedback](https://docs.google.com/presentation/d/1NAuEMPPEAlN85KvoeQi1UWZOizQAg7463MjVbzgkZZ8)
 * [OpenGrid Functional Design](https://github.com/Chicago/opengrid/wiki/Functional-Design)
 * [Mobile device UAT script](https://github.com/Chicago/opengrid/wiki/OG-Mobile-Test-Case)
 * [Open source libraries & licenses](https://github.com/Chicago/opengrid/wiki/Dependency-Licenses)
