@@ -82,4 +82,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 ### 6. Other items
 * Tom to present OG at Amazon Public Sector Summit in DC.
+* Public Engagement
+  * OpenGrid working group at www.chihacknight.org
+  * Public developer calls
 * Release 1.1.0 6/10 or 6/13
