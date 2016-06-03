@@ -70,7 +70,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 #### 4. Review of recent and upcoming  Plenario work
 
-* Welcome, Jessie! 
+* Welcome, Jesse!
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
 
