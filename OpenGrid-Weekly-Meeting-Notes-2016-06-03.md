@@ -21,20 +21,21 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @tomschenkjr 
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)  
-  * @rladines will work on this after the completeion of #190; join this with #174
+  * @rladines will work on this after the completion of #190; join this with #174
 * Mobile: Add hyperlinks to show links to additional pages [#178](https://github.com/Chicago/opengrid/issues/178)  
-  * @tomschenkjr fixed the issue; @adamdillman to provide Tom with access to S3 account by 5/31.
+  * Travis provided Tom with s3 account
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
+  * will prioritize this after 1.1.0 release
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
-  * UTurn- Mohan to fix; lower priority
+  * UTurn- Mohan to fix for v1.1.0 release
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
-  * UTurn- Mohan to fix; lower priority
+  * UTurn- Mohan to fix for v1.1.0 release
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
-  * UTurn- Mohan to fix; lower priority
+  * UTurn- Mohan to fix for v1.1.0 release
 * Update OpenGrid Service API documentation with new geo-spatial filtering feature  [#191](https://github.com/Chicago/opengrid/issues/191)
   * @rladines 
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-  * @levyj to check if the LOCATION_1 column is being geocoded by us or Socrata?
+  * @levyj to find a solution; this can be handled when we switch to Kettle
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
   * group to review options to see what looks best
 
