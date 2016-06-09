@@ -432,9 +432,11 @@ on the “Build Query” tab when clicked. Queries shared with the user (or
 groups that the user belongs to) are indicated by the Group icon and
 cannot be edited, re-shared or deleted.
 <br>
+<br>
 Running a saved query will invoke the query and used the user options
 saved along with the search criteria. See also Section 4.3.2 on what
 user options are saved.
+<br>
 <br>
 Recently saved queries can also be opened from the Build query tab.
 Selecting a specific query from the Load Saved Query dropdown will load
@@ -457,7 +459,7 @@ For any spatially relevant dataset, the resulting data points will be
 displayed as dot/circles on the map, with the user-specified size, color
 and opacity. Details on the data point will be displayed as the point is
 clicked. Refer to figure below.
-
+<br>
 The user will be able to export the map (as displayed, including points,
 currently selected layers and dynamic legend) as a PDF file by clicking
 on Export button on the table view panel, and selecting PDF format
