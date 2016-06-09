@@ -492,14 +492,10 @@ Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
 ## Table functions
 <font color="red"><b>Precondition:</font> Valid login to OpenGrid.</b>
 
-<p>Complete an Advanced Search with results. At the bottom of the screen,
-pull up the table grid. The table consists of standard columns: Date,
-Screen Name, Text, City, Latitude and Longitude. When the phone is held
-vertically - to the right under the menu bar there is a search text box.
-If the phone is held horizontally - to the left next to the menu bar the
+<p>Complete an Advanced Search with results. At the bottom of the screen, pull up the table grid. The table consists of standard columns: Date, Screen Name, Text, City, Latitude and Longitude. When the phone is held vertically - to the right under the menu bar there is a search text box. If the phone is held horizontally - to the left next to the menu bar the
 search textbox will display.</p>
 
-<p>The menu bar holds functions for Columns, Exportation, Graph, Heat Map, Tile Map and Refreshing. The columns in the table grid are interchangeable; allows the user to add or remove columns suitable to the end user preference. <br> The export function is a dropdown format that gives you the option to export the data from the table into csv, pdf or excel format. <br> The graph icon allows the user to place the data into a graph based off the query data-set results. <br>The Heat Map gives you a graphical representation of data where the values contained in a matrix are represented as colors. The refresh function allows you to pause, resume or refresh data within the grid. The Tile Map presents an overview of selected data in tile format.</p>
+<p>The menu bar holds functions for Columns, Exportation, Graph, Heat Map, Tile Map and Refreshing. The columns in the table grid are interchangeable; allows the user to add or remove columns suitable to the end user preference.<br> <br>The export function is a drop down format that gives you the option to export the data from the table into csv, pdf or excel format. <br><br> The graph icon allows the user to place the data into a graph based off the query data-set results. <br><br>The Heat Map gives you a graphical representation of data where the values contained in a matrix are represented as colors. The refresh function allows you to pause, resume or refresh data within the grid. The Tile Map presents an overview of selected data in tile format.</p>
 
 <html>
 <table>
@@ -532,18 +528,12 @@ search textbox will display.</p>
 </html>
 
 ## Manage Saved Queries
-<p>All previously saved queries are accessible from the Manage Queries Panel. When this option is selected, a list of the user’s Saved Queries are displayed where user can delete or rename
-the query. The name of the query is an active link that will perform the
-search when clicked.</p>
+<p>All previously saved queries are accessible from the Manage Queries Panel. When this option is selected, a list of the user’s Saved Queries are displayed where user can delete or rename the query. The name of the query is an active link that will perform the search when clicked.</p>
 
 <p>Opening a saved query will invoke the query and used the user options
 saved along with the search criteria.</p>
 
-<p>Recently saved queries can also be opened from the Manage Queries Panel.
-Selecting a specific query from the Load Saved Query dropdown will load
-the saved query. At this point the user can choose to submit the query
-as-is or update the query definition to add more datasets or change the
-query filter and/or save it as a query under a different name.</p>
+<p>Recently saved queries can also be opened from the Manage Queries Panel. Selecting a specific query from the Load Saved Query dropdown will load the saved query. At this point the user can choose to submit the query as-is or update the query definition to add more datasets or change the query filter and/or save it as a query under a different name.</p>
 
 <font color="red"><b>Precondition:</font> Valid login to OpenGrid.</b>
 
@@ -597,15 +587,9 @@ query filter and/or save it as a query under a different name.</p>
 <font color="red"><b>Precondition:</font> Valid login to OpenGrid. User has been given access as an administrator.</b>
 <p><b>Functional Requirements Ref: 2.16</b></p>
 
-<p>On the application’s administration page, users with Administrator role
-should be able to add and remove users from OpenGrid Active Directory
-groups. From the Manage pane, when the Manage Users option is selected
-from the menu, a user search screen is displayed where users can be
-searched by typing in the user name (user ID) or given name (will
-require both First and Last Name).</p>
+<p>On the application’s administration page, users with Administrator role should be able to add and remove users from OpenGrid Active Directory groups. From the Manage pane, when the Manage Users option is selected from the menu, a user search screen is displayed where users can be searched by typing in the user name (user ID) or given name (will require both First and Last Name).</p>
 
-<p>On the User administration screen, the administrator should also be able
-to:</p>
+<p>On the User administration screen, the administrator should also be able to:</p>
 
 -  Add a new User
 -  Add a group or groups to a User
