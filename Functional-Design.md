@@ -6,7 +6,7 @@
 <H4 align="center">Version 1.2</H4>
 <br>
 <H5 align="center"><i>Submitted for Review and Approval To</i></H5>
-<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.png"> </div>
+<div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/image1.jpg"> </div>
 <p align="center">Department of Innovation & Technology</p>
 <p align="center"><i>Submitted By</i></p> 
 <div align="center"><img src="https://github.com/Chicago/opengrid/blob/master/docs/media/eki.gif"> </div>
@@ -402,7 +402,7 @@ photos of a location.
 
 <p>Finally, a query can be saved along with the selected options on how the points are displayed and any customizations performed by the user to the tabular view (e.g. column sizes, column arrangement, etc.).</p>
 
-<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine4.png) </center>
+<center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine4.jpg) </center>
 
 <p align="center"><b>Figure 8. Advanced Search Screen</b></p>
 
