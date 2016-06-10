@@ -105,10 +105,10 @@ real-time or historical data.</p>
 
 ### Document Purpose
 
-<p>This document contains scenario test scripts for Mobile device (IOS and Android)
+<p>This document contains scenario based test scripts for Mobile device (IOS and Android)
 that will walk a user through the possible paths that's presented 
 while navigating the application and the expected results of each
-action. The document also contains sample data-set that can be used
+action. The document also contains sample data-sets that can be used
 to conduct testing.</p>
 
 ## Setup
