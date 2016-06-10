@@ -17,7 +17,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @tomschenkjr -- Work in Progress
 * Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)  
-  * @rladines will work on this after the completion of #190; join this with #174
+  * will prioritize this after 1.1.0 release
 * [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
   * will prioritize this after 1.1.0 release
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
@@ -25,11 +25,11 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
   * UTurn- Mohan to fix for v1.1.0 release
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
-  * UTurn- Mohan to fix for v1.1.0 release
+  * UTurn- Mohan to fix for v1.1.0 release; needs https-- City of Chicago to provide a certificate
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-  * @levyj to find a solution; this can be handled when we switch to Kettle
+  * @nfspeedypur
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
-  * group to review options to see what looks best
+  * @rladines to prototype two samples in INT and QA
 
 #### iii. Review Milestones for v1.1.0 Release
 https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.1.0
@@ -39,6 +39,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 ### 2. New Issues
 
 #### i. Effort to move to a single codebase
+- UTurn to do a full push of the items below and then debug issues from there. Will discuss this again after 6/20.
 * Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
   * @nfspeedypur to push code
 * Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
@@ -57,16 +58,17 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 #### ii. Enhancement Request
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
-
+  * @UTURN, but will prioritize this for the future.
+ 
 #### 3. Update on AWS AMI Deployment
-* UTURN working on version 2 of AMI.
+* Version 2 of AMI to release on 6/20
 
 #### 4. Review of recent and upcoming  Plenario work
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
 
 ### 5. Other items
-* Release 1.1.0 6/10 or 6/13??
+* Release 1.1.0 sometime before 6/20
 * Tom to present OG at Amazon Public Sector Summit in DC.
 * Public Engagement
   * OpenGrid working group at www.chihacknight.org
