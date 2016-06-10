@@ -260,19 +260,19 @@ login page with a message indicating that the session has expired.</p>
 
 <td>
 <ol type="a"><li><p>Should be able to type a value into the in quick search bar.</p></li>
-<li><p>Clicking on the hint icon should bring up the “cheat sheet” with available commands. This box should not block the quick search and should remain visible until closed.</p></li></ol></td> 
+<li><p>Clicking on the hint icon should bring up the “cheat sheet” with available syntax to run a quick query. This box should not block the quick search and should remain visible until closed.</p></li></ol></td> 
 <td></td> <td></td>
 </tr>
 
 <tr>
 <td> 2. Command bar</li><br> 
-<ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/manage.jpg"> to the right, Click on “Advanced Search” to bring up the search panel. </li> 
-<li>Click the icon to the far right of the command bar. Click on “Clear Data” this will clear the map and table view.</li>
+<ol type="a"><li>Click the icon <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/manage.jpg"> to the right, a drop list will appear. Select “Advanced Search” to bring up the advanced search panel. </li> 
+<li>Click on “Clear Data” under advanced search this will clear the map and table view.</li>
 <li>Userid with admin rights. Click the dropdown icon to the right, Click on “Manage” to bring up the administration screens.</li>
-<li> Userid without admin rights. “Manage” should not be on Command bar.</li></ol></td> 
+<li> Userid without admin rights. “Manage” should not be an option within the Command Bar.</li></ol></td> 
 
-<td><ol type="a"> <li> Side panel should expose with the Advanced Search menu.  Values already on map remain.</li> <br> <li> All values on map and grid are reset.  Monitoring is turned off.</li> <br>
-<li> Side panel should expose with Admin screen.</li><br> 
+<td><ol type="a"> <li> Side panel should expose with the Advanced Search menu. Values already on map remain.</li> <br> <li> All values on the map grid and search panel are reset. Monitoring is turned off.</li> <br>
+<li> Side panel should expose with Admin screen and options.</li><br> 
 <li> “Manage” button should not be on command bar</li></ol> </td> <td></td> <td></td>
 </tr>
 
@@ -282,7 +282,7 @@ login page with a message indicating that the session has expired.</p>
 
 <tr>
 <td>4. Zoom-in/out controls <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image34.jpg">
-</td><td>Map should zoom in, zoom out.</td> <td></td><td></td>
+</td><td>Map should zoom in and zoom out.</td> <td></td><td></td>
 </tr>
 
 <tr>
@@ -291,7 +291,7 @@ login page with a message indicating that the session has expired.</p>
 
 <tr>
 <td>6. Zoom specification control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image37.jpg"><br> 
-Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image38.jpg"> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image36.jpg"></td> <td>Map zooms within specific location.<br> Full screen control returns map to full screen mode. <br>Current location is pinned on the map. </td>
+Full-Screen control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image38.jpg"> <br> Geo-location control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/image36.jpg"></td> <td>Map zooms within specific area when a location is selected .<br> Full screen control returns map to full screen mode. <br>Current location of a user is pinned on the map. </td>
 <td></td><td></td>
 </tr>
 
