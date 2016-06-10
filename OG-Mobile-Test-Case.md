@@ -90,10 +90,10 @@ Department of Innovation & Technology Date
 
 <p>The City of Chicago’s Department of Innovation & Technology (DoIT)
 developed OpenGrid, an enterprise geographic information system, to
-support situational awareness and incident monitoring and response. In
-lieu of reviewing numerous and disparate reports, OpenGrid gives key
-personnel access to service calls, asset locations, building
-information, tweets and other critical information all in one place.</p>
+support situational awareness, incident monitoring and responses. In
+lieu of reviewing numerous and disparate reports, OpenGrid  provides
+access to service calls, asset locations, building information,
+tweets and other critical information.</p>
 
 <p>The OpenGrid architecture consists of three primary parts: the user
 interface, service layer, and data layer. The user interface is design
@@ -105,8 +105,8 @@ real-time or historical data.</p>
 
 ### Document Purpose
 
-<p>This document contains test scripts for Mobile device (IOS and Android)
-that will walk through the possible paths the end user is presented with
+<p>This document contains scenario test scripts for Mobile device (IOS and Android)
+that will walk a user through the possible paths that's presented 
 while navigating the application and the expected results of each
 action. The document also contains sample data-set that can be used
 to conduct testing.</p>
@@ -136,17 +136,13 @@ the <b>‘Expected Results’</b> column.</p>
 
 <p>The test cases below cover the user roles identified in requirement 2.1</p>
 
-- Administrator: able to add users to the system, able to remove users
-from the system, may access data in real-time
+- Administrator: Are able to add and remove users to and from the system.
 
-- Full Access-Real-time: public safety users; may access data in
-real-time
+- Full Access-Real-time: public safety users; may access data in real-time.
 
-- Full Access-Reporting: public safety users; may accept slight delay in
-data freshness
+- Full Access-Reporting: public safety users; may accept slight delay in data freshness.
 
-- Basic Access-Reporting: non-public safety users: may accept slight
-delay in data freshness
+- Basic Access-Reporting: non-public safety users: may accept slight delay in data freshness.
 
 ## Authentication and Authorization 
 ###  Login and Logout
@@ -260,10 +256,10 @@ login page with a message indicating that the session has expired.</p>
 
 <tr>
 <td> 
-<ol><li>Quick Search box;clicking on the quick hint icon will display a “cheat sheet” with all the available commands and syntax.</td> 
+<ol><li>Quick Search Bar;clicking on the quick search hint icon will display a “cheat sheet” with all the available commands and syntax.</td> 
 
 <td>
-<ol type="a"><li><p>Should be able to type in quick search box.</p></li>
+<ol type="a"><li><p>Should be able to type a value into the in quick search bar.</p></li>
 <li><p>Clicking on the hint icon should bring up the “cheat sheet” with available commands. This box should not block the quick search and should remain visible until closed.</p></li></ol></td> 
 <td></td> <td></td>
 </tr>
