@@ -62,14 +62,11 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
   * Need to discuss this further.
  
-#### 3. Update on AWS AMI Deployment
-* Version 2 of AMI to release on 6/20
-
-#### 4. Review of recent and upcoming  Plenario work
+#### 3. Review of recent and upcoming  Plenario work
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
 
-### 5. Other items
+### 4. Other items
 * Next round of planning for v1.2.0 on 6/24.
 * Tom to present OG at Amazon Public Sector Summit in DC.
 * Public Engagement
