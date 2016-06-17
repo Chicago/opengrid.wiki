@@ -23,7 +23,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
   * UTurn- Mohan to fix for v1.1.0 release
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
-  * UTurn- Mohan to fix for v1.1.0 release; UTURN to setup a temp email service in AWS to confirm apply the cert via the Smart Chicago account.  CoC will need to reapply an SSL cert when they eventually move OpenGrid.io to the CoC AWS account.  In the meanwhile, HTTP is now redirected to HTTPS.
+  * UTurn- Mohan to fix for v1.1.0 release; UTURN to setup a temp email service in AWS to confirm and apply the cert via the Smart Chicago account.  CoC will need to reapply an SSL cert when they eventually move OpenGrid.io to the CoC AWS account.  In the meanwhile, HTTP is now redirected to HTTPS.
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
   * @nfspeedypur
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
