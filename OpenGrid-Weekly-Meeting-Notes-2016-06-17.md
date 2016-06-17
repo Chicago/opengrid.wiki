@@ -23,14 +23,14 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
   * UTurn- Mohan to fix for v1.1.0 release
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
-  * UTurn- Mohan to fix for v1.1.0 release; needs https-- City of Chicago to provide a certificate
+  * UTurn- Mohan to fix for v1.1.0 release; UTURN to setup a temp email service in AWS to confirm apply the cert via the Smart Chicago account.  CoC will need to reapply an SSL cert when they eventually move OpenGrid.io to the CoC AWS account.  In the meanwhile, HTTP is now redirected to HTTPS.
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
   * @nfspeedypur
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
   * @rladines to prototype two samples in INT and QA
 
 #### iii. v1.1.0 Release before 6/20
-- [x] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
+- [ ] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
 
 
 ### 2. New Items
@@ -58,7 +58,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
   * Need to discuss this further.
  
-#### 3. Review of recent and upcoming  Plenario work
+### 3. Review of recent and upcoming  Plenario work
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
 
