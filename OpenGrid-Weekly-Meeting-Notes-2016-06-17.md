@@ -11,6 +11,8 @@
 
 #### i. Review existing OpenGrid pull requests 
 
+*	None.
+
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
@@ -42,7 +44,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
   * @nfspeedypur to add to chicago.opengrid.io
 * Map marker is counted as "1 record" [#209](https://github.com/Chicago/opengrid/issues/209) 
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
-  * @UTURN, but will prioritize this for the future.
+  * @UTURN to prioritize this for the future.
 
 #### ii. Effort to move to a single codebase
 - UTurn to do a full push of the items below and then debug issues from there. Will discuss this again after 6/20.
@@ -70,6 +72,7 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 
 ### 5. Other items
 * Release 1.1.0 sometime before 6/20
+* Next round of planning for v1.2.0 on 6/24.
 * Tom to present OG at Amazon Public Sector Summit in DC.
 * Public Engagement
   * OpenGrid working group at www.chihacknight.org
