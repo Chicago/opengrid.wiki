@@ -36,11 +36,13 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 - [x] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
 
 
-### 2. New Issues
+### 2. New Items
 
-#### i. New Data
 * Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
   * @nfspeedypur to add to chicago.opengrid.io
+* Map marker is counted as "1 record" [#209](https://github.com/Chicago/opengrid/issues/209) 
+* Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
+  * @UTURN, but will prioritize this for the future.
 
 #### ii. Effort to move to a single codebase
 - UTurn to do a full push of the items below and then debug issues from there. Will discuss this again after 6/20.
@@ -58,10 +60,6 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
   * @UTURN to discuss with @rladines on how admin functionality works
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
   * Need to discuss this further.
-
-#### iii. Enhancement Request
-* Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
-  * @UTURN, but will prioritize this for the future.
  
 #### 3. Update on AWS AMI Deployment
 * Version 2 of AMI to release on 6/20
