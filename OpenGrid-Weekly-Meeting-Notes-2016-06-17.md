@@ -18,10 +18,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @tomschenkjr -- Work in Progress
-* Describe how to configure new data sets for the application [#166](https://github.com/Chicago/opengrid/issues/166)  
-  * will prioritize this after 1.1.0 release
-* [JSON service layer] Querying arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)
-  * will prioritize this after 1.1.0 release
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
   * UTurn- Mohan to fix for v1.1.0 release
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
