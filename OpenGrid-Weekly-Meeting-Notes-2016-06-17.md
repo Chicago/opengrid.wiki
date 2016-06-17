@@ -33,8 +33,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
   * @rladines to prototype two samples in INT and QA
 
-#### iii. Review Milestones for v1.1.0 Release
-https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.1.0
+#### iii. v1.1.0 Release before 6/20
 - [x] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
 
 
@@ -71,7 +70,6 @@ https://github.com/Chicago/opengrid/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
 
 ### 5. Other items
-* Release 1.1.0 sometime before 6/20
 * Next round of planning for v1.2.0 on 6/24.
 * Tom to present OG at Amazon Public Sector Summit in DC.
 * Public Engagement
