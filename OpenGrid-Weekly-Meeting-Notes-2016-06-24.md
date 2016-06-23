@@ -17,11 +17,11 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
-  * @tomschenkjr -- Work in Progress
+  * @rladines -- Work in Progress
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
-  * UTurn- Mohan to fix for v1.1.0 release
+  * UTurn- Mohan to fix after v1.1.0 release
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
-  * UTurn- Mohan to fix for v1.1.0 release
+  * UTurn- Mohan to fix after v1.1.0 release
 * Geolocation error on Chrome: "Only secure origins are allowed" [#183](https://github.com/Chicago/opengrid/issues/183)
   * UTurn- Mohan to fix for v1.1.0 release; UTURN to setup a temp email service in AWS to confirm and apply the cert via the Smart Chicago account.  CoC will need to reapply an SSL cert when they eventually move OpenGrid.io to the CoC AWS account.  In the meanwhile, HTTP is now redirected to HTTPS.
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
@@ -29,8 +29,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
   * @rladines to prototype two samples in INT and QA
 
-#### iii. v1.1.0 Release before 6/20
-- [ ] @rladines to prepare release notes and post to https://github.com/Chicago/opengrid/releases 
+#### iii. v1.1.0 Release 
+- [ ] @rladines to prepare release notes and @priya to post to https://github.com/Chicago/opengrid/releases 
 
 
 ### 2. New Items
@@ -50,7 +50,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Add "want to help improve this tool?" link on chicago.opengrid.io, to this github repo [#220](https://github.com/Chicago/opengrid/issues/220) 
 
 #### ii. Effort to move to a single codebase
-- UTurn to do a full push of the items below and then debug issues from there. Will discuss this again after 6/20.
+- Mohan to work on some of the items below the weekend of 6/18 for the v.1.1.0 release.
 * Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
   * @nfspeedypur to push code
 * Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
