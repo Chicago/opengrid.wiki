@@ -49,6 +49,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 ### 2. New Items
 
+#### i. Backlog
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
   * @UTURN to prioritize this for the future.
 * Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
@@ -58,7 +59,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Add context to dataset [#214](https://github.com/Chicago/opengrid/issues/214) 
 * Add way for users to color code their search results [#215](https://github.com/Chicago/opengrid/issues/215) 
 * More accessible language [#216](https://github.com/Chicago/opengrid/issues/216) 
-* Improvements to design in showing selected items [#217](https://github.com/Chicago/opengrid/issues/217) 
 * Time datatype [#218](https://github.com/Chicago/opengrid/issues/218) 
 * Improve user initial experience: help docs and/or "?" button for query bar on right [#219](https://github.com/Chicago/opengrid/issues/219) 
 * Add "want to help improve this tool?" link on chicago.opengrid.io, to this github repo [#220](https://github.com/Chicago/opengrid/issues/220) 
