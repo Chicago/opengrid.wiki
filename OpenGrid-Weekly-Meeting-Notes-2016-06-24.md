@@ -28,8 +28,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @rladines
 * Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
   * @rladines
-* Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
-  * @rladines
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @rladines -- Work in Progress
 * Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)  
