@@ -16,8 +16,6 @@
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-* Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
-  * @rladines -- Work in Progress
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
   * UTurn- Mohan to fix after v1.1.0 release
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
@@ -26,8 +24,24 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * UTurn- Mohan to fix for v1.1.0 release; UTURN to setup a temp email service in AWS to confirm and apply the cert via the Smart Chicago account.  CoC will need to reapply an SSL cert when they eventually move OpenGrid.io to the CoC AWS account.  In the meanwhile, HTTP is now redirected to HTTPS.
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
   * @nfspeedypur
+* Add "tour of site" with small pop-ups and guides [#138](https://github.com/Chicago/opengrid/issues/138)  
+  * @rladines
+* Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
+  * @rladines
+* Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
+  * @rladines
+* Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
+  * @rladines -- Work in Progress
+* Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)  
+  * @rladines 
+* Improvements to design in showing selected items [#217](https://github.com/Chicago/opengrid/issues/217)  
+  * @rladines 
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
   * @rladines to prototype two samples in INT and QA
+* Display all available datasets by default [#221](https://github.com/Chicago/opengrid/issues/221)  
+  * @rladines 
+* Submit and Reset buttons to always show [#222](https://github.com/Chicago/opengrid/issues/222)  
+  * @rladines 
 
 #### iii. v1.1.0 Release 
 - [ ] @rladines to prepare release notes and @priya to post to https://github.com/Chicago/opengrid/releases 
