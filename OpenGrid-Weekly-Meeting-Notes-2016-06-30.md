@@ -16,8 +16,6 @@
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-* Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-  * @nfspeedypur
 * Add "tour of site" with small pop-ups and guides [#138](https://github.com/Chicago/opengrid/issues/138)  
   * @rladines
 * Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
@@ -46,6 +44,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### i. Backlog
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
   * @UTURN to prioritize this for the future.
+* Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
+  * @nfspeedypur
 * Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
   * @nfspeedypur to add to chicago.opengrid.io
 * More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
