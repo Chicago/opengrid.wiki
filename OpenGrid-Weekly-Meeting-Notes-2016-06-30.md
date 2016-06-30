@@ -32,6 +32,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @rladines 
 * Submit and Reset buttons to always show [#222](https://github.com/Chicago/opengrid/issues/222)  
   * @rladines 
+* Add way for users to color code their search results [#215](https://github.com/Chicago/opengrid/issues/215) 
+  * @reve0716
 
 #### iii. v1.1.0 Release 
 * UTurn to discuss if code has been deployed to opengrid.io
@@ -51,7 +53,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
 * Table view arrow disappears on mobile when viewing an open table [#212](https://github.com/Chicago/opengrid/issues/212) 
 * Add context to dataset [#214](https://github.com/Chicago/opengrid/issues/214) 
-* Add way for users to color code their search results [#215](https://github.com/Chicago/opengrid/issues/215) 
 * More accessible language [#216](https://github.com/Chicago/opengrid/issues/216) 
 * Time datatype [#218](https://github.com/Chicago/opengrid/issues/218) 
 * Improve user initial experience: help docs and/or "?" button for query bar on right [#219](https://github.com/Chicago/opengrid/issues/219) 
