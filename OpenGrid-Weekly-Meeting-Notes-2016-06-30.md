@@ -16,7 +16,7 @@
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-* Unable to query arrayss [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)  
+* Unable to query arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)  
   * @rladines & @himaniravella 
 * Add "tour of site" with small pop-ups and guides [#138](https://github.com/Chicago/opengrid/issues/138)  
   * @rladines
