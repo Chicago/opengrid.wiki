@@ -17,7 +17,8 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 * Unable to query arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)  
-  * @rladines & @himaniravella 
+  * @rladines & @himaniravella to discuss when @rladines is back from his holiday after 7/8
+  * Might be a service layer fix OR Build index HTML and figure out gulp build process
 * Add "tour of site" with small pop-ups and guides [#138](https://github.com/Chicago/opengrid/issues/138)  
   * @rladines
 * Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
@@ -39,7 +40,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 #### iii. v1.1.0 Release 
 * UTurn to discuss if code has been deployed to opengrid.io
-
+  * shooting for week fo 7/8
 - [x] @rladines to prepare release notes and @priya to post to https://github.com/Chicago/opengrid/releases 
 
 
@@ -49,9 +50,9 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
   * @UTURN to prioritize this for the future.
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-  * @nfspeedypur
+  * @nfspeedypur to discuss lat/long issue with @willengler
 * Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
-  * @nfspeedypur to add to chicago.opengrid.io
+  * @nfspeedypur to discuss lat/long issue with @willengler
 * More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
 * Table view arrow disappears on mobile when viewing an open table [#212](https://github.com/Chicago/opengrid/issues/212) 
 * Add context to dataset [#214](https://github.com/Chicago/opengrid/issues/214) 
@@ -61,6 +62,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Add "want to help improve this tool?" link on chicago.opengrid.io, to this github repo [#220](https://github.com/Chicago/opengrid/issues/220) 
 
 #### ii. Effort to move to a single codebase
+Work in Progress:
 * Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
   * @nfspeedypur to push code
 * Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
@@ -74,13 +76,15 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
-  * Need to discuss this further.
+cNeed to discuss this further.
  
 ### 3. Review of recent and upcoming  Plenario work
 
 @willengler to discuss
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
+  * Jessie to enable "OR" queries sometime the week of 7/4
+  * Need to revamp the API documentation 
 
 ### 4. Other items
 * Public Engagement
