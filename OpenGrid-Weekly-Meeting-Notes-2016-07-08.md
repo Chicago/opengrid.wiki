@@ -46,22 +46,8 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### iii. v1.1.0 Release 
 * UTurn shooting for 7/8/16
 
-### 2. New Items
-
-#### i. Backlog
-* Make Quick Search not case sensitive [#225](https://github.com/Chicago/opengrid/issues/225)
-* Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
-  * @UTURN to prioritize this for the future.
-* More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
-* Table view arrow disappears on mobile when viewing an open table [#212](https://github.com/Chicago/opengrid/issues/212) 
-* Add context to dataset [#214](https://github.com/Chicago/opengrid/issues/214) 
-* More accessible language [#216](https://github.com/Chicago/opengrid/issues/216) 
-* Time datatype [#218](https://github.com/Chicago/opengrid/issues/218) 
-* Improve user initial experience: help docs and/or "?" button for query bar on right [#219](https://github.com/Chicago/opengrid/issues/219) 
-* Add "want to help improve this tool?" link on chicago.opengrid.io, to this github repo [#220](https://github.com/Chicago/opengrid/issues/220) 
-
-#### ii. Effort to move to a single codebase
--  To be worked on over time:
+#### iv. Effort to move to a single codebase
+To be worked on over time:
 * Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
   * @nfspeedypur to push code
 * Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
@@ -77,6 +63,22 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
   * Need to discuss this further.
  
+
+### 2. New Items
+
+#### i. Backlog
+* Make Quick Search not case sensitive [#225](https://github.com/Chicago/opengrid/issues/225)
+* Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
+  * @UTURN to prioritize this for the future.
+* More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
+* Table view arrow disappears on mobile when viewing an open table [#212](https://github.com/Chicago/opengrid/issues/212) 
+* Add context to dataset [#214](https://github.com/Chicago/opengrid/issues/214) 
+* More accessible language [#216](https://github.com/Chicago/opengrid/issues/216) 
+* Time datatype [#218](https://github.com/Chicago/opengrid/issues/218) 
+* Improve user initial experience: help docs and/or "?" button for query bar on right [#219](https://github.com/Chicago/opengrid/issues/219) 
+* Add "want to help improve this tool?" link on chicago.opengrid.io, to this github repo [#220](https://github.com/Chicago/opengrid/issues/220) 
+
+
 ### 3. Review of recent and upcoming  Plenario work
 
 @willengler to discuss
