@@ -76,7 +76,7 @@ Work in Progress:
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
 * Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
-cNeed to discuss this further.
+Need to discuss this further.
  
 ### 3. Review of recent and upcoming  Plenario work
 
