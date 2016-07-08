@@ -64,10 +64,12 @@ To be worked on over time:
   * Need to discuss this further.
  
 
-### 2. New Items
+### 2. Backlog Items
 
-#### i. Backlog
+#### i. New
 * Make Quick Search not case sensitive [#225](https://github.com/Chicago/opengrid/issues/225)
+
+#### ii. Existing
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
   * @UTURN to prioritize this for the future.
 * More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
