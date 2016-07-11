@@ -405,11 +405,11 @@ photos of a location.
 <p align="center"><b>Figure 8. Advanced Search Screen</b></p>
 
 Sometimes we find that users want to differentiate the data point colors within a dataset. 
-Using food establishments as an example, a user can search for restaurants and food trucks in Chicago, both of data types are listed under the single dataset, Business Licenses, but I want them represented on a map as two different colors. 
-What should I do since I can only add one color per dataset?
+Using food establishments as an example, a user can search for restaurants and food trucks in Chicago, each datatype is listed under the single dataset, Business Licenses. A user may want to represent each type on a map as two different colors. <br>
+What should a user do since there is a one color limitation per  Add a Dataset setup?<br>
 
 Simple, just add the Business Licenses dataset twice and set one with the filter 
-License_description = “Retail Food Establishment” and the other License_description =“Mobile Food License”, and assign each of them a different color. 
+License_description = “Retail Food Establishment” and the other License_description =“Mobile Food License”, and assign each of them a different color. <br>
 In the example below, it shows how the search was applied and how each data type are represented on the grid... Retail Food Establishments are red and Mobile Food Licenses are blue. 
 
 
