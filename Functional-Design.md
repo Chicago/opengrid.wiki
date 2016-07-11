@@ -262,8 +262,8 @@ Layer control <img src="https://github.com/Chicago/opengrid/blob/dev/docs/media/
 
 >##### Functional Requirements Ref: 2.8.1.1-2.8.1.2
 
-> The default map view will display the street base layer. Using the map
-> layer control, an aerial view can be instead selected. See figure
+> The default map view will display the street basemap layer. Using the map
+> layer controls, an aerial view can be selected as well. See figure
 > below.
 
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/image54.jpg)</center>
@@ -388,10 +388,10 @@ photos of a location.
 ### Advanced Search
 
 ##### Functional Requirements Ref: 2.4, 2.10, 2.11-2.12 excluding 2.12.4
-<p>The user should have the ability to enter a combination of search criteria such as selecting and/or creating one or more datasets, adding rule/s or group/s to a dataset.</p>
-<p>The user must be able to customize the color, size and opacity of the resulting points.</p>
+<p>Advanced Search is used to narrow searches by applying a series of different filters. A user has the ability to enter a combination of search criteria such as selecting and/or creating one or more datasets, adding rule/s or group/s to a dataset.</p>
+<p>The user has the ability to customize the color, size and opacity of the resulting points.</p>
 
-<p>To further filter the search results, a geo-spatial filter can be specified by drawing a polygon or selecting one of the pre-defined boundaries by utilizing the “Additional/Geo-spatial Filters feature (see figure below). </p>
+<p>To further filter the search results, a geo-spatial filter can be specified by drawing a polygon or selecting one of the pre-defined boundaries by utilizing the “Additional/Geo-spatial Filters feature (see images below). </p>
 
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine2.jpg) </center>
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine3.jpg)</center>
@@ -400,12 +400,20 @@ photos of a location.
 <p>On the advanced search screen, the user must be able to specify if the query will be auto-refreshed and by what interval in seconds (minimum of 20 seconds, maximum of 600 seconds or 10 minutes.).</p>
 <p>When a query is submitted, the application will display a message when the query execution times out. It will also display a message when the search service returns no data.</p>
 
-<p>Finally, a query can be saved along with the selected options on how the points are displayed and any customizations performed by the user to the tabular view (e.g. column sizes, column arrangement, etc.).</p>
-
 <center>![](https://github.com/Chicago/opengrid/blob/master/docs/media/combine4.jpg) </center>
 
 <p align="center"><b>Figure 8. Advanced Search Screen</b></p>
 
+Sometimes we find that users want to differentiate the data point colors within a dataset. 
+Using food establishments as an example, a user can search for restaurants and food trucks in Chicago, both of data types are listed under the single dataset, Business Licenses, but I want them represented on a map as two different colors. 
+What should I do since I can only add one color per dataset?
+
+Simple, just add the Business Licenses dataset twice and set one with the filter 
+License_description = “Retail Food Establishment” and the other License_description =“Mobile Food License”, and assign each of them a different color. 
+In the example below, it shows how the search was applied and how each data type are represented on the grid... Retail Food Establishments are red and Mobile Food Licenses are blue. 
+
+
+<center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/BLexample.jpg)</center>
 
 ### Saved Queries
 
@@ -438,7 +446,7 @@ saved along with the search criteria. See also Section 4.3.2 on what
 user options are saved.
 <br>
 <br>
-Recently saved queries can also be opened from the Build query tab.
+Recently saved queries can also be opened from the Manage Queries link located within the Advanced Search Panel.
 Selecting a specific query from the Load Saved Query dropdown will load
 the saved query. At this point the user can choose to submit the query
 as-is or update the query definition to add more datasets or change the
