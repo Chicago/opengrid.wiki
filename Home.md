@@ -2,7 +2,16 @@ These pages describe the vision and planning for the OpenGrid project. For insta
 
 ## Weekly Meetings
 
-You can join the weekly developer team calls starting at 1:00pm Central Time at (563) 999-2090  Access Code: 744306
+You can join the weekly developer team calls starting at 1:00pm Central Time each Friday at the info below.
+
+```
+1. Dial into the conference:
+   Dial-in Number: (563) 999-2090 - United States
+   Access Code: 744306
+
+2. Join online meeting:
+join.freeconferencecall.com/opengrid 
+```
 
 Meeting notes from weekly developer meetings are available on the right sidebar.
 
