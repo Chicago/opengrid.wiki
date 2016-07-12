@@ -2,9 +2,10 @@ These pages describe the vision and planning for the OpenGrid project. For insta
 
 ## Weekly Meetings
 
+You can join the weekly developer team calls starting at 1:00pm Central Time at (563) 999-2090  Access Code: 744306
+
 Meeting notes from weekly developer meetings are available on the right sidebar.
 
-Beginning July 8th, the public and developers calls will be available to the public. Call-in details will be posted here on July 5th.
 
 ## Editing the wiki
 Here are some general guidelines on editing this wiki:
