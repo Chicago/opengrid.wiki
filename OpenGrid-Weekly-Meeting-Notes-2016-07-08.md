@@ -68,9 +68,6 @@ To be worked on over time:
 ### 2. Backlog Items
 
 #### i. New
-* Natural Language Processing Suggestions [#227](https://github.com/Chicago/opengrid/issues/227)
-* Date inconsistency - filter not working [#226](https://github.com/Chicago/opengrid/issues/226)
-  * @nfspeedypur 
 * Make Quick Search not case sensitive [#225](https://github.com/Chicago/opengrid/issues/225)
 
 #### ii. Existing
