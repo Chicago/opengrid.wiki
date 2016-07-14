@@ -89,9 +89,6 @@ To be worked on over time:
 
 @willengler to discuss
 
-* Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
-  * @Jessie will enable this sometime the week of 7/4.
-* Revamp of API doc by end of 7/11/16.
 
 ### 4. Other items
 * Public Engagement
