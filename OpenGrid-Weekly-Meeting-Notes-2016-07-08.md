@@ -17,15 +17,16 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 * Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
-  * @rladines
-  * Peter Raber from OEMC likes MapBox, Hydda.Full, and OpenStreetMap.BlackandWhite.  He found Thunderforest and CartoDB to be too light.  He is asking if it is possible if the user could choose between color map, B&W map, and an aerial map.
-  * Need to look into possible licensing issues for MapBox
+  * @rladines 
+  * Peter Raber from OEMC likes MapBox, Hydda.Full, and OpenStreetMap.BlackandWhite.  He found Thunderforest and CartoDB 
+to be too light.  He is asking if it is possible if the user could choose between color map, B&W map, and an aerial map.
+  * Team decided that we won't implement BlackandWhite and @tomschenkjr to look into licensing costs
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-  * @nfspeedypur discussed lat/long issue with @willengler.  This may go with the v1.1.0 release--need to confirm.
+  * @nfspeedypur to look into the issue with draw map extent.  This currently works in AMI, but it may have gotten lost in the Smart Chicago Branch.  Looking to get this corrected for the v1.1.0 release.
 * Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
-  * @nfspeedypur; same lat/long issues as [#202](https://github.com/Chicago/opengrid/issues/202).  This may go with the v1.1.0 release--need to confirm.
+  * @nfspeedypur; same lat/long issues as [#202](https://github.com/Chicago/opengrid/issues/202).  
 * Unable to query arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)  
-  * @rladines & @himaniravella 
+  * @rladines to work with @himaniravella on the effort and to see if this could go with v1.2.0.  Mostly UI related work.
 * Add "tour of site" with small pop-ups and guides [#138](https://github.com/Chicago/opengrid/issues/138)  
   * @rladines
 * Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
@@ -44,7 +45,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @reve0716
 
 #### iii. v1.1.0 Release 
-* UTurn shooting for 7/8/16
+* UTurn shooting for 7/11/16
 
 #### iv. Effort to move to a single codebase
 To be worked on over time:
@@ -67,6 +68,9 @@ To be worked on over time:
 ### 2. Backlog Items
 
 #### i. New
+* Natural Language Processing Suggestions [#227](https://github.com/Chicago/opengrid/issues/227)
+* Date inconsistency - filter not working [#226](https://github.com/Chicago/opengrid/issues/226)
+  * @nfspeedypur 
 * Make Quick Search not case sensitive [#225](https://github.com/Chicago/opengrid/issues/225)
 
 #### ii. Existing
@@ -87,7 +91,7 @@ To be worked on over time:
 
 * Now will work on quick fixes instead of big ticket items.  For example, "or" vs "and" column filters; most common values in table for Filtered searches. [#197](https://github.com/Chicago/opengrid/issues/197)
   * @Jessie will enable this sometime the week of 7/4.
-* Revamp of API doc
+* Revamp of API doc by end of 7/11/16.
 
 ### 4. Other items
 * Public Engagement
