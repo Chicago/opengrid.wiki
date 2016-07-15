@@ -22,7 +22,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 to be too light.  He is asking if it is possible if the user could choose between color map, B&W map, and an aerial map.
   * Team decided that we won't implement BlackandWhite and @tomschenkjr to look into licensing costs
 * Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
-  * @nfspeedypur to look into the issue with draw map extent.  This currently works in AMI, but it may have gotten lost in the Smart Chicago Branch.  Looking to get this corrected for the v1.1.0 release.
+  * @nfspeedypur to look into the issue with draw map extent.  This currently works in AMI, investigating this in the Smart Chicago Branch.  Looking to get this corrected for the v1.1.0 release.
 * Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
   * @nfspeedypur; same lat/long issues as [#202](https://github.com/Chicago/opengrid/issues/202).  
 * Unable to query arrays [#7](https://github.com/Chicago/opengrid-svc-template/issues/7)  
