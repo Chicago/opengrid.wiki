@@ -68,7 +68,7 @@ to be too light.  He is asking if it is possible if the user could choose betwee
 
 #### iii.  Review 'Ready' and 'In Progress' OpenGrid issues
 * Date inconsistency - filter not working [#226](https://github.com/Chicago/opengrid/issues/226)
-  * @nfspeedypur 
+  * @nfspeedypur ---FIXED
 * Typo - Commonly User Query [#230](https://github.com/Chicago/opengrid/issues/230)
   * @nfspeedypur 
 
