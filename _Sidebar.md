@@ -1,4 +1,5 @@
 ### Weekly meeting notes
+* [2016-07-29](https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes-2016-07-29)
 * [2016-07-22](https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes-2016-07-22)
 * [2016-07-15](https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes-2016-07-15)
 * [2016-07-08](https://github.com/Chicago/opengrid/wiki/OpenGrid-Weekly-Meeting-Notes-2016-07-08)
