@@ -21,18 +21,16 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @rladines 
 * Dynamic Legend [#157](https://github.com/Chicago/opengrid/issues/157)  
   * @rladines 
-* Trim space above Color and Opacity Options [#234](https://github.com/Chicago/opengrid/issues/234) 
+* Trim space above Color and Opacity Options [#234](https://github.com/Chicago/opengrid/issues/234)--In progress 
   * @rladines  
-* Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
+* Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)--lower priority, remove from v1.2.0 milestone.  
   * @rladines
 * Add "tour of site" with small pop-ups and guides [#138](https://github.com/Chicago/opengrid/issues/138)  
   * @rladines
 * Unable to query arrays [#235](https://github.com/Chicago/opengrid/issues/235)   
   * @rladines to work with @himaniravella on the effort and to see if this could go with v1.2.0.  Mostly UI related work.
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
-  * @rladines
-* Add way for users to color code their search results [#215](https://github.com/Chicago/opengrid/issues/215) 
-  * @reve0716
+  * @himani to work with @tomschenkjr
 
 ### 2. Review of recent and upcoming UTurn Work 
 
