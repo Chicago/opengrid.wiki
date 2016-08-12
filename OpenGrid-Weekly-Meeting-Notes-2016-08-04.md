@@ -17,30 +17,30 @@
 See the Kanban board at https://waffle.io/Chicago/opengrid
 * Relative time [#237](https://github.com/Chicago/opengrid/issues/237)
   * @rladines 
-* Base Map [#204](https://github.com/Chicago/opengrid/issues/204)
+* Base Map [#204](https://github.com/Chicago/opengrid/issues/204)--COMPLETE, in Alpha
   * @rladines 
   * Peter Raber from OEMC likes MapBox, Hydda.Full, and OpenStreetMap.BlackandWhite.  He found Thunderforest and CartoDB 
 to be too light.  He is asking if it is possible if the user could choose between color map, B&W map, and an aerial map.
   * Team decided that we won't implement BlackandWhite and @tomschenkjr to look into licensing costs
-* Map Extent by Default [#223](https://github.com/Chicago/opengrid/issues/223)
+* Map Extent by Default [#223](https://github.com/Chicago/opengrid/issues/223)--COMPLETE, in Alpha
   * @rladines 
-* Submit and Reset buttons to always show [#222](https://github.com/Chicago/opengrid/issues/222)  
+* Submit and Reset buttons to always show [#222](https://github.com/Chicago/opengrid/issues/222)--COMPLETE, in Alpha
   * @rladines
-* Display all available datasets by default [#221](https://github.com/Chicago/opengrid/issues/221)  
+* Display all available datasets by default [#221](https://github.com/Chicago/opengrid/issues/221)--COMPLETE, in Alpha  
   * @rladines 
-* Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)  
+* Map icons are inaccessible on desktop version [#177](https://github.com/Chicago/opengrid/issues/177)--COMPLETE, in Alpha  
   * @rladines 
 * Make grid view more prominent[#224](https://github.com/Chicago/opengrid/issues/224)  
   * @rladines 
 * Dynamic Legend [#157](https://github.com/Chicago/opengrid/issues/157)  
   * @rladines 
-* More accessible language [#216](https://github.com/Chicago/opengrid/issues/216) 
+* More accessible language [#216](https://github.com/Chicago/opengrid/issues/216)--COMPLETE, in Alpha 
   * @rladines 
 * Trim space above Color and Opacity Options [#234](https://github.com/Chicago/opengrid/issues/234) 
   * @rladines 
-* Retract Advanced Search Pane after executing Query [#232](https://github.com/Chicago/opengrid/issues/232) 
+* Retract Advanced Search Pane after executing Query [#232](https://github.com/Chicago/opengrid/issues/232)--COMPLETE, in Alpha 
   * @rladines 
-* Improvements to design in showing selected items [#217](https://github.com/Chicago/opengrid/issues/217)  
+* Improvements to design in showing selected items [#217](https://github.com/Chicago/opengrid/issues/217)--COMPLETE, in Alpha  
   * @rladines 
 * Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)  
   * @rladines
