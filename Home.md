@@ -1,4 +1,4 @@
-These pages describe the vision and planning for the OpenGrid project. For installation and user documents, see the [OpenGrid documentation](https://opengrid.readthedocs.org).
+These pages describe the vision and planning for the OpenGrid project. For installation and user documents, see the [OpenGrid documentation](https://opengrid.readthedocs.org) and [roadmap](https://github.com/Chicago/opengrid/wiki/Roadmap:-OpenGrid).
 
 ## Weekly Meetings
 
