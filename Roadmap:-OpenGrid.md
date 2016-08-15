@@ -35,11 +35,10 @@ This release will focus more on usability based on results from CUT Group testin
 - Improvements to design in showing selected items
 
 ### Development focus for OpenGrid v1.3.0
-<<Insert Description here>>
+TBD
 - Ability to Query Arrays 
 
 ### Development focus for OpenGrid v1.4.0
-<<<Insert Description here>>
-
+TBD
 - Allow maps to be printable
 - Support bubbles on map to represent the volume of an instance
