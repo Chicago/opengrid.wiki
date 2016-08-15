@@ -1,4 +1,4 @@
-This document describe the goals, vision, and direction of OpenGrid.  With limited resources it is critically important that we focus our efforts in a disciplined manner. We simply can't do everything at once.
+This document describes the goals, vision, and direction of OpenGrid.  With limited resources it is critically important that we focus our efforts in a disciplined manner. We simply can't do everything at once.
 
 To provide direction and focus to the project, the core OpenGrid Team (EKI and City of Chicago) have started to meet about every six weeks to plan and retrospect for future and past releases respectively.  The goal is to plan for the next sprint midway through the current sprint (e.g. if we are in the middle of dev period for v1.1.0, we will plan for v1.2.0).  Each planning meeting will result in this document being updated with a roadmap for each release.
 
