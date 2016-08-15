@@ -1,1 +1,1 @@
-<div align="center"><a href="http://creativecommons.org/licenses/by/4.0/"><img src="http://mirrors.creativecommons.org/presskit/cc.primary.srr.gif"></a></div>
+<div align="center">&copy; 2016 <a href="www.cityofchicago.org">City of Chicago</a> and licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>.</div>
