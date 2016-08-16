@@ -90,7 +90,8 @@ None
 
 @willengler to discuss
 
-* Increase in result limit
+* Feature freeze on Plenar.io; focusing more on Array of Things
+* metadata on Plenar,io API
 
 ### 5. Other items
 * Public Engagement
