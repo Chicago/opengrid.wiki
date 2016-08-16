@@ -19,8 +19,6 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
   * @rladines 
 * Trim space above Color and Opacity Options [#234](https://github.com/Chicago/opengrid/issues/234)--In progress 
   * @rladines  
-* Display message to refine query if more than max [#156](https://github.com/Chicago/opengrid/issues/156)--lower priority, remove from v1.2.0 milestone.  
-  * @rladines
 * Unable to query arrays [#235](https://github.com/Chicago/opengrid/issues/235)   
   * @rladines to work with @himaniravella on the effort and to see if this could go with v1.2.0.  Mostly UI related work.
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
