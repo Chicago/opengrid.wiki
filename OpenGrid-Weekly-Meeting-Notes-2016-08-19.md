@@ -87,3 +87,4 @@ To be worked on over time:
 ### 5. Other items
 * Public Engagement
   * OpenGrid working group at www.chihacknight.org
+* v1.3.0 planning
