@@ -37,9 +37,9 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 #### i. Issues detected after v1.1.0 release
 * Chicago.Opengrid.io should allow for "between" for date fields [#236](https://github.com/Chicago/opengrid/issues/236)
 * Default colors look off - OpenGrid 1.1.0 in Chicago,opengrid.io [#228](https://github.com/Chicago/opengrid/issues/228)
-* Environmental Permits, Environmental Inspections not displaying correctly [#202](https://github.com/Chicago/opengrid/issues/202)
+* Environmental Permits, Environmental Inspections not displaying correctly [#202]-- FIXED(https://github.com/Chicago/opengrid/issues/202)
   * @nfspeedypur to look into the issue with draw map extent.  This currently works in AMI, investigating this in the Smart Chicago Branch. 
-* Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) 
+* Relocated Vehicles [#208](https://github.com/Chicago/opengrid/issues/208) -- FIXED
   * @nfspeedypur; same lat/long issues as [#202](https://github.com/Chicago/opengrid/issues/202).  
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
 * Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
