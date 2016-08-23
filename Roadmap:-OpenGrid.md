@@ -26,7 +26,6 @@ This release will focus more on usability based on results from CUT Group testin
 - Support queries with relative time
 - Basemap update to use MapBox
 - Zoom to Map Extent by default
-- Improve Quick Search to display multiple quick search results.  Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.
 - Submit and Reset buttons to appear as a footer on the page so that the user does not need to scroll down to click on those options.
 - Display all datasets by default upon opening OpenGrid
 - Move the map icons for layers and distance so that they are not covered by the Advanced Search Panel
@@ -35,8 +34,11 @@ This release will focus more on usability based on results from CUT Group testin
 - Improvements to design in showing selected items
 
 ### Development focus for OpenGrid v1.3.0
-TBD
-- Ability to Query Arrays 
+The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)?  Additional milestones include:
+
+- The Ability to Query Arrays 
+- Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in)
+- Improve Quick Search to display multiple quick search results.  Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.
 
 ### Development focus for OpenGrid v1.4.0
 TBD
