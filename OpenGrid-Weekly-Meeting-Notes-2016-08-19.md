@@ -15,12 +15,10 @@
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.2.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
-* Relative time [#237](https://github.com/Chicago/opengrid/issues/237)
+* Relative time [#237](https://github.com/Chicago/opengrid/issues/237)--COMPLETE 
   * @rladines 
-* Trim space above Color and Opacity Options [#234](https://github.com/Chicago/opengrid/issues/234)--In progress 
+* Trim space above Color and Opacity Options [#234](https://github.com/Chicago/opengrid/issues/234)--COMPLETE 
   * @rladines  
-* Unable to query arrays [#235](https://github.com/Chicago/opengrid/issues/235)   
-  * @rladines to work with @himaniravella on the effort and to see if this could go with v1.2.0.  Mostly UI related work.
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @himani to work with @tomschenkjr
 
@@ -82,7 +80,7 @@ To be worked on over time:
 @willengler to discuss
 
 * Feature freeze on Plenar.io; focusing more on Array of Things
-* metadata on Plenar,io API
+* metadata on Plenar.io API
 
 ### 5. Other items
 * Public Engagement
