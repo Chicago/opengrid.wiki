@@ -19,6 +19,14 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @himani to work with @tomschenkjr
 
+#### iii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
+The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)? Additional milestones include:
+
+* The Ability to Query Arrays[#235](https://github.com/Chicago/opengrid/issues/235)
+* Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in) [#106](https://github.com/Chicago/opengrid/issues/106)
+* Improve Quick Search to display multiple quick search results. Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.[#233](https://github.com/Chicago/opengrid/issues/233)
+
+
 ### 2. Review of recent and upcoming UTurn Work 
 
 #### i. Issues detected after v1.1.0 release
