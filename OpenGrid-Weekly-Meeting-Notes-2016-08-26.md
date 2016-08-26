@@ -25,7 +25,8 @@ The focus of this release will be to research the feasibility of more responsive
 * The Ability to Query Arrays[#235](https://github.com/Chicago/opengrid/issues/235)
 * Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in) [#106](https://github.com/Chicago/opengrid/issues/106)
 * Improve Quick Search to display multiple quick search results. Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.[#233](https://github.com/Chicago/opengrid/issues/233)
-
+* More responsive filtering on map[#210](https://github.com/Chicago/opengrid/issues/210)
+* Map marker is counted as "1 record"[#209](https://github.com/Chicago/opengrid/issues/209)
 
 ### 2. Review of recent and upcoming UTurn Work 
 
