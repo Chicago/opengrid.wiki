@@ -33,7 +33,6 @@ The focus of this release will be to research the feasibility of more responsive
 * Chicago.Opengrid.io should allow for "between" for date fields [#236](https://github.com/Chicago/opengrid/issues/236)
 * Default colors look off - OpenGrid 1.1.0 in Chicago,opengrid.io [#228](https://github.com/Chicago/opengrid/issues/228)
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
-* Mobile>Android>Advanced Search Appears and then disappears [#188](https://github.com/Chicago/opengrid/issues/188)
 
 #### ii.  Review 'Ready' and 'In Progress' OpenGrid issues
 * Typo - Commonly User Query [#230](https://github.com/Chicago/opengrid/issues/230)
@@ -53,9 +52,7 @@ To be worked on over time:
   * @UTURN to investigate if managed and Saved Queries are tied to the login flag
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
-* Backend Service End Point [#200](https://github.com/Chicago/opengrid/issues/200)
-  * Need to discuss this further.
- 
+
 
 ### 3. Backlog Items
 
@@ -63,14 +60,12 @@ To be worked on over time:
 None
 
 #### ii. Existing
-* Use docs.opengrid.io to host documentation [#238](https://github.com/Chicago/opengrid/issues/238)
 * Support Bubbles on Map [#239](https://github.com/Chicago/opengrid/issues/239)
 * Printable Maps [#240](https://github.com/Chicago/opengrid/issues/240)
 * Some of the API documentation is difficult to read [#241](https://github.com/Chicago/opengrid/issues/241)
 * Query -- "Street Cleaning This/Next Week" [#231](https://github.com/Chicago/opengrid/issues/231)
 * Query -- "Nearby Goods and Services [#229](https://github.com/Chicago/opengrid/issues/229)
 * Natural Language Processing Suggestions [#227](https://github.com/Chicago/opengrid/issues/227)
-* Make Quick Search not case sensitive [#225](https://github.com/Chicago/opengrid/issues/225)
 * Use simpler naming conventions for chicago.opengrid.io [#192](https://github.com/Chicago/opengrid/issues/192)
   * @UTURN to prioritize this for the future.
 * More responsive filtering on map [#210](https://github.com/Chicago/opengrid/issues/210) 
