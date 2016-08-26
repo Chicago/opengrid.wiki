@@ -38,6 +38,8 @@ The focus of this release will be to research the feasibility of more responsive
 #### ii.  Review 'Ready' and 'In Progress' OpenGrid issues
 * Typo - Commonly User Query [#230](https://github.com/Chicago/opengrid/issues/230)
   * @nfspeedypur 
+* Plenar.io to support OR filters [#197](https://github.com/Chicago/opengrid/issues/197)
+  * @nfspeedypur 
 
 #### iii. Effort to move to a single codebase
 To be worked on over time:
