@@ -15,7 +15,7 @@
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.2.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
-* Retro-fit of WindyGrid 1.2.0 changes back to OpenGrid is in progress. Shooting for end-of-day 9/7/16
+* Retro-fit of WindyGrid 2.2.0 (OG 1.2.0)changes back to OpenGrid is in progress. Shooting for end-of-day 9/7/16
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @himani to work with @tomschenkjr
 
