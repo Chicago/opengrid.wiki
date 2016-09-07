@@ -1,1 +1,1 @@
-<div align="center">&copy; 2016 <a href="www.cityofchicago.org">City of Chicago</a> and licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>.</div>
+OpenGrid documentation is <div align="center">&copy; 2016 <a href="www.cityofchicago.org">City of Chicago</a> and licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>.</div>
