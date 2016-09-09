@@ -11,11 +11,11 @@
 
 #### i. Review existing OpenGrid pull requests 
 
-*	None.
+* Milestone v1.2.0 merged into dev branch [#244](https://github.com/Chicago/opengrid/issues/244)--DONE
+* @tomschenkjr to review the latest dev commits and then @rdladines can initiate a pull request into master. 
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.2.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
-* Retro-fit of WindyGrid 2.2.0 (OG 1.2.0)changes back to OpenGrid is in progress. Shooting for end-of-day 9/7/16
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @himani to work with @tomschenkjr
 
@@ -56,7 +56,8 @@ To be worked on over time as a part of a milestone
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
 
-#### iv.Planning to launch next version on AMI Tuesday 9/6 or Wednesday 9/7
+#### iv. OpenGrid for Smart Cities V.2 is now available in the AWS Marketplace
+
 
 ### 3. Backlog Items
 
