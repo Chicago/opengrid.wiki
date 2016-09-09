@@ -14,7 +14,7 @@
 * Milestone v1.2.0 merged into dev branch [#244](https://github.com/Chicago/opengrid/issues/244)--DONE
 * @tomschenkjr to review the latest dev commits and then @rdladines can initiate a pull request into master. 
 
-#### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.2.0
+#### ii. Review 'Ready' and 'In Progress' OpenGrid issues
 See the Kanban board at https://waffle.io/Chicago/opengrid
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)  
   * @himani to work with @tomschenkjr
