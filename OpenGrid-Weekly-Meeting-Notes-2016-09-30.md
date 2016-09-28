@@ -30,10 +30,10 @@ The focus of this release will be to research the feasibility of more responsive
 ### 2. Review of recent and upcoming UTurn Work 
 
 #### i.  Review 'Ready' and 'In Progress' OpenGrid issues
-* Chicago.Opengrid.io should allow for "between" for date fields [#236](https://github.com/Chicago/opengrid/issues/236)
-* Default colors look off - OpenGrid 1.1.0 in Chicago,opengrid.io [#228](https://github.com/Chicago/opengrid/issues/228)
+* Chicago.Opengrid.io should allow for "between" for date fields [#236](https://github.com/Chicago/opengrid/issues/236) --COMPLETE
+* Default colors look off - OpenGrid 1.1.0 in Chicago,opengrid.io [#228](https://github.com/Chicago/opengrid/issues/228) --COMPLETE
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
-* Typo - Commonly User Query [#230](https://github.com/Chicago/opengrid/issues/230)
+* Typo - Commonly User Query [#230](https://github.com/Chicago/opengrid/issues/230)--COMPLETE
   * @nfspeedypur 
 * Plenar.io to support OR filters [#197](https://github.com/Chicago/opengrid/issues/197)
   * @nfspeedypur 
@@ -53,7 +53,7 @@ To be worked on over time as a part of a milestone
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
 
-#### iii. OpenGrid for Smart Cities V.2 is now available in the AWS Marketplace.  Promo week of 9/12.
+#### iii. OpenGrid v 1.2.0 Released to Chicago.opengrid.io
 
 ### 3. Backlog Items
 
