@@ -31,7 +31,7 @@ The focus of this release will be to research the feasibility of more responsive
 
 #### i.  Review 'Ready' and 'In Progress' OpenGrid issues
 * Chicago.Opengrid.io should allow for "between" for date fields [#236](https://github.com/Chicago/opengrid/issues/236) --COMPLETE
-* Default colors look off - OpenGrid 1.1.0 in Chicago,opengrid.io [#228](https://github.com/Chicago/opengrid/issues/228) --COMPLETE
+* Default colors look off - OpenGrid 1.1.0 in Chicago,opengrid.io [#228](https://github.com/Chicago/opengrid/issues/228)
 * Mobile>Advanced Search does not open on First try [#184](https://github.com/Chicago/opengrid/issues/184)
 * Typo - Commonly User Query [#230](https://github.com/Chicago/opengrid/issues/230)--COMPLETE
   * @nfspeedypur 
