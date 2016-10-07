@@ -10,7 +10,7 @@
 ### 1. Review of existing work
 
 #### i. Review existing OpenGrid pull requests 
-* None
+* Plenario Changes [251](https://github.com/Chicago/opengrid/issues/251)
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
@@ -29,7 +29,7 @@ The focus of this release will be to research the feasibility of more responsive
 
 ### 2. Review of recent and upcoming UTurn Work 
 
-#### i. Items in Progress
+#### i. Review 'Ready' and 'In Progress' OpenGrid issues
 * Auto-Refresh not fully appearing on Mobile Devices [#250](https://github.com/Chicago/opengrid/issues/250)---Must fix by 10/14
 * Make List of available datasets scrollable [#249](https://github.com/Chicago/opengrid/issues/249) --- Must fix by 10/14
 
