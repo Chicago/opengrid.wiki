@@ -49,7 +49,7 @@ To be worked on over time as a part of a milestone
 ### 3. Backlog Items
 
 #### i. New
-* Auto-Refresh not fully appearing on Mobile Devices [#250](https://github.com/Chicago/opengrid/issues/250)
+* Auto-Refresh not fully appearing on Mobile Devices [#250](https://github.com/Chicago/opengrid/issues/250)---Must fix by 10/14
 * Make List of available datasets scrollable [#249](https://github.com/Chicago/opengrid/issues/249) --- Must fix by 10/14
 
 #### ii. [Existing] (https://waffle.io/Chicago/opengrid)
