@@ -50,8 +50,9 @@ To be worked on over time as a part of a milestone
 
 #### i. New
 * Auto-Refresh not fully appearing on Mobile Devices [#250](https://github.com/Chicago/opengrid/issues/250)---Must fix by 10/14
+  * @UTURN
 * Make List of available datasets scrollable [#249](https://github.com/Chicago/opengrid/issues/249) --- Must fix by 10/14
-
+  * @UTURN
 #### ii. [Existing] (https://waffle.io/Chicago/opengrid)
 
 * Make Relative Time Inclusive [#243](https://github.com/Chicago/opengrid/issues/243)
@@ -75,10 +76,8 @@ To be worked on over time as a part of a milestone
 
 @willengler to discuss
 
-* Feature freeze on Plenar.io; focusing more on Array of Things
-* metadata on Plenar.io API
 
 ### 5. Other items
 * Public Engagement
   * OpenGrid working group at www.chihacknight.org
-* Planning for next milestone 10/7
+* Planning for next milestone 10/17
