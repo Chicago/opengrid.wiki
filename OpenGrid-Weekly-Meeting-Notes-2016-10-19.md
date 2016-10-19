@@ -10,7 +10,7 @@
 ### 1. Review of existing work
 
 #### i. Review existing OpenGrid pull requests 
-* Plenario Changes [251](https://github.com/Chicago/opengrid/issues/251)
+* Plenario Changes [#251](https://github.com/Chicago/opengrid/issues/251)
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
@@ -18,7 +18,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)? Additional milestones include:
 
 
-* Regression testing issue[248](https://github.com/Chicago/opengrid/issues/248)
+* Regression testing issue[#248](https://github.com/Chicago/opengrid/issues/248)
 * Heat Maps removed when map is moved[#247](https://github.com/Chicago/opengrid/issues/247)
 * The Ability to Query Arrays[#235](https://github.com/Chicago/opengrid/issues/235)
 * Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in) [#106](https://github.com/Chicago/opengrid/issues/106)-- In Progress
@@ -28,10 +28,10 @@ The focus of this release will be to research the feasibility of more responsive
 * Integrate OpenGrid builds with Coverity Scan [#165](https://github.com/Chicago/opengrid/issues/165)
 
 #### iii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0
-* Shareable Queries [115](https://github.com/Chicago/opengrid/issues/115)
-* View data as a time series[252](https://github.com/Chicago/opengrid/issues/252)
-* Printable Maps[240](https://github.com/Chicago/opengrid/issues/240)
-* Support Bubbles on Map [239](https://github.com/Chicago/opengrid/issues/239)
+* Shareable Queries [#115](https://github.com/Chicago/opengrid/issues/115)
+* View data as a time series[#252](https://github.com/Chicago/opengrid/issues/252)
+* Printable Maps[#240](https://github.com/Chicago/opengrid/issues/240)
+* Support Bubbles on Map [#239](https://github.com/Chicago/opengrid/issues/239)
 
 ### 2. Review of recent and upcoming UTurn Work 
 
