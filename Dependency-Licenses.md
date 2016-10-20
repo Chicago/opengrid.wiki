@@ -25,17 +25,19 @@ Enter license information below:
 * [leaflet](http://leafletjs.com/) - MIT License
   * [leaflet-EasyButton](https://github.com/CliffCloud/Leaflet.EasyButton) - MIT License
   * [easri-leaflet](https://github.com/Esri/esri-leaflet) - Apache License 2.0 
+  * [esri-leaflet-renderers](https://github.com/Esri/esri-leaflet-renderers) - Apache License 2.0 
   * [leaflet-locatecontrol](https://github.com/domoritz/leaflet-locatecontrol) - MIT License
   * [leaflet.ZoomBox](https://github.com/consbio/Leaflet.ZoomBox) - ISC License
   * [Leaflet.draw](https://github.com/Leaflet/Leaflet.draw) - MIT License
   * [Leaflet.fullscreen](https://github.com/Leaflet/Leaflet.fullscreen) - BSD License
-  * [Leaflet.groupedlayercontrol](https://github.com/ismyrnow/Leaflet.groupedlayercontrol) - MIT License
+  * [Leaflet.StyledLayerControl](https://github.com/davicustodio/Leaflet.StyledLayerControl) - [Creative Commons Attribution 3.0](http://creativecommons.org/licenses/by/3.0)
   * [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat) - BSD License
   * [leaflet-measure](https://github.com/ljagis/leaflet-measure) - MIT License
   * [leaflet-pip](https://github.com/mapbox/leaflet-pip) - Unlicense
 * [Login Image](https://www.flickr.com/photos/aku-ma/5232482717/) - [Creative Commons Attribution-NonCommercial 2.0 Generic](https://creativecommons.org/licenses/by-nc/2.0/) by Lucho Molina
 * [moment](https://github.com/moment/moment/) - MIT License
 * [Respond.js](https://github.com/scottjehl/Respond) - MIT License
+* [Chrono.js](https://github.com/wanasit/chrono) - MIT License
 
 ## gh-pages
 * [Monitor by Nicolas Vicent](https://thenounproject.com/search/?q=computer&i=91140) - CC BY 3.0 US
