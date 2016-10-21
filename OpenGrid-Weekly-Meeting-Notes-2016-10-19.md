@@ -10,7 +10,9 @@
 ### 1. Review of existing work
 
 #### i. Review existing OpenGrid pull requests 
-* Plenario Changes [#251](https://github.com/Chicago/opengrid/issues/251)
+* Plenario Changes [#251](https://github.com/Chicago/opengrid/issues/251) --- need UTURN to sign CLA
+* Need a pull request for [#249](https://github.com/Chicago/opengrid/issues/249) and [#250](https://github.com/Chicago/opengrid/issues/250)
+
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
