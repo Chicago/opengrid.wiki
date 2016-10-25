@@ -10,7 +10,7 @@
 ### 1. Review of existing work
 
 #### i. Review existing OpenGrid pull requests 
-* Plenario Changes [#251](https://github.com/Chicago/opengrid/issues/251) --- need UTURN to sign CLA
+* Plenario Changes [#251](https://github.com/Chicago/opengrid/issues/251)
 * Need a pull request for [#249](https://github.com/Chicago/opengrid/issues/249) and [#250](https://github.com/Chicago/opengrid/issues/250)
 
 
