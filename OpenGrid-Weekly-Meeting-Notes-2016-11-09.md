@@ -17,13 +17,13 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)? Additional milestones include:
 
-* Quick Search Markers do not appear in INT[#255](https://github.com/Chicago/opengrid/issues/255)--Ready for retest
 * Searches near 'Me' and 'marker' are not working[#257](https://github.com/Chicago/opengrid/issues/257)--Ready for retest
 * To Large of an Area message when running a search [#259](https://github.com/Chicago/opengrid/issues/259)--@rladies to review, may be an issue when we turn on geo-spatial filtering.
 
 * Heat Maps removed when map is moved[#247](https://github.com/Chicago/opengrid/issues/247)---need Tom and Regina's feedback.
 * Improve Quick Search to display multiple quick search results. Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.[#233](https://github.com/Chicago/opengrid/issues/233) -- Need to prioritize this again
 
+* Quick Search Markers do not appear in INT[#255](https://github.com/Chicago/opengrid/issues/255)-- Complete
 * Regression testing issue[#248](https://github.com/Chicago/opengrid/issues/248)-- Complete
 * Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in) [#106](https://github.com/Chicago/opengrid/issues/106)-- Complete
 * More responsive filtering on map[#210](https://github.com/Chicago/opengrid/issues/210)-- Complete
