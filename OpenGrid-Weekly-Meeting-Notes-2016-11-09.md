@@ -16,20 +16,22 @@ None
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
 The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)? Additional milestones include:
-* Heat Map appears below dots [#266](https://github.com/Chicago/opengrid/issues/266)
+
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263)
 * Update documentation for v1.3.0  [#262](https://github.com/Chicago/opengrid/issues/262)
 * Update API Documentation for Query Resource due to switch to POST [#261](https://github.com/Chicago/opengrid/issues/261)
-* Too Large of an Area message when running a search [#259](https://github.com/Chicago/opengrid/issues/259)--@rladines to review, may be an issue when we turn on geo-spatial filtering.
+
 
 * Improve Quick Search to display multiple quick search results. Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.[#233](https://github.com/Chicago/opengrid/issues/233) -- Tom to review and prioritize if needed.
 
+* Too Large of an Area message when running a search [#259](https://github.com/Chicago/opengrid/issues/259)--Complete
+* Heat Map appears below dots [#266](https://github.com/Chicago/opengrid/issues/266)--Complete
 * Searches near 'Me' and 'marker' are not working[#257](https://github.com/Chicago/opengrid/issues/257)--Complete
 * Quick Search Markers do not appear in INT[#255](https://github.com/Chicago/opengrid/issues/255)-- Complete
 * Regression testing issue[#248](https://github.com/Chicago/opengrid/issues/248)-- Complete
 * Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in) [#106](https://github.com/Chicago/opengrid/issues/106)-- Complete
 * More responsive filtering on map[#210](https://github.com/Chicago/opengrid/issues/210)-- Complete
-* Relative Time Documentation [#242](https://github.com/Chicago/opengrid/issues/242)
+* Relative Time Documentation [#242](https://github.com/Chicago/opengrid/issues/242)-- Complete
 
 #### iii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0
 * Heat Maps removed when map is moved[#247](https://github.com/Chicago/opengrid/issues/247)
@@ -57,10 +59,10 @@ To be worked on over time as a part of a milestone
   * @UTURN to discuss with @rladines on how admin functionality works
 
 
-
 ### 3. Backlog Items
 
 #### i. New
+* Query Error/Time Out [#269](https://github.com/Chicago/opengrid/issues/269)
 * Collaboration on Cab/Rideshare Data Visualization [#267](https://github.com/Chicago/opengrid/issues/267)
 * Keyboard usage for mobility around the map grid [#265](https://github.com/Chicago/opengrid/issues/265)
 * Section 508 Compliance  [#264](https://github.com/Chicago/opengrid/issues/264)
