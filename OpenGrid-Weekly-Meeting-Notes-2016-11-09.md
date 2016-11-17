@@ -17,6 +17,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)? Additional milestones include:
 
+* Query Error/Time Out [#269](https://github.com/Chicago/opengrid/issues/269)
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263)
 * Update documentation for v1.3.0  [#262](https://github.com/Chicago/opengrid/issues/262)
 * Update API Documentation for Query Resource due to switch to POST [#261](https://github.com/Chicago/opengrid/issues/261)
@@ -62,7 +63,6 @@ To be worked on over time as a part of a milestone
 ### 3. Backlog Items
 
 #### i. New
-* Query Error/Time Out [#269](https://github.com/Chicago/opengrid/issues/269)
 * Collaboration on Cab/Rideshare Data Visualization [#267](https://github.com/Chicago/opengrid/issues/267)
 * Keyboard usage for mobility around the map grid [#265](https://github.com/Chicago/opengrid/issues/265)
 * Section 508 Compliance  [#264](https://github.com/Chicago/opengrid/issues/264)
