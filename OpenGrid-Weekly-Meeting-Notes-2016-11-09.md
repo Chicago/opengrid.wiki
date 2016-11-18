@@ -35,11 +35,9 @@ The focus of this release will be to research the feasibility of more responsive
 * Relative Time Documentation [#242](https://github.com/Chicago/opengrid/issues/242)-- Complete
 
 #### iii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0
-* Heat Maps removed when map is moved[#247](https://github.com/Chicago/opengrid/issues/247)
 * The Ability to Query Arrays[#235](https://github.com/Chicago/opengrid/issues/235)
 * Shareable Queries [#115](https://github.com/Chicago/opengrid/issues/115)
 * View data as a time series[#252](https://github.com/Chicago/opengrid/issues/252) -- Need feedback from team
-* Printable Maps[#240](https://github.com/Chicago/opengrid/issues/240)
 * Support Bubbles on Map [#239](https://github.com/Chicago/opengrid/issues/239)
 
 ### 2. Review of recent and upcoming UTurn Work 
