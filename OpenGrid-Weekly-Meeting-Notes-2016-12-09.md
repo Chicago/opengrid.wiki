@@ -73,8 +73,7 @@ None
 
 ### 4. Review of recent and upcoming  Plenario work
 
-@willengler to discuss
-
+* In OpenGrid related news, our attempts to ingest the taxi dataset led us to develop some infrastructure improvements that we'll be rolling out very soon (hopefully next week) and finally get that taxi dataset ingested.
 
 ### 5. Other items
 * Public Engagement
