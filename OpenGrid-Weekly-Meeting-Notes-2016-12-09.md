@@ -17,7 +17,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 * Status of 1.3.0 retro-upgrade from WindyGrid to OpenGrid -- @rladines
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- Tom to do once available in OG
-* Update documentation for v1.3.0  [#262](https://github.com/Chicago/opengrid/issues/262) -- Regina t
+* Update documentation for v1.3.0  [#262](https://github.com/Chicago/opengrid/issues/262) -- Regina
 * Update API Documentation for Query Resource due to switch to POST [#261] (https://github.com/Chicago/opengrid/issues/261) -- Rod
 
 
