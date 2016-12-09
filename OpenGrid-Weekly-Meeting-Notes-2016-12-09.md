@@ -15,11 +15,10 @@ None
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-* Status of 1.3.0 retro-upgrade from WindyGrid to OpenGrid -- @rladines in Progress and is testing right now; by Monday we will create a release.
+* Status of 1.3.0 retro-upgrade from WindyGrid to OpenGrid -- @rladines in Progress and is testing right now; by Monday we will create a release.  UTurn will then review and then deploy to chicago.opengrid.io
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- Tom to do once available in OG
-* Update documentation for v1.3.0  [#262](https://github.com/Chicago/opengrid/issues/262) -- Regina
-* Update API Documentation for Query Resource due to switch to POST [#261] (https://github.com/Chicago/opengrid/issues/261) -- Rod
-
+* Update documentation for v1.3.0  [#262](https://github.com/Chicago/opengrid/issues/262) -- COMPLETE
+* Update API Documentation for Query Resource due to switch to POST [#261](https://github.com/Chicago/opengrid/issues/261) -- Rod to complete before the chicago.opengrid.io release.
 
 #### iii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0
 * The Ability to Query Arrays[#235](https://github.com/Chicago/opengrid/issues/235)
@@ -30,7 +29,7 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 ### 2. Review of recent and upcoming UTurn Work 
 
 #### i. Effort to move to a single codebase
-To be worked on over time as a part of a milestone
+@rladines to review these issues and comment on what was complete, UTurn to then review.  Next steps are to discuss auto-deployment of OG.
 * Map library Options: Center Lat/Long  [#193](https://github.com/Chicago/opengrid/issues/193)
   * @nfspeedypur to push code
 * Grid View>Tile Map  [#194](https://github.com/Chicago/opengrid/issues/194)
@@ -44,11 +43,12 @@ To be worked on over time as a part of a milestone
 * Test Login Screen Configuration [#199](https://github.com/Chicago/opengrid/issues/199)
   * @UTURN to discuss with @rladines on how admin functionality works
 
+ii.  OpenGrid on Avnet Cloud Marketplace for other cities to adopt and launch OG.
 
 ### 3. Backlog Items
 
 #### i. New
-
+None
 
 #### ii. [Existing] (https://waffle.io/Chicago/opengrid)
 * Layers disappearing as maps move [#270](https://github.com/Chicago/opengrid/issues/270)
