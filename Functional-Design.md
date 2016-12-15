@@ -572,7 +572,7 @@ To further filter a search, a geo-spatial filter can be applied by drawing a sha
 </p>
 
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/dec09.jpg) </center>
-<p align="left"><b>Figure 11a. WITHIN Boundary Droplist</b></p>
+<p align="left"><b>Figure 11a. WITHIN Boundary</b></p>
 <br>
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/dec10.jpg)</center>
 <p align="left"><b>Figure 11b. NEAR Me</b></p>
@@ -598,7 +598,7 @@ Each query when selected displays its search parameters under the Select Data se
 </p>
 <br>
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/dec27.jpg)</center>
-<p align="center"><b>Figure 12. Commonly Used Queries List</b></p>
+<p align="center"><b>Figure 12. Commonly Used Queries</b></p>
 <br>
 
 ## Data Formation
@@ -617,7 +617,7 @@ The table grid is located at the bottom of the map. The table becomes active whe
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/dec29.jpg)</center>
 <p align="center"><b>Figure 14. Table Grid</b></p>
 <br>
-#### Components of the Table Grid
+### Components of the Table Grid
 <b>Information Tab</b>
 
 - Search type (i.e. Place/Address, Business License).
