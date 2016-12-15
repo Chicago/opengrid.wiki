@@ -21,7 +21,7 @@
     * [Document Purpose](#document-purpose)
 * [System Access](#system-access)
     * [User Roles](#user-roles)
-    * [Login/Logout](#login/logout)
+    * [Login/Logout](#login-logout)
     * [Session Timeout](#session-timeout)
 * [Application Home/Landing Page](#application-homelanding-page)
     * [Page Layout](#page-layout) 
