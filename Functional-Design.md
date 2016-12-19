@@ -381,15 +381,15 @@ A Quick Search box can be used to perform common searches that will support the 
 	<th>Display Columns on Search Result</th>
     </tr>
     <tr>
-        <td width="10%">Address</td> <TD width="30%">Finds the specified address using the Map/GIS Service.</TD>	<TD>&lt;number&gt;&lt;direction&gt;&lt;streetname&gt;</TD> <TD>50 W. Washington</TD> <TD>N/A; simply displayed as marker on the map</TD>     
+        <td width="10%">Address</td> <TD width="30%">Finds the specified address using the Map/GIS Service.</TD>	<TD>&lt;number&gt;&lt;direction&gt;&lt;streetname&gt;</TD> <TD>50 W. Washington</TD> <TD>Displayed as a marker on the map</TD>     
     </tr>
 
 	<tr>
-        <td>Latitude and Longitude</td>	<TD>Displays a marker to show location of latitude and longitude entered.</TD> <TD>&lt;latitude&gt;, &lt;longitude&gt;</TD> <TD>41.8270, -87.6423</TD> <TD>N/A; simply displayed as marker on the map</TD>   
+        <td>Latitude and Longitude</td>	<TD>Displays a marker to show location of latitude and longitude entered.</TD> <TD>&lt;latitude&gt;, &lt;longitude&gt;</TD> <TD>41.8270, -87.6423</TD> <TD>Displayed as a marker on the map</TD>   
     </tr>
 	
 	<tr>
-        <td>Place Name</td> <TD>Shows location of the place specified.</TD> <TD>&lt;name of place&gt;</TD> <TD>Daley Center</TD> <TD>N/A; simply displayed as marker on the map</TD>
+        <td>Place Name</td> <TD>Shows location of the place specified.</TD> <TD>&lt;name of place&gt;</TD> <TD>Daley Center</TD> <TD>Displayed as a marker on the map</TD>
     </tr>
 	<tr>
         <td>Tweets</td> <TD>Displays recent tweets matching keyword, if provided. Keyword can be a bareword or a double-quoted set of words.</TD> <TD>tweet &lt;keyword&gt;</TD> <TD>tweet</TD> <TD><ul><li>Date</li> <li>Screen Name</li> <li>Text</li> <li>City</li></ul></TD>
@@ -405,7 +405,7 @@ The data results for the above search types and any other search form will appea
 </p>
 
 <p>
-In some cases, there will only be one row of data on the grid (for example, Weather or Bus ID search). Quick search results can be cleared/reset by clicking on the Clear Data button. This action will also stop all data auto-refresh activities, if any are happening in the background. See Figure 7 below.
+In some cases, there will only be one row of data on the grid (for example, Weather or Bus ID search). Quick search results can be cleared/reset by clicking on the Clear Data button. This action will also stop all data auto-refresh activities, if any are happening in the background.
 </p>
 
 <p>
@@ -615,7 +615,7 @@ The table grid is located at the bottom of the map. The table becomes active whe
 </p>
 <br>
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/dec29.jpg)</center>
-<p align="center"><b>Figure 14. Table Grid</b></p>
+<p align="center"><b>Figure 13. Table Grid</b></p>
 <br>
 ### Components of the Table Grid
 <b>Information Tab</b>
@@ -675,11 +675,11 @@ A saved search can also be overwritten upon user discretion. To overwrite a sear
 </p>
 <br>
 <center>![](https://github.com/Chicago/opengrid/blob/dev/docs/media/dec14.jpg)</center>
-<p align="center"><b>Figure 13. Query Overwrite</b></p>
+<p align="center"><b>Figure 14. Query Overwrite</b></p>
 <br>
 ## Administrator
 ##### Manage Users and Manage Groups
-<p>The admin screen is accessible by selecting the Manage Button.  Administrator capabilities are available for admin users only.  Manage Users and Groups are active links; when selected their panel are exposed. Admin users can perform the following tasks:
+<p>The admin screen is accessible by selecting the Manage Button.  Administrator capabilities are available for admin users only.  Manage Users and Manage Groups are active links; when selected their panel is exposed. Admin users can perform the following tasks:
 </p>
 
 - Add/ Remove users
@@ -690,14 +690,34 @@ A saved search can also be overwritten upon user discretion. To overwrite a sear
 - Add/Remove Group
 
 <p>
-The manage users link displays its panel with a list of all available users and components. 
+To setup a group under the Manage Group link, select the green new group.  The administrator will need to provide a Group ID, the group ID when initially created and saved will no longer be editable; name of the group and a description for the group, in which both are editable. There are two check boxes <b> “Is Admin Group” </b> which is an optional configuration that signifies the group is for admin use only; <b> “Enabled” </b>, activates the new group for usage. To save the new group, select the Submit button, this action will cause the group to be saved and stored within the manage groups panel list. Once a new group has been created the administrator can begin assigning the group to users.
+</p>
+
+<p>
+Manage Group Panel provides information about the different types of groups created within the application and its components.
+</p>
+
+* Edit Functions (update and delete icons)
+* New Group Button
+* Group Details
+* Functions
+* Data Types
+
+<p>
+The group details column provides the name and the description of the group. The Functions columns provides a drop list of available options that are applied to a group. The administrator will have access to all options and users only has access to the advanced search option.
+</p>
+
+
+<p>
+The manage users link displays a list of all available users and components. 
 </p>
 
 * Edits functions (update and delete icons)
 * New User Button
 * User ID
-* User Last and First Name
-* User Email Address
+* User First Name
+* User Last Name
+* Group options the users have access to
 
 <p>
 The new user button performs two functionalities, finding a User and Adding a User. To find a user, select <b>“Find By User ID”</b> or <b>“Find By Name”</b>.  “Find By Name” search provides multiple search options to find existing or future user/s by first name, last name, or combination of both. To look-up a user select the Find button, this action will search for a user profile.
@@ -705,6 +725,10 @@ The new user button performs two functionalities, finding a User and Adding a Us
 
 <p>
 To add a new user, search for the user by name or userid. When the appropriate user is found click on the submit button. This action will add the user to the application.
+</p>
+
+<p>
+To verify, if user was successfully added navigate to the Manage Users panel, scroll down the list until the username is found.
 </p>
 
 <a href="#top">Back to Top</a>
