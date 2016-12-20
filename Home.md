@@ -2,7 +2,7 @@ These pages describe the vision and planning for the OpenGrid project. For insta
 
 ## Weekly Meetings
 
-You can join the weekly developer team calls starting at 1:00pm Central Time each Friday at the info below.
+You can join the weekly developer team calls starting at 11:30am Central Time each Friday at the info below.
 
 ```
 1. Dial into the conference:
