@@ -10,7 +10,7 @@
 ### 1. Review of existing work
 
 #### i. Review existing OpenGrid pull requests 
-None
+* milestone v1.3.1 -Tom/Uturn team to review [PR #281](https://github.com/Chicago/opengrid/issues/281) and let Rod know when to merge to master.
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
 See the Kanban board at https://waffle.io/Chicago/opengrid
@@ -26,12 +26,14 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 ### 2. Review of recent and upcoming UTurn Work 
 
-#### i. Effort to move to a single codebase (milestone v1.3.1)
-* Tom/Uturn team to review [PR #281](https://github.com/Chicago/opengrid/issues/281) and let Rod know when to merge to master.
+#### i. UTurn to Discuss
 
 ### 3. Backlog Items
 
 #### i. New
+* Table Grid Hint and WG Logo as an active link [#279](https://github.com/Chicago/opengrid/issues/279)
+* Not all dots appearing on map [#283](https://github.com/Chicago/opengrid/issues/283)
+* Quick Search Data Changes Colors [#284](https://github.com/Chicago/opengrid/issues/284)
 
 #### ii. [Existing] (https://waffle.io/Chicago/opengrid)
 * Include better dev instructions in docs [#271](https://github.com/Chicago/opengrid/issues/271) --@UTurn to review
