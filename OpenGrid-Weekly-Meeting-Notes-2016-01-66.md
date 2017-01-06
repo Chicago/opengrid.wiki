@@ -12,10 +12,12 @@
 #### i. Review existing OpenGrid pull requests 
 * milestone v1.3.1 -Tom/Uturn team to review [PR #281](https://github.com/Chicago/opengrid/issues/281) and let Rod know when to merge to master.
 
-#### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.3.0
+#### ii. Review new issues after Milestone v1.3.0 release on 1/4/17 to chicago.opengrid.io
 See the Kanban board at https://waffle.io/Chicago/opengrid
 
-* Milestone v1.3.0 Released on 1/4/17 to chicago.opengrid.io
+* Not all dots appearing on map [#283](https://github.com/Chicago/opengrid/issues/283)
+* Quick Search Data Changes Colors [#284](https://github.com/Chicago/opengrid/issues/284)
+
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- @tomschenkjr
 
 #### iii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0
@@ -26,16 +28,13 @@ See the Kanban board at https://waffle.io/Chicago/opengrid
 
 ### 2. Review of recent and upcoming UTurn Work 
 
-#### i. UTurn to Discuss
-
 ### 3. Backlog Items
 
 #### i. New
-* Table Grid Hint and WG Logo as an active link [#279](https://github.com/Chicago/opengrid/issues/279)
-* Not all dots appearing on map [#283](https://github.com/Chicago/opengrid/issues/283)
-* Quick Search Data Changes Colors [#284](https://github.com/Chicago/opengrid/issues/284)
+None
 
 #### ii. [Existing] (https://waffle.io/Chicago/opengrid)
+* Table Grid Hint and WG Logo as an active link [#279](https://github.com/Chicago/opengrid/issues/279)
 * Include better dev instructions in docs [#271](https://github.com/Chicago/opengrid/issues/271) --@UTurn to review
 * Layers disappearing as maps move [#270](https://github.com/Chicago/opengrid/issues/270)
 * Collaboration on Cab/Rideshare Data Visualization [#267](https://github.com/Chicago/opengrid/issues/267)
