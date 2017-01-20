@@ -16,7 +16,7 @@
 
 * The Ability to Query Arrays[#235](https://github.com/Chicago/opengrid/issues/235) -- prototype ready
 * Shareable Queries [#115](https://github.com/Chicago/opengrid/issues/115)
-* View data as a time series[#252](https://github.com/Chicago/opengrid/issues/252) -- planned and awaiting prototype
+* View data as a time series[#252](https://github.com/Chicago/opengrid/issues/252) 
 * Support Bubbles on Map [#239](https://github.com/Chicago/opengrid/issues/239)
 
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- @tomschenkjr
