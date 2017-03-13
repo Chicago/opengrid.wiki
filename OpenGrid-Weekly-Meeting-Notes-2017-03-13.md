@@ -14,7 +14,8 @@
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0 
 
-* First round of testing for 1.4.0 complete, bug fixing in progress; Priya sent testing status email on 2/15
+* Bug Fixing in Progress
+* Planned Release Date?  
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- @tomschenkjr
 
 ### 2. Review of recent and upcoming UTurn Work 
