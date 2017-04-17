@@ -24,6 +24,7 @@
 ### 3. Backlog Items
 
 #### i. New
+* Issue with Displaying Datasets [#294](https://github.com/Chicago/opengrid/issues/294)
 * Crimes query returns Error code 0100 [#291](https://github.com/Chicago/opengrid/issues/291)
 * Calendar Cuts off when using greater than or less than [#293](https://github.com/Chicago/opengrid/issues/293)
 
