@@ -19,7 +19,6 @@
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- @tomschenkjr
 
 ### 2. Review of recent and upcoming UTurn Work 
-* Quick Search Data Changes Colors [#284](https://github.com/Chicago/opengrid/issues/284) -- In Production, Regina Testing
 
 ### 3. Backlog Items
 
