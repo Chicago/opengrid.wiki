@@ -18,10 +18,8 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 ### Medium Term:
 ### Long Term:
 
-## Milestone: Transit Data -- Currently there is just one catch-all road map (#18).  We are open for comments and suggestions, and will break this into more defined tasks as planning ramps up!
-### Short Term:
-### Medium Term:
-### Long Term:
+## Milestone: Transit Data -- 
+* Currently there is just one catch-all road map (#18).  We are open for comments and suggestions, and will break this into more defined tasks as planning ramps up!
 
 ## Milestone: Quick Search Improvements
 ### Short Term:
