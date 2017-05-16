@@ -30,10 +30,12 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 * [Share Queries without copy/paste URL](https://github.com/Chicago/opengrid/issues/298)
 * [Indexing Filter Criteria in the Advanced Search](https://github.com/Chicago/opengrid/issues/185)
 
-## Milestone: Buildings Data
+## Milestone: Interactive Buildings & Street Objects
+* Currently we are working on a [catch-all road map](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Interactive-Buildings-&-Street-Objects).  We are open for comments and suggestions, and will break these into more defined tasks as planning ramps up!  
+
 ## Milestone: Transit Data
 ## Milestone: View data for a street, census tract, etc.  
-Currently we are working on a catch-all road map.  We are open for comments and suggestions, and will break these into more defined tasks as planning ramps up!  
+
 
 
 
