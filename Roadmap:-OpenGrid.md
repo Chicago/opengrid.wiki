@@ -14,9 +14,11 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 ## Milestone: Improve Usability 
 ### Short Term: 
 * [Printable Maps](https://github.com/Chicago/opengrid/issues/240)
+* [Move Placement of Save Button](https://github.com/Chicago/opengrid/issues/258)
 ### Medium Term:
 * [Add Tour of Site](https://github.com/Chicago/opengrid/issues/138)
 ### Long Term:
+* [Keyboard usage for mobility around the map grid](https://github.com/Chicago/opengrid/issues/265)
 
 ## Milestone: Searching Improvements
 ### Short Term:
@@ -26,7 +28,7 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 * [Circumventing 6000+ data limit](https://github.com/Chicago/opengrid/issues/299)
 * [Performing a Quick Search with an Advanced Search](https://github.com/Chicago/opengrid/issues/233)
 ### Long Term:
-* [Natural Language Processing](https://github.com/Chicago/opengrid/issues/227)
+* [Natural Language Processing](https://github.com/Chicago/opengrid/issues/227) and you can view the road map for this [here](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Natural-Language-Processing)
 * [Share Queries without copy/paste URL](https://github.com/Chicago/opengrid/issues/298)
 * [Indexing Filter Criteria in the Advanced Search](https://github.com/Chicago/opengrid/issues/185)
 
@@ -34,7 +36,11 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 * Currently we are working on a [catch-all road map](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Interactive-Buildings-&-Street-Objects).  We are open for comments and suggestions, and will break these into more defined tasks as planning ramps up!  
 
 ## Milestone: Transit Data
+
 ## Milestone: View data for a street, census tract, etc.  
+* Roadmap for census tract data can be found [here](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Pull-data-from-Census-Reporter)
+* [Query -- "Street Cleaning This/Next Week](https://github.com/Chicago/opengrid/issues/231)
+* [Query -- "Nearby Goods and Services](https://github.com/Chicago/opengrid/issues/229)
 
 
 
