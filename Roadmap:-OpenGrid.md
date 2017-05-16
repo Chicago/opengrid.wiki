@@ -11,36 +11,7 @@ In January of 2016, Chicago’s Department of Innovation and Technology (DoIT) l
 
 The application is called OpenGrid for a reason: it is open-source.  Since DoIT’s beginnings several years ago, open source programming has been a core principle of DoIT’s data and analytics work.  That non-proprietary philosophy is also central to the Smart Chicago Collaborative, a civic organization that focuses on improving residents’ lives through technology, which helped sponsor OpenGrid’s development.  Both DoIT and SmartChicago encourage other cities and organizations to replicate the application for their own use.  The source code used to develop OpenGrid is available on this very own GitHub page.  Here, programmers in other cities can freely take Chicago’s building blocks and design their own geospatial system that fits their needs.
 
-### Development focus for OpenGrid v1.1.0 - Tuesday, July 19,2016
-This release will add new features that improves geospatial filtering. This will also introduce Version 1.1 of the API Other improvements will be made as possible.
-
-- Update Advanced Search to support service-side geoSpatial filtering
-- Use queries with relative dates
-- Differentiate color of dots for each dataset
-- Sort the datasets under Add Dataset 
-- Update OpenGrid Service API documentation with new geo-spatial filtering feature
-
-### Development focus for OpenGrid v1.2.0 - Wednesday, August 31, 2016
-This release will focus more on usability based on results from CUT Group testing as well as feedback from internal city of Chicago OpenGrid (aka WindyGrid) users.  In early July 2016, we will open the OpenGrid weekly call to the public to further our efforts in collaborating with civic minded technologists who are willing to contribute to OpenGrid.
-
-- Support queries with relative time
-- Basemap update to use MapBox
-- Zoom to Map Extent by default
-- Submit and Reset buttons to appear as a footer on the page so that the user does not need to scroll down to click on those options.
-- Display all datasets by default upon opening OpenGrid
-- Move the map icons for layers and distance so that they are not covered by the Advanced Search Panel
-- Trim space above Color and Opacity Options
-- Retract Advanced Search Pane after executing Query
-- Improvements to design in showing selected items
-
-### Development focus for OpenGrid v1.3.0
-The focus of this release will be to research the feasibility of more responsive querying (i.e., is it possible to refresh the query as the user moves the map or adds additional addresses/points of interest in the quick search)?  Additional milestones include:
-
-- The Ability to Query Arrays 
-- Possible Leaflet upgrade if available (this will take care of the dots disappearing when zooming in)
-- Improve Quick Search to display multiple quick search results.  Also will support Quick Search to function with Advanced Search as opposed to only allowing the user to use one or the other search functions.
-
-### Development focus for OpenGrid v1.4.0
-TBD
-- Allow maps to be printable
-- Support bubbles on map to represent the volume of an instance
+## Milestone: Improve Usability 
+### Short Term:
+### Short Term:
+### Long Term:
