@@ -21,7 +21,7 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 ## Milestone: Searching Improvements
 ### Short Term:
 * [Zoom into Quick Search Results](https://github.com/Chicago/opengrid/issues/290)
-* no underscores
+* [Remove the need for underscores when using Quick Search](https://github.com/Chicago/opengrid/issues/209)
 ### Medium Term:
 * [Circumventing 6000+ data limit](https://github.com/Chicago/opengrid/issues/299)
 * [Performing a Quick Search with an Advanced Search](https://github.com/Chicago/opengrid/issues/233)
