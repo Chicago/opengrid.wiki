@@ -6,12 +6,30 @@ Below you will find our upcoming releases and a list of the tasks we will focus 
 
 For the most part, we would like developers to focus on the top priority tasks, before moving on to the lower priority ones. This is not to say that things will never be done out of order, but our priorities have been chosen carefully, taking into account dependencies between different tasks. If developers contribute new features outside the focus of the current release, it is likely that we will ignore their contributions until a later release. Work on bug fixes will always be given high priority.
 
-## Overview of OpenGrid 2016
+## Overview of OpenGrid.io
 In January of 2016, Chicago’s Department of Innovation and Technology (DoIT) launched OpenGrid, a map-based application that provides residents with a way to visually understand complex municipal data.  OpenGrid’s mission is to improve Chicagoans’ ability to meaningfully use open data beyond the capacity of current data portals.  The program is easily accessible via any web browser on desktops, tablets, and phones. 
 
 The application is called OpenGrid for a reason: it is open-source.  Since DoIT’s beginnings several years ago, open source programming has been a core principle of DoIT’s data and analytics work.  That non-proprietary philosophy is also central to the Smart Chicago Collaborative, a civic organization that focuses on improving residents’ lives through technology, which helped sponsor OpenGrid’s development.  Both DoIT and SmartChicago encourage other cities and organizations to replicate the application for their own use.  The source code used to develop OpenGrid is available on this very own GitHub page.  Here, programmers in other cities can freely take Chicago’s building blocks and design their own geospatial system that fits their needs.
 
 ## Milestone: Improve Usability 
-### Short Term:
-### Short Term:
+### Short Term: 
+* Printable Maps
+* 6000+ data limit
+### Medium Term:
 ### Long Term:
+
+## Milestone: Transit Data -- Currently there is just one catch-all road map (#18).  We are open for comments and suggestions, and will break this into more defined tasks as planning ramps up!
+### Short Term:
+### Medium Term:
+### Long Term:
+
+## Milestone: Quick Search Improvements
+### Short Term:
+* no underscores
+### Medium Term:
+* quick search with advanced search
+### Long Term:
+* Natural Language Processing
+
+## Milestone: Buildings Data
+
