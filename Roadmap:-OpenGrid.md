@@ -13,21 +13,30 @@ The application is called OpenGrid for a reason: it is open-source.  Since DoITâ
 
 ## Milestone: Improve Usability 
 ### Short Term: 
-* Printable Maps
-* 6000+ data limit
+* [Printable Maps](https://github.com/Chicago/opengrid/issues/240)
 ### Medium Term:
+* [Add Tour of Site](https://github.com/Chicago/opengrid/issues/138)
 ### Long Term:
 
-## Milestone: Transit Data -- 
-* Currently there is just one catch-all road map (#18).  We are open for comments and suggestions, and will break this into more defined tasks as planning ramps up!
+## Milestone: Transit Data
+* Currently we are working on a catch-all road map.  We are open for comments and suggestions, and will break this into more defined tasks as planning ramps up!
 
-## Milestone: Quick Search Improvements
+## Milestone: Searching Improvements
 ### Short Term:
+* [Zoom into Quick Search Results](https://github.com/Chicago/opengrid/issues/290)
 * no underscores
 ### Medium Term:
-* quick search with advanced search
+* [Circumventing 6000+ data limit](https://github.com/Chicago/opengrid/issues/299)
+* [Performing a Quick Search with an Advanced Search] (https://github.com/Chicago/opengrid/issues/233)
 ### Long Term:
-* Natural Language Processing
+* [Natural Language Processing](https://github.com/Chicago/opengrid/issues/227)
+* [Share Queries without copy/paste URL](https://github.com/Chicago/opengrid/issues/298)
+* [Indexing Filter Criteria in the Advanced Search](https://github.com/Chicago/opengrid/issues/185)
 
 ## Milestone: Buildings Data
+
+## Milestone: View data for a street, census tract, etc.  
+Currently we are working on a catch-all road map.  We are open for comments and suggestions, and will break this into more defined tasks as planning ramps up!  
+
+
 
