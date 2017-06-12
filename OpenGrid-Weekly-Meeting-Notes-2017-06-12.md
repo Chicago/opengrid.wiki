@@ -13,9 +13,9 @@
 * None
 
 #### ii. Review 'Ready' and 'In Progress' OpenGrid issues for Milestone v1.4.0 
-* Issue with Displaying Datasets [#294](https://github.com/Chicago/opengrid/issues/294)
-* Calendar Cuts off when using greater than or less than [#293](https://github.com/Chicago/opengrid/issues/293)
-* Planned Release Date?  
+* Calendar Cuts off when using greater than or less than [#293](https://github.com/Chicago/opengrid/issues/293) - **Still In Progress**
+* Planned Release Date OG 1.4.0 Roll-out Next Week
+* Setup Roadmap meeting for next version of OpenGrid  
 * Update OpenGrid Video [#263](https://github.com/Chicago/opengrid/issues/263) -- Tom to review scripts
 
 ### 2. Review of recent and upcoming UTurn Work 
