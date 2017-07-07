@@ -16,7 +16,7 @@ join.freeconferencecall.com/opengrid
 Meeting notes from weekly developer meetings are available on the right sidebar.
 
 
-## Editing the wiki
+### Editing the wiki
 Here are some general guidelines on editing this wiki:
 
 * **All new pages should use Markdown.**
