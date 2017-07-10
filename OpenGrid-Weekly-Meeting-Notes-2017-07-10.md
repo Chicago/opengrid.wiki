@@ -30,5 +30,5 @@
  * "Internal" deployments of Plenario (e.g., deploy on private networks)
  * OpenGov.com follow-up discussion: Syncing internal-Plenario with Plenar.io
 
-### Other items
+### Roadmap Planning
  * Scheduling a time for roadmap for version 1.5.0 and beyond. Please [fill-out this Doodle poll](https://doodle.com/poll/vak62gp4stcdc5zn) for a 1-hour meeting. Preparation materials will be distributed prior to the meeting.
