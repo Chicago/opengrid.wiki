@@ -12,4 +12,4 @@ This document outlines the features that do not fully function as intended on [O
 
 
 ### Layers
-  * The ability to add layers is very limited in OpenGrid.io. Right now, only weather data (from OpenWeatherMaps.org) is available as layers.
+  * The ability to add layers is very limited in OpenGrid.io. Right now, only weather data (from OpenWeatherMaps.org) is available as layers. OpenGrid's Layer feature does not integrate with Plenario's [shape data API](http://docs.plenar.io/#shape-datasets)
