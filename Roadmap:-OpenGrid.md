@@ -18,10 +18,10 @@
 
 ## Milestone: Add More Data Sources
 ### Short Term
-  * [Interactive buildings](https://github.com/Chicago/opengrid/wiki/Roadmap-Proposal:-Interactive-Buildings-&-Street-Objects).
+  * [Interactive buildings](https://github.com/Chicago/buildings/wiki).
 
 ### Medium Term
-  * View buildings.json data
+  * View buildings.json data ([GIVA](https://gitlab.com/advis/giva))
   * View Census data
 
 ### Long Term
@@ -37,4 +37,6 @@
   * Connect OpenGrid to Plenario layers
   * [Indexing Filter Criteria in the Advanced Search](https://github.com/Chicago/opengrid/issues/185)
 
-## 
+## Milestone: Incorporate Predictive Analytics
+### Medium Term
+  * Incoporate [SPUDS](https://xgitlab.cels.anl.gov/urban-analytics/SPUDS) predictive engine
