@@ -13,6 +13,8 @@
 
 #### Bugs
   * Check whether [#301](https://github.com/Chicago/opengrid/issues/301) is still outstanding
+  * Repeated alerts on usage of OpenWeatherMap API usage:
+    * Alerts received on 2017-10-05, 2017-10-09, and 2017-10-18.
 
 #### Data issues
   * Beach Lab data not available since 2016 ([#309](https://github.com/Chicago/opengrid/issues/309) and [Plenario#332](https://github.com/UrbanCCD-UChicago/plenario/issues/332))
