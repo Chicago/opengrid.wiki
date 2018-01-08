@@ -4,7 +4,7 @@ These pages describes the vision and planning for the OpenGrid project. For inst
 
 You can join the weekly developer team calls starting at 11:30am Central Time each Monday at the info below.
 
-#### Happy New Year. Our weekly meetings will resume on January 15, 2018
+#### Happy New Year. Our weekly meetings will resume on January 22, 2018
 
 ```
 1. Dial into the conference:
