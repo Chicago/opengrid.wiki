@@ -7,6 +7,8 @@
 ## Plenario 2.0 Updates
   * Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1
   * Related issue of OpenGrid - Plenario alignment ([#313](https://github.com/Chicago/opengrid/issues/313))
+  * Dev Site: https://dev.plenar.io/explore
+    * Quick link to search everything: https://dev.plenar.io/explore?_utf8=%E2%9C%93&starting_on=2000-01-01&ending_on=2018-02-26&coords=%7B%22_southWest%22%3A%7B%22lat%22%3A41.644183479397455%2C%22lng%22%3A-88.28201293945312%7D%2C%22_northEast%22%3A%7B%22lat%22%3A42.15525946577863%2C%22lng%22%3A-87.11746215820312%7D%7D&zoom=9
   
 ## OpenGrid
 
