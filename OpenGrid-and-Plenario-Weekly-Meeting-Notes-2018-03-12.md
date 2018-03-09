@@ -18,8 +18,8 @@ Moving host from Smart Chicago to City of Chicago
 Aiming to improve documentation (based on internal improvements) #326
 Improve consistency with WindyGrid docs (reducing re-writing)
 Include better instructions for developers/contributors #271
-**Development**
 
+**Development**
 None scheduled
 
 **Bugs**
