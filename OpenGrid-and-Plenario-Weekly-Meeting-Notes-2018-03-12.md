@@ -1,13 +1,13 @@
-Weekly meeting
+**Weekly meeting**
 Materials
 Plenario 2.0 repo: https://github.com/UrbanCCD-UChicago/plenario2
 OpenGrid repo: www.github.com/Chicago/opengrid
 OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template
-Plenario 2.0 Updates
+**Plenario 2.0 Updates**
 Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1
 Related issue of OpenGrid - Plenario alignment (#313)
-OpenGrid
-Administrative
+**OpenGrid**
+**Administrative**
 Moving host from Smart Chicago to City of Chicago
 Documentation
 Aiming to improve documentation (based on internal improvements) #326
