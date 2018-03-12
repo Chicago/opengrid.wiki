@@ -25,31 +25,30 @@ requested will not be prioritized by the team--likely because it doesn't fit wit
  * [invalid] - the [bug] reported is not a bug
  * [duplicate] - the issue is similar enough to another issue and the issue will be closed to help centralize discussions into a few threads. Check the comments to see which issue is closest to the duplicated issue.
 
-### Prioritization
-An issue is prioritized into one of these levels. Work will be prioritized accordingly
-
-* [Priority 1] - highest importance
-* [Priority 2], [Priority 3], [Priority 4] - intermediate importance levels from higher to lower
-* [Priority 5] - lowest importance
-
 ## Milestones
 Milestones reflect the desired tasks in the current iteration of work. Milestones are aligned to dates, which should produce the next stable release of OpenGrid (e.g., 1.x.y). Issues are associated with each milestone to communicate which issues should be attempted in the sprint. The priority labels can also inform which issues are most important in each milestone.
 
 ## Weekly Meetings
+
+### Meeting preparation
+
 Prior to the meeting, the project manager should:
   * Review notes from the existing work throughout the week, closing any issues that were addressed and updating status
-  * Label existing and new issues in the repo (or note which ones that are unclear)
-  * Close issues 
+  * Have the product manager label existing and new issues in the repo (or note which ones that are unclear)
+  * Collect special agenda items from the team
   * Determine if others should be invited to the meeting
-  * Prepare a preliminary agenda
+  * Discuss if Plenar.io team has specific updates
+  * Prepare a preliminary agenda based on input
 
 Each weekly meeting should review work that is in progress or completed since the last meeting; review existing and new pull requests; 
 
-### Reviewing open issues
-  * Review new issues as a group, ensuring there is an understanding of the issue. Determine if there is a *prima facie* reason to close the issue and communicate with the user for clarification as needed.
-  * If the issue 
+### Leading the meeting
 
-### Review pull requests
+#### Reviewing open issues
+
+  * Review new issues as a group, ensuring there is an understanding of the issue. Determine if there is a *prima facie* reason to close the issue and communicate with the user for clarification as needed.
+
+#### Review pull requests
 
 Review pull requests that have been opened on the repo. All pull requests must pass all "checks", which currently includes the contributor signing the Contributor License Agreement (CLA), pass the Travis-CI build process, pass the AppVeyor build process, does not significantly reduce code coverage, nor introduces out-of-date or insecure Node dependencies.
 
@@ -58,7 +57,7 @@ Pull requests can be classified into two types:
   * Minor pull request - provides a modification to a trivial section of the repository, such as user documentation, and cannot possibly pose any technical harm or modifies the application. These pull requests can be accepted within the meeting if there is a consensus that it would not: cause a merge conflict, modify the functionality of the application, provide a security risk, or make any other significant modification that requires UAT and test deployment. 
   * Major pull request - a non-minor request that must be reviewed by the project team. The pull request should be reviewed and discussed as a group, but one or more team members will be assigned to do an in-depth review of the code which likely includes deployment to UAT.
 
-#### Evaluating Major Pull Requests
+##### Evaluating Major Pull Requests
 
 Most pull requests will be classified as "major". 
 
@@ -70,7 +69,7 @@ Most pull requests will be classified as "major".
 
 If the pull requests satisfies these requirements, it may be accepted and integrated into the `dev` branch.
 
-### Testing changes
+#### Testing changes
 
 In addition to automated testing, another party should conduct smoke tests and UAT tests. Below are the testing protocol that should be followed:
 
@@ -78,7 +77,7 @@ In addition to automated testing, another party should conduct smoke tests and U
   * [Mobile device testing protocol](https://github.com/Chicago/opengrid/wiki/OG-Mobile-Test-Case)
   
 ## Releases
-The conclusion of each milestone/sprint, should result in a new, stable version of the code. Once it passes all smoke tests, UAT, and unit tests, a new "release" should be announced.
+The conclusion of each milestone/sprint, should result in a new, stable version of the code. Once it passes all smoke tests, UAT, and unit tests, a new ["release"](https://github.com/Chicago/opengrid/releases) should be announced.
 
 ### Release notes
 Each release should be accompanied by informative release notes. At the minimum, the release notes should outline the features introduced or bugs that were fixed since the last stable release. Preferably, the release notes should link back to the issues and pull requests that were specifically addressed in the release.
