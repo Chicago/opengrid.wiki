@@ -16,7 +16,6 @@
 * Moving host from Smart Chicago to City of Chicago
 
 **Documentation**
-
 * Aiming to improve documentation (based on internal improvements) #326
 * Improve consistency with WindyGrid docs (reducing re-writing)
 * Include better instructions for developers/contributors #271
@@ -25,8 +24,7 @@
 * None scheduled
 
 **Bugs**
-
-•Repeated alerts on usage of OpenWeatherMap API usage:
+• Repeated alerts on usage of OpenWeatherMap API usage:
 * Previous alerts received on 2017-10-05, 2017-10-09, 2017-10-18, 2017-11-01, 2017-11-20, 2017-11-27, 2017-12-01, 2017-12-06, 2017-12-21, 2018-01-16.
 * No impact yet
 
