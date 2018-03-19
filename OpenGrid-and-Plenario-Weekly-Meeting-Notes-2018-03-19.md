@@ -15,7 +15,7 @@
 **Administrative**
 * Moving host from Smart Chicago to City of Chicago
 
-*** Documentation**
+**Documentation**
 
 * Aiming to improve documentation (based on internal improvements) #326
 * Improve consistency with WindyGrid docs (reducing re-writing)
