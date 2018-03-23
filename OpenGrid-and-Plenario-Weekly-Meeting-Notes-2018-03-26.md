@@ -5,8 +5,8 @@
 
 **Plenario 2.0 Updates**
 * Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
-* Related issue of OpenGrid - Plenario alignment (#313)
-* RFC related to metadata discussion: https://github.com/UrbanCCD-UChicago/plenario2/issues/234 
+* Related issue of OpenGrid - Plenario alignment #313)
+* RFC related to metadata discussion: [#234](https://github.com/UrbanCCD-UChicago/plenario2/issues/234) 
 
 OpenGrid
 
@@ -14,7 +14,7 @@ OpenGrid
 * Moving host from Smart Chicago to City of Chicago
 
 **Documentation**
-* Aiming to improve documentation (based on internal improvements) #326
+* Aiming to improve documentation (based on internal improvements) [#326](https://github.com/Chicago/opengrid/issues/326)
 * Improve consistency with WindyGrid docs (reducing re-writing)
 * Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
 
