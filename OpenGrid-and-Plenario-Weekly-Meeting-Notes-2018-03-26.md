@@ -5,7 +5,7 @@
 
 **Plenario 2.0 Updates**
 * Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
-* Related issue of OpenGrid - Plenario alignment #313)
+* Related issue of OpenGrid - Plenario alignment [#313](https://github.com/Chicago/opengrid/issues/313)
 * RFC related to metadata discussion: [#234](https://github.com/UrbanCCD-UChicago/plenario2/issues/234) 
 
 OpenGrid
