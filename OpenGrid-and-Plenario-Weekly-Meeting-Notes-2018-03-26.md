@@ -14,9 +14,9 @@ OpenGrid
 * Moving host from Smart Chicago to City of Chicago
 
 **Documentation**
-* Aiming to improve documentation (based on internal improvements) #326
+* Aiming to improve documentation (based on internal improvements) (#326)
 * Improve consistency with WindyGrid docs (reducing re-writing)
-* Include better instructions for developers/contributors #271
+* Include better instructions for developers/contributors (#271)
 
 **Development**
 * None scheduled
