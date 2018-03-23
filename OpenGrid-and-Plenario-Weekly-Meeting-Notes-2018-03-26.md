@@ -23,9 +23,9 @@ OpenGrid
 
 **Bugs**
 * Repeated alerts on usage of OpenWeatherMap API usage:
-* Previous alerts received on 2017-10-05, 2017-10-09, 2017-10-18, 2017-11-01, 2017-11-20, 2017-11-27, 2017-12-01, 2017-12-06, 2017-12-21, 2018-01-16.
-* No impact yet
-* Tile Map ICON in the tablegrid [#313](https://github.com/Chicago/opengrid/issues/313)
+	* Previous alerts received on 2017-10-05, 2017-10-09, 2017-10-18, 2017-11-01, 2017-11-20, 2017-11-27, 2017-12-01, 2017-12-06, 2017-12-21, 2018-01-16.
+	* No impact yet
+* Tile Map ICON in the tablegrid [#328](https://github.com/Chicago/opengrid/issues/328)
 
 **Data issues**
 * None
