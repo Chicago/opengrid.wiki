@@ -16,7 +16,7 @@ OpenGrid
 **Documentation**
 * Aiming to improve documentation (based on internal improvements) #326
 * Improve consistency with WindyGrid docs (reducing re-writing)
-* Include better instructions for developers/contributors #271
+* Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
 
 **Development**
 * None scheduled
