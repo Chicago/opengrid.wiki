@@ -1,4 +1,4 @@
-**Weekly meeting Materials**
+## Weekly meeting Materials
 * Plenario 2.0 repo: https://github.com/UrbanCCD-UChicago/plenario2 
 * OpenGrid repo: www.github.com/Chicago/opengrid 
 * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template 
