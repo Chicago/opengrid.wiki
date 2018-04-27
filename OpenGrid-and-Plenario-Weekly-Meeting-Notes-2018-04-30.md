@@ -18,7 +18,7 @@
 * Aiming to improve documentation (based on internal improvements) [#326](https://github.com/Chicago/opengrid/issues/326) open port request to Master
 * Improve consistency with WindyGrid docs (reducing re-writing)
 * Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
-* Deactivate ads for Mkdocs [331](https://github.com/Chicago/opengrid/issues/331)
+* Deactivate ads for Mkdocs [#331](https://github.com/Chicago/opengrid/issues/331)
 
 ### Development
 * None scheduled
