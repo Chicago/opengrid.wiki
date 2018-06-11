@@ -1,6 +1,7 @@
 ### [Roadmap](https://github.com/Chicago/opengrid/wiki/Roadmap:-OpenGrid)
 
 ### Weekly meeting notes
+* [2018-06-18](https://github.com/Chicago/opengrid/wiki/OpenGrid-and-Plenario-Weekly-Meeting-Notes-2018-06-18)
 * [2018-06-11](https://github.com/Chicago/opengrid/wiki/OpenGrid-and-Plenario-Weekly-Meeting-Notes-2018-06-11)
 * [2018-06-04](https://github.com/Chicago/opengrid/wiki/OpenGrid-and-Plenario-Weekly-Meeting-Notes-2018-06-04)
 * [2018-05-21](https://github.com/Chicago/opengrid/wiki/OpenGrid-and-Plenario-Weekly-Meeting-Notes-2018-05-21)
