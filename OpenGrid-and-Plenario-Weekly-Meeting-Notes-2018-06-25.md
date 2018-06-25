@@ -2,12 +2,12 @@
 * Plenario 2.0 repo: https://github.com/UrbanCCD-UChicago/plenario2 
 * OpenGrid repo: www.github.com/Chicago/opengrid 
 * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template 
+* Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
+* Docs for the API are at https://github.com/UrbanCCD-UChicago/plenario2/wiki/API-Documentation
 
 ## Plenario 2.0 Updates
-* Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
 * Related issue of OpenGrid - Plenario alignment [#313](https://github.com/Chicago/opengrid/issues/313)
 * Create a new DisplayField Schema [#264](https://github.com/UrbanCCD-UChicago/plenario2/issues/264)
-* Docs for the API are at https://github.com/UrbanCCD-UChicago/plenario2/wiki/API-Documentation
 
 ## OpenGrid
 
