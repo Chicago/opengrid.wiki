@@ -2,7 +2,7 @@
 
 ## Weekly meeting Materials
 
-New Kanban! https://github.com/UrbanCCD-UChicago/plenario2/projects/4
+New Kanban! https://github.com/orgs/UrbanCCD-UChicago/projects/2
 
 * Plenario 2.0 repo: https://github.com/UrbanCCD-UChicago/plenario2 
 * OpenGrid repo: www.github.com/Chicago/opengrid 
