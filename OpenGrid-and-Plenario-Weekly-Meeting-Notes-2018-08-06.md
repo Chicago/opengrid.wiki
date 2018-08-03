@@ -11,7 +11,6 @@ New Kanban! https://github.com/orgs/UrbanCCD-UChicago/projects/2
 * Docs for the API are at https://github.com/UrbanCCD-UChicago/plenario2/wiki/API-Documentation
 
 ## Plenario 2.0 Updates
-- Create Graph Display Schema ([Issue #264](https://github.com/UrbanCCD-UChicago/plenario2/issues/264)) is closed
 * Related issue of OpenGrid - Plenario alignment [#313](https://github.com/Chicago/opengrid/issues/313)
 - Import Chicago Data Sets ([Issue #340](https://github.com/UrbanCCD-UChicago/plenario2/issues/340) and [Issue #235](https://github.com/UrbanCCD-UChicago/plenario2/issues/235)) are blocked
 
