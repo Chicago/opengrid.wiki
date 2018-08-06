@@ -1,6 +1,6 @@
 ## Plenario
 
-- [Plenario Rearch Project Kanban](https://github.com/orgs/UrbanCCD-UChicago/projects/2)
+- [Plenario Rearch Kanban](https://github.com/orgs/UrbanCCD-UChicago/projects/2)
 
 ## Weekly meeting Materials
 
