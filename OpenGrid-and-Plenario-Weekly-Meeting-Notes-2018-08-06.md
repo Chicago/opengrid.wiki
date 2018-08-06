@@ -14,7 +14,7 @@
 
 - Looking for feedback on legacy API shim on the dev server.
   - https://dev.plenar.io/v1/api/datasets
-- [Issue #340  Import Chicago Data Sets **Blocked**](https://github.com/UrbanCCD-UChicago/plenario2/issues/340)
+- **Blocked** [Issue #340  Import Chicago Data Sets](https://github.com/UrbanCCD-UChicago/plenario2/issues/340)
   - We are unable to download large data sets -- the CSVs render entirely on the server before being sent. In particular, this is effecting Divvy and Crimes.
   - Currently working with Socrata support; exploring directly using their API to access data sets and metadata
 
