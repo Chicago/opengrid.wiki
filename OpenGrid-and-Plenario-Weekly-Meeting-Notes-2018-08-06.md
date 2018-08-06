@@ -1,8 +1,8 @@
 ## Plenario
 
-## Weekly meeting Materials
+- [Plenario Rearch Project Kanban](https://github.com/orgs/UrbanCCD-UChicago/projects/2)
 
-New Kanban! https://github.com/orgs/UrbanCCD-UChicago/projects/2
+## Weekly meeting Materials
 
 * Plenario 2.0 repo: https://github.com/UrbanCCD-UChicago/plenario2 
 * OpenGrid repo: www.github.com/Chicago/opengrid 
@@ -11,10 +11,10 @@ New Kanban! https://github.com/orgs/UrbanCCD-UChicago/projects/2
 * Docs for the API are at https://github.com/UrbanCCD-UChicago/plenario2/wiki/API-Documentation
 
 ## Plenario 2.0 Updates
-* Related issue of OpenGrid - Plenario alignment [#313](https://github.com/Chicago/opengrid/issues/313)
-- Import Chicago Data Sets ([Issue #340](https://github.com/UrbanCCD-UChicago/plenario2/issues/340) and [Issue #235](https://github.com/UrbanCCD-UChicago/plenario2/issues/235)) are blocked
 
-We are unable to download large data sets -- they appear to be rendering their entirety on the server before being sent. In particular, this is effecting Divvy and Crimes. 
+- [Issue #340  Import Chicago Data Sets **Blocked**](https://github.com/UrbanCCD-UChicago/plenario2/issues/340)
+  - We are unable to download large data sets -- the CSVs render entirely on the server before being sent. In particular, this is effecting Divvy and Crimes.
+  - Currently working with Socrata support; exploring directly using their API to access data sets and metadata
 
 ## OpenGrid
 
