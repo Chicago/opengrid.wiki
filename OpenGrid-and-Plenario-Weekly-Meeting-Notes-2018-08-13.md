@@ -1,6 +1,11 @@
 ## Plenario
 
 - [Plenario Rearch Kanban](https://github.com/orgs/UrbanCCD-UChicago/projects/2)
+- [Plenario Dev Site](https://dev.plenar.io/)
+- [Plenario Dev API](https://dev.plenar.io/api/v2)
+  - [Docs](https://plenario.docs.apiary.io/#)
+- [Plenario Dev Legacy API](https://dev.plenar.io/v1/api/datasets)
+  - [Docs](http://docs.plenar.io/)
 
 ## Weekly meeting Materials
 
