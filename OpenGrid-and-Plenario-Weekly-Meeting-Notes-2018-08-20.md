@@ -17,8 +17,10 @@
 
 ## Plenario 2.0 Updates
 
-- Looking for feedback on legacy API shim on the dev server.
-  - https://dev.plenar.io/v1/api/datasets
+- ~~Looking for feedback on legacy API shim on the dev server.~~
+  - Set up a permanent redirect to `legacy.plenar.io`
+  - Rod says that UTurn will push a redirect patch later this week
+  - Once patch is pushed then we are clear to do DNS migration (move dev to prod, prod to legacy)
 - **Blocked** [Issue #340  Import Chicago Data Sets](https://github.com/UrbanCCD-UChicago/plenario2/issues/340)
   - We are unable to download large data sets -- the CSVs render entirely on the server before being sent. In particular, this is effecting Divvy and Crimes.
   - Currently working with Socrata support; exploring directly using their API to access data sets and metadata
