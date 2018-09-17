@@ -6,6 +6,9 @@
   - [Docs](https://plenario.docs.apiary.io/#)
 - [Plenario Dev Legacy API](https://dev.plenar.io/v1/api/datasets)
   - [Docs](http://docs.plenar.io/)
+- Client Libraries
+  - [Python Client](https://github.com/UrbanCCD-UChicago/plenario-client-py)
+  - [Javascript Client](https://github.com/UrbanCCD-UChicago/plenario-client-js)
 
 ## Weekly meeting Materials
 
