@@ -1,21 +1,9 @@
-## Plenario
-
-- [Plenario Dev Site](https://dev.plenar.io/)
-- [Plenario Dev API](https://dev.plenar.io/api/v2)
-  - [Docs](https://plenario.docs.apiary.io/#)
-- [Plenario Dev Legacy API](https://dev.plenar.io/v1/api/datasets)
-  - [Docs](http://docs.plenar.io/)
-- Client Libraries
-  - [Python Client](https://github.com/UrbanCCD-UChicago/plenario-client-py)
-  - [Javascript Client](https://github.com/UrbanCCD-UChicago/plenario-client-js)
-
 ## Weekly meeting Materials
 
-* Plenario 2.0 repo: https://github.com/UrbanCCD-UChicago/plenario2 
+* Plenario 2.0 repos: https://github.com/UrbanCCD-UChicago/
 * OpenGrid repo: www.github.com/Chicago/opengrid 
 * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template 
 * Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
-* Docs for the API are at https://github.com/UrbanCCD-UChicago/plenario2/wiki/API-Documentation
 
 
 ## Plenario 2.0 Updates
