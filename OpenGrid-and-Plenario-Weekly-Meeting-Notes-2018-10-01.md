@@ -1,6 +1,5 @@
 ## Plenario
 
-- [Plenario Rearch Kanban](https://github.com/orgs/UrbanCCD-UChicago/projects/2)
 - [Plenario Dev Site](https://dev.plenar.io/)
 - [Plenario Dev API](https://dev.plenar.io/api/v2)
   - [Docs](https://plenario.docs.apiary.io/#)
@@ -18,13 +17,14 @@
 * Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
 * Docs for the API are at https://github.com/UrbanCCD-UChicago/plenario2/wiki/API-Documentation
 
+
 ## Plenario 2.0 Updates
-  - Set up a permanent redirect to `legacy.plenar.io`
-  - Rod says that UTurn will push a redirect patch later this week
-  - Once patch is pushed then we are clear to do DNS migration (move dev to prod, prod to legacy)
+- Forking Plenario2 into 2 apps
+  - `plenario` for traditional data
+  - `api_of_things` for AoT data
 - **Blocked** [Issue #340  Import Chicago Data Sets](https://github.com/UrbanCCD-UChicago/plenario2/issues/340)
   - We are unable to download large data sets -- the CSVs render entirely on the server before being sent. In particular, this is effecting Divvy and Crimes.
-  - Currently working with Socrata support; exploring directly using their API to access data sets and metadata
+
 
 ## OpenGrid
 
