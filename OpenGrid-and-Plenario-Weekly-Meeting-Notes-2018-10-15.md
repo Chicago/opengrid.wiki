@@ -1,3 +1,6 @@
+OpenGrid Dial In: 563-999-2090
+Access Code: 744306
+
 ## Weekly meeting Materials
 
 * Plenario 2.0 repos: https://github.com/UrbanCCD-UChicago/
