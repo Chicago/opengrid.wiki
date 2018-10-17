@@ -1,5 +1,4 @@
 OpenGrid Dial In: 563-999-2090
-
 Access Code: 744306
 
 ## Weekly meeting Materials
