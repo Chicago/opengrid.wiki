@@ -11,10 +11,11 @@ Access Code: 744306
 
 ## Plenario 2.0 Updates
 - Forking Plenario2 into 2 apps
-  - `plenario` for traditional data
-  - `api_of_things` for AoT data
-- **Blocked** [Issue #340  Import Chicago Data Sets](https://github.com/UrbanCCD-UChicago/plenario2/issues/340)
-  - We are unable to download large data sets -- the CSVs render entirely on the server before being sent. In particular, this is effecting Divvy and Crimes.
+  - [plenario2](https://github.com/UrbanCCD-UChicago/plenario2) for traditional data
+  - [api_of_things](https://github.com/UrbanCCD-UChicago/api_of_things) for AoT data
+- API of Things is now live!
+  - Docs at [https://api.arrayofthings.org/](https://api.arrayofthings.org/)
+  - API starts with [https://api.arrayofthings.org/api/projects](https://api.arrayofthings.org/api/projects)
 
 
 ## OpenGrid
