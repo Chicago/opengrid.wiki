@@ -6,7 +6,6 @@ Access Code: 744306
 * Plenario 2.0 repos: https://github.com/UrbanCCD-UChicago/
 * OpenGrid repo: www.github.com/Chicago/opengrid 
 * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template 
-* Kanban Board: https://github.com/UrbanCCD-UChicago/plenario2/projects/1 
 
 
 ## Plenario 2.0 Updates
