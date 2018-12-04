@@ -20,7 +20,7 @@ Access Code: 744306
 ## OpenGrid
 
 ### Administrative
-* Moving host from Smart Chicago to City of Chicago need to solidify schedule, need availability to discuss in person.
+* Moving host from Smart Chicago to City of Chicago need to solidify schedule, need availability to discuss in person.[#333](https://github.com/Chicago/opengrid/issues/323)
 
 ### Documentation
 * Aiming to improve documentation (based on internal improvements) [#326](https://github.com/Chicago/opengrid/issues/326) open port request to Master
