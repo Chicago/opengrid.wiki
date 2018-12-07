@@ -9,6 +9,9 @@ Access Code: 744306
 
 
 ## Plenario 2.0 Updates
+- How tightly integrated is OG/WG with Plenario currently, and 
+- Are there any concrete plans that would change that in the future? 
+- What is the exact use case of Plenario from your perspective?
 - Forking Plenario2 into 2 apps
   - [plenario2](https://github.com/UrbanCCD-UChicago/plenario2) for traditional data
   - [api_of_things](https://github.com/UrbanCCD-UChicago/api_of_things) for AoT data
