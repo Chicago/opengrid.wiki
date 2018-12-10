@@ -9,7 +9,7 @@ Access Code: 744306
 
 
 ## Plenario 2.0 Updates
-- How tightly integrated is OG/WG with Plenario currently, and 
+- How tightly integrated is OG/WG with Plenario currently?
 - Are there any concrete plans that would change that in the future? 
 - What is the exact use case of Plenario from your perspective?
 - Forking Plenario2 into 2 apps
