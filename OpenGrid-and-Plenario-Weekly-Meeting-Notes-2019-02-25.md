@@ -15,7 +15,7 @@
   - API starts with [https://api.arrayofthings.org/api/projects](https://api.arrayofthings.org/api/projects)
 
 ### OpenGrid
-* Tracking OG usage [#]()
+* Tracking OG usage [#335](https://github.com/Chicago/opengrid/issues/335)
 * Adding New Salesforce dataset into OG [#334](https://github.com/Chicago/opengrid/issues/334)
 
 ### Documentation
