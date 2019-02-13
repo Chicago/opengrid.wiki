@@ -17,6 +17,7 @@
 ### OpenGrid
 * Tracking OG usage [#335](https://github.com/Chicago/opengrid/issues/335)
 * Adding New Salesforce dataset into OG [#334](https://github.com/Chicago/opengrid/issues/334)
+* OpenGrid date filter column doesnt display accurately [#336]()
 
 ### Documentation
 * Aiming to improve documentation (based on internal improvements) [#326](https://github.com/Chicago/opengrid/issues/326) open port request to Master
