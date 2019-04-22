@@ -15,15 +15,15 @@
   - API starts with [https://api.arrayofthings.org/api/projects](https://api.arrayofthings.org/api/projects)
 
 ### OpenGrid
+* Is the site Abandoned altogether? [#337](https://github.com/Chicago/opengrid/issues/337)
 * Tracking OG usage [#335](https://github.com/Chicago/opengrid/issues/335)
 * Adding New Salesforce dataset into OG [#334](https://github.com/Chicago/opengrid/issues/334)
-* OpenGrid date filter column doesnt display accurately [#336](https://github.com/Chicago/opengrid/issues/336)
+* OpenGrid date filter column doesn't display accurately [#336](https://github.com/Chicago/opengrid/issues/336)
 
 ### Documentation
 * Aiming to improve documentation (based on internal improvements) [#326](https://github.com/Chicago/opengrid/issues/326) open port request to Master
 * Improve consistency with WindyGrid docs (reducing re-writing)
 * Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
-
 
 ### Data issues
 * None
