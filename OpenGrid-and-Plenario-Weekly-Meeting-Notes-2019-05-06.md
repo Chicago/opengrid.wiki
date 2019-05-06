@@ -29,7 +29,7 @@
 
 
 ### Data issues
-* Socrata connections failing in opengrid datasets
+* Socrata connections failing in opengrid datasets [#340](https://github.com/Chicago/opengrid/issues/340)
 
 ### Development
 * None scheduled
