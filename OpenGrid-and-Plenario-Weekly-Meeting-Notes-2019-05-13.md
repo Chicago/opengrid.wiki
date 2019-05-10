@@ -18,6 +18,7 @@
 * OpenGrid date filter column doesn't display accurately [#336](https://github.com/Chicago/opengrid/issues/336)
 * OpenGrid Documentation site is broken [#338](https://github.com/Chicago/opengrid/issues/338)
 * Adding list of values for sr_type field for SF 311 Service Request Dataset [#339](https://github.com/Chicago/opengrid/issues/339)
+* ETL erroring out [#340](https://github.com/Chicago/opengrid/issues/340)
 
 ### Documentation
 * Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
