@@ -14,8 +14,8 @@
 ### Agenda
 * OpenGrid date filter column doesn't display accurately [#336](https://github.com/Chicago/opengrid/issues/336)
 * Adding list of values for sr_type field for SF 311 Service Request Dataset [#339](https://github.com/Chicago/opengrid/issues/339)
-* Incorporate AoT and OpenGrid
 * OpenGrid and Plenario [#342](https://github.com/Chicago/opengrid/issues/342)
+* Incorporate AoT and OpenGrid
 
 ### Documentation
 * Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
