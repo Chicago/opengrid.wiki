@@ -4,7 +4,7 @@
 * OpenGrid Service Layer repo: www.github.com/Chicago/opengrid-svc-template 
 
 ### Agenda
-*  [#345](https://github.com/Chicago/opengrid/issues/345)
+*  Refresh from SmartChicago's/U-turn's windygrid repo [#345](https://github.com/Chicago/opengrid/issues/345)
 * OpenGrid date filter column doesn't display accurately [#336](https://github.com/Chicago/opengrid/issues/336)
 * Adding list of values for sr_type field for SF 311 Service Request Dataset [#339](https://github.com/Chicago/opengrid/issues/339)
 * OpenGrid and Plenario [#342](https://github.com/Chicago/opengrid/issues/342)
