@@ -9,6 +9,7 @@
 * Adding list of values for sr_type field for SF 311 Service Request Dataset [#339](https://github.com/Chicago/opengrid/issues/339)
 * OpenGrid and Plenario [#342](https://github.com/Chicago/opengrid/issues/342)
 * No data being returned for some OG datasets and OWL [#343](https://github.com/Chicago/opengrid/issues/343)
+* [#347](https://github.com/Chicago/opengrid/issues/343)
 * Incorporate AoT and OpenGrid
 
 ### Documentation
@@ -18,9 +19,9 @@
 
 ### Data issues
 * N/A
-
 ### Development
 * None scheduled
-
 ### Administrative
 * None
+### On-Going 
+* Monitor OG Traffic and Usage [#335](https://github.com/Chicago/opengrid/issues/343)
