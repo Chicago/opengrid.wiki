@@ -24,4 +24,4 @@
 ### Administrative
 * None
 ### On-Going 
-* Monitor OG Traffic and Usage [#335](https://github.com/Chicago/opengrid/issues/335) [Closed]
+* None
