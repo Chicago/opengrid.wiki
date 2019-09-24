@@ -10,6 +10,7 @@
 * No data being returned for some OG datasets [#344](https://github.com/Chicago/opengrid/issues/344)
 * No data appearing in Open Weather Layers [#343](https://github.com/Chicago/opengrid/issues/343)
 * Update OpenGrid client with City of Chicago's internal WG 2.6 enhancements [#347](https://github.com/Chicago/opengrid/issues/347)
+* Date field format inconsistent with the application [#348](https://github.com/Chicago/opengrid/issues/348)
 * Incorporate AoT and OpenGrid
 
 ### Documentation
@@ -20,7 +21,8 @@
 ### Data issues
 * N/A
 ### Development
-* None scheduled
+* OpenGrid Misalignment [313](https://github.com/Chicago/opengrid/issues/313)
+* 
 ### Administrative
 * None
 ### On-Going 
