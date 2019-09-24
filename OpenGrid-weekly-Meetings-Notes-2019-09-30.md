@@ -15,14 +15,13 @@
 
 ### Documentation
 * Include better instructions for developers/contributors [#271](https://github.com/Chicago/opengrid/issues/271)
-* Aiming to improve documentation (based on internal improvements) [#326](https://github.com/Chicago/opengrid/issues/326) open port request to Master
+* Aiming to improve documentation (based on internal improvements)/open port request to Master [#326](https://github.com/Chicago/opengrid/issues/326) 
 * Improve consistency with WindyGrid docs (reducing re-writing)
 
 ### Data issues
 * N/A
 ### Development
 * OpenGrid Misalignment [313](https://github.com/Chicago/opengrid/issues/313)
-* 
 ### Administrative
 * None
 ### On-Going 
