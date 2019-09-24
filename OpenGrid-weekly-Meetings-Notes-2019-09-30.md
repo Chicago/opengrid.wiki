@@ -7,7 +7,8 @@
 * OpenGrid date filter column doesn't display accurately [#336](https://github.com/Chicago/opengrid/issues/336)
 * Adding list of values for sr_type field for SF 311 Service Request Dataset [#339](https://github.com/Chicago/opengrid/issues/339)
 * OpenGrid and Plenario [#342](https://github.com/Chicago/opengrid/issues/342)
-* No data being returned for some OG datasets and OWL [#343](https://github.com/Chicago/opengrid/issues/343)
+* No data being returned for some OG datasets [#344](https://github.com/Chicago/opengrid/issues/344)
+* No data appearing in Open Weather Layers [#343](https://github.com/Chicago/opengrid/issues/343)
 * Update OpenGrid client with City of Chicago's internal WG 2.6 enhancements [#347](https://github.com/Chicago/opengrid/issues/347)
 * Incorporate AoT and OpenGrid
 
